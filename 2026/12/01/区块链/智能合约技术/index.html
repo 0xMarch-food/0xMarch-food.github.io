@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: dark)"><meta name="generator" content="Hexo 7.3.0">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/img/site/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="/img/site/favicon.ico">
+  <link rel="mask-icon" href="/images/logo.svg" color="#222">
+
+<link rel="stylesheet" href="/css/main.css">
+
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha256-VHqXKFhhMxcpubYf9xiWdCiojEbY9NexQ4jh8AxbvcM=" crossorigin="anonymous">
+
+<script class="next-config" data-name="main" type="application/json">{"hostname":"0xmarch-food.github.io","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.24.0","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":null},"fold":{"enable":false,"height":500},"language":true},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":false,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"},"path":"/search.json","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
+
+    <meta name="description" content="讲解以太坊">
+<meta property="og:type" content="article">
+<meta property="og:title" content="智能合约技术">
+<meta property="og:url" content="https://0xmarch-food.github.io/2026/12/01/%E5%8C%BA%E5%9D%97%E9%93%BE/%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6%E6%8A%80%E6%9C%AF/index.html">
+<meta property="og:site_name" content="March">
+<meta property="og:description" content="讲解以太坊">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/articles/ethereum-intro/symmetric-encryption.svg">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/Pasted%20image%2020261201211709.png">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/Pasted%20image%2020261201211829.png">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/articles/ethereum-intro/block-hash-chain.svg">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/Pasted%20image%2020261201212100.png">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/Pasted%20image%2020261201212319.png">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/Pasted%20image%2020261201212831.png">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/Pasted%20image%2020261201212956.png">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/articles/ethereum-intro/evm-architecture.svg">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/articles/ethereum-intro/von-neumann.svg">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/articles/ethereum-intro/harvard.svg">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/articles/ethereum-contracts/contract-account.svg">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/articles/ethereum-contracts/solc-outputs.svg">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/articles/ethereum-contracts/contract-deploy.svg">
+<meta property="article:published_time" content="2026-12-01T12:21:02.456Z">
+<meta property="article:modified_time" content="2026-12-01T14:08:53.414Z">
+<meta property="article:author" content="March">
+<meta property="article:tag" content="智能合约">
+<meta property="article:tag" content="以太坊">
+<meta property="article:tag" content="EVM">
+<meta property="article:tag" content="Gas">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://0xmarch-food.github.io/img/articles/ethereum-intro/symmetric-encryption.svg">
+
+
+<link rel="canonical" href="https://0xmarch-food.github.io/2026/12/01/%E5%8C%BA%E5%9D%97%E9%93%BE/%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6%E6%8A%80%E6%9C%AF/">
+
+
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-CN","comments":true,"permalink":"https://0xmarch-food.github.io/2026/12/01/%E5%8C%BA%E5%9D%97%E9%93%BE/%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6%E6%8A%80%E6%9C%AF/","path":"2026/12/01/区块链/智能合约技术/","title":"智能合约技术"}</script>
+
+<script class="next-config" data-name="calendar" type="application/json">""</script>
+<title>智能合约技术 | March</title>
+  
+
+
+
+
+
+
+
+
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js" integrity="sha256-XL2inqUJaslATFnHdJOi9GfQ60on8Wx1C2H8DYiN1xY=" crossorigin="anonymous" defer></script>
+<script src="/js/utils.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-generator-searchdb/1.5.0/search.js" integrity="sha256-xFC6PJ82SL9b3WkGjFavNiA9gm5z6UBxWPiu4CYjptg=" crossorigin="anonymous" defer></script>
+<script src="/js/third-party/search/local-search.js" defer></script>
+
+
+
+
+
+
+
+  
+
+
+
+
+<link rel="stylesheet" href="/css/article-image-resize.css">
+<script src="/js/article-image-resize.js" defer></script>
+
+
+<link rel="stylesheet" href="/css/ethereum-lesson.css">
+<script src="/js/ethereum-lesson.js" defer></script>
+
+<style>
+  .main-inner.post .post-body[itemprop="articleBody"] {
+    font-size: 0.9375rem;
+  }
+
+  .sidebar .post-toc .nav > .nav-item > .nav-child {
+    height: auto;
+    opacity: 1;
+    overflow: visible;
+    visibility: visible;
+    transition: none;
+  }
+</style>
+
+  <noscript>
+    <link rel="stylesheet" href="/css/noscript.css">
+  </noscript>
+</head>
+
+<body itemscope itemtype="http://schema.org/WebPage">
+  <div class="headband"></div>
+
+  <main class="main">
+    <div class="column">
+      <header class="header" itemscope itemtype="http://schema.org/WPHeader"><div class="site-brand-container">
+  <div class="site-nav-toggle">
+    <div class="toggle" aria-label="切换导航栏" role="button">
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+    </div>
+  </div>
+
+  <div class="site-meta">
+
+    <a href="/" class="brand" rel="start">
+      <i class="logo-line"></i>
+      <p class="site-title">March</p>
+      <i class="logo-line"></i>
+    </a>
+      <p class="site-subtitle" itemprop="description">流水不争先，争的是滔滔不绝。</p>
+  </div>
+
+  <div class="site-nav-right">
+    <div class="toggle popup-trigger" aria-label="搜索" role="button">
+        <i class="fa fa-search fa-fw fa-lg"></i>
+    </div>
+  </div>
+</div>
+
+
+
+<nav class="site-nav">
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首页</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>关于</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>标签<span class="badge">47</span></a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分类<span class="badge">5</span></a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>归档<span class="badge">30</span></a></li><li class="menu-item menu-item-友链"><a href="/link/" rel="section"><i class="fa fa-link fa-fw"></i>友链</a></li>
+      <li class="menu-item menu-item-search">
+        <a role="button" class="popup-trigger"><i class="fa fa-search fa-fw"></i>搜索
+        </a>
+      </li>
+  </ul>
+</nav>
+
+
+
+  <div class="search-pop-overlay">
+    <div class="popup search-popup">
+      <div class="search-header">
+        <span class="search-icon">
+          <i class="fa fa-search"></i>
+        </span>
+        <div class="search-input-container">
+          <input autocomplete="off" autocapitalize="off" maxlength="80"
+                placeholder="搜索..." spellcheck="false"
+                type="search" class="search-input">
+        </div>
+        <span class="popup-btn-close" role="button">
+          <i class="fa fa-times-circle"></i>
+        </span>
+      </div>
+      <div class="search-result-container">
+        <div class="search-result-icon">
+          <i class="fa fa-spinner fa-pulse fa-5x"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</header>
+        
+  
+  <aside class="sidebar">
+
+    <div class="sidebar-inner sidebar-nav-active sidebar-toc-active">
+      <ul class="sidebar-nav">
+        <li class="sidebar-nav-toc">
+          文章目录
+        </li>
+        <li class="sidebar-nav-overview">
+          站点概览
+        </li>
+      </ul>
+
+      <div class="sidebar-panel-container">
+        <!--noindex-->
+        <div class="post-toc-wrap sidebar-panel">
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E7%AC%AC%E4%B8%80%E7%AB%A0-%E4%BB%A5%E5%A4%AA%E5%9D%8A%E7%AE%80%E4%BB%8B"><span class="nav-number">1.</span> <span class="nav-text">第一章 以太坊简介</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#1-1-%E5%AF%86%E7%A0%81%E5%AD%A6%E5%9F%BA%E7%A1%80"><span class="nav-number">1.1.</span> <span class="nav-text">1.1 密码学基础</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#1-2-%E4%BB%A5%E5%A4%AA%E5%9D%8A%E5%9F%BA%E7%A1%80"><span class="nav-number">1.2.</span> <span class="nav-text">1.2 以太坊基础</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#%E5%8C%BA%E5%9D%97%E9%93%BE%E4%B8%8E%E8%8A%82%E7%82%B9"><span class="nav-number">1.2.1.</span> <span class="nav-text">区块链与节点</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E4%B8%A4%E7%A7%8D%E8%B4%A6%E6%88%B7%E3%80%81%E5%9B%9B%E4%B8%AA%E5%AD%97%E6%AE%B5"><span class="nav-number">1.2.2.</span> <span class="nav-text">两种账户、四个字段</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E4%BA%A4%E6%98%93%E4%B8%8E%E6%B6%88%E6%81%AF%E7%9A%84%E5%8C%BA%E5%88%AB"><span class="nav-number">1.2.3.</span> <span class="nav-text">交易与消息的区别</span></a></li></ol></li><li class="nav-item nav-level-3"><a class="nav-link" href="#1-3-%E4%BB%A5%E5%A4%AA%E5%9D%8A%E8%99%9A%E6%8B%9F%E6%9C%BA-EVM"><span class="nav-number">1.3.</span> <span class="nav-text">1.3 以太坊虚拟机 EVM</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#Stack%E3%80%81Memory%E3%80%81Storage"><span class="nav-number">1.3.1.</span> <span class="nav-text">Stack、Memory、Storage</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E6%9E%B6%E6%9E%84%E3%80%81%E8%BE%93%E5%85%A5%E8%BE%93%E5%87%BA%E4%B8%8E%E6%8C%87%E4%BB%A4"><span class="nav-number">1.3.2.</span> <span class="nav-text">架构、输入输出与指令</span></a></li></ol></li><li class="nav-item nav-level-3"><a class="nav-link" href="#1-4-Gas-%E4%B8%8E-EIP-1559"><span class="nav-number">1.4.</span> <span class="nav-text">1.4 Gas 与 EIP-1559</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#%E5%AE%9E%E9%99%85%E5%8D%95%E4%BB%B7%E4%B8%8E%E8%B4%B9%E7%94%A8"><span class="nav-number">1.4.1.</span> <span class="nav-text">实际单价与费用</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#Gas-%E8%80%97%E5%B0%BD%E6%97%B6%E4%BC%9A%E6%80%8E%E6%A0%B7"><span class="nav-number">1.4.2.</span> <span class="nav-text">Gas 耗尽时会怎样</span></a></li></ol></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E7%AC%AC%E4%BA%8C%E7%AB%A0-%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6%E5%9F%BA%E7%A1%80"><span class="nav-number">2.</span> <span class="nav-text">第二章 智能合约基础</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#2-1-%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6%E5%BC%95%E8%A8%80"><span class="nav-number">2.1.</span> <span class="nav-text">2.1 智能合约引言</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#%E8%87%AA%E5%8A%A8%E6%89%A7%E8%A1%8C%E4%B8%8E%E8%87%AA%E5%8A%A8%E5%94%AE%E8%B4%A7%E6%9C%BA"><span class="nav-number">2.1.1.</span> <span class="nav-text">自动执行与自动售货机</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E5%9C%B0%E5%9D%80%E3%80%81%E4%BB%A3%E7%A0%81%E4%B8%8E%E7%8A%B6%E6%80%81"><span class="nav-number">2.1.2.</span> <span class="nav-text">地址、代码与状态</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E4%BC%A0%E7%BB%9F%E5%90%88%E7%BA%A6%E4%B8%8E%E5%BA%94%E7%94%A8"><span class="nav-number">2.1.3.</span> <span class="nav-text">传统合约与应用</span></a></li></ol></li><li class="nav-item nav-level-3"><a class="nav-link" href="#2-2-%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6%E7%94%9F%E5%91%BD%E5%91%A8%E6%9C%9F"><span class="nav-number">2.2.</span> <span class="nav-text">2.2 智能合约生命周期</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#%E7%BC%96%E8%AF%91%EF%BC%9ABytecode-%E4%B8%8E-ABI"><span class="nav-number">2.2.1.</span> <span class="nav-text">编译：Bytecode 与 ABI</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E9%83%A8%E7%BD%B2%EF%BC%9A%E6%9E%84%E9%80%A0%E5%87%BD%E6%95%B0%E4%B8%8E%E4%B8%A4%E7%A7%8D%E5%AD%97%E8%8A%82%E7%A0%81"><span class="nav-number">2.2.2.</span> <span class="nav-text">部署：构造函数与两种字节码</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E6%89%A7%E8%A1%8C%EF%BC%9A%E5%86%99%E5%85%A5%E5%92%8C%E5%8F%AA%E8%AF%BB"><span class="nav-number">2.2.3.</span> <span class="nav-text">执行：写入和只读</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E9%94%80%E6%AF%81%EF%BC%9A%E5%8E%86%E5%8F%B2%E6%9C%BA%E5%88%B6%E4%B8%8E-EIP-6780"><span class="nav-number">2.2.4.</span> <span class="nav-text">销毁：历史机制与 EIP-6780</span></a></li></ol></li><li class="nav-item nav-level-3"><a class="nav-link" href="#2-3-%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80"><span class="nav-number">2.3.</span> <span class="nav-text">2.3 智能合约编程语言</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#2-4-%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6%E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7"><span class="nav-number">2.4.</span> <span class="nav-text">2.4 智能合约开发工具</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%9C%AC%E7%AB%A0%E8%87%AA%E6%B5%8B"><span class="nav-number">2.5.</span> <span class="nav-text">本章自测</span></a></li></ol></li></ol></div>
+        </div>
+        <!--/noindex-->
+
+        <div class="site-overview-wrap sidebar-panel">
+          <div class="site-author animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
+    <img class="site-author-image" itemprop="image" alt="March"
+      src="/img/site/avatar.jpg">
+  <p class="site-author-name" itemprop="name">March</p>
+  <div class="site-description" itemprop="description">March 的学习笔记，记录区块链、前后端开发和 AI 实践。</div>
+</div>
+<div class="site-state-wrap animated">
+  <nav class="site-state">
+      <div class="site-state-item site-state-posts">
+        <a href="/archives/">
+          <span class="site-state-item-count">30</span>
+          <span class="site-state-item-name">日志</span>
+        </a>
+      </div>
+      <div class="site-state-item site-state-categories">
+          <a href="/categories/">
+        <span class="site-state-item-count">5</span>
+        <span class="site-state-item-name">分类</span></a>
+      </div>
+      <div class="site-state-item site-state-tags">
+          <a href="/tags/">
+        <span class="site-state-item-count">47</span>
+        <span class="site-state-item-name">标签</span></a>
+      </div>
+  </nav>
+</div>
+  <div class="links-of-author animated">
+      <span class="links-of-author-item">
+        <a href="https://github.com/0xMarch-food" title="GitHub → https:&#x2F;&#x2F;github.com&#x2F;0xMarch-food" rel="noopener me" target="_blank"><i class="fab fa-github fa-fw"></i>GitHub</a>
+      </span>
+  </div>
+
+        </div>
+      </div>
+    </div>
+
+    
+  </aside>
+
+
+    </div>
+
+    <div class="main-inner post posts-expand">
+
+
+  
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="zh-CN">
+    <link itemprop="mainEntityOfPage" href="https://0xmarch-food.github.io/2026/12/01/%E5%8C%BA%E5%9D%97%E9%93%BE/%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6%E6%8A%80%E6%9C%AF/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/img/site/avatar.jpg">
+      <meta itemprop="name" content="March">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="March">
+      <meta itemprop="description" content="March 的学习笔记，记录区块链、前后端开发和 AI 实践。">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content="智能合约技术 | March">
+      <meta itemprop="description" content="讲解以太坊">
+    </span>
+      <header class="post-header">
+        <h1 class="post-title" itemprop="name headline">
+          智能合约技术
+        </h1>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+      
+
+      <time title="创建时间：2026-12-01 20:21:02 / 修改时间：22:08:53" itemprop="dateCreated datePublished" datetime="2026-12-01T20:21:02+08:00">2026-12-01</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-folder"></i>
+      </span>
+      <span class="post-meta-item-text">分类于</span>
+        <span itemprop="about" itemscope itemtype="http://schema.org/Thing">
+          <a href="/categories/%E5%8C%BA%E5%9D%97%E9%93%BE/" itemprop="url" rel="index"><span itemprop="name">区块链</span></a>
+        </span>
+    </span>
+
+  
+</div>
+
+            <div class="post-description">讲解以太坊</div>
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody"><h2 id="第一章-以太坊简介"><a href="#第一章-以太坊简介" class="headerlink" title="第一章 以太坊简介"></a>第一章 以太坊简介</h2><p>复习时沿着一笔交易走一遍：外部账户签名并发出交易，EVM 按字节码执行，Gas 限制计算规模并按实际消耗计费。重点掌握<strong>账户字段与调用关系、EVM 三个数据区域、EIP-1559 费用和执行回滚</strong>。</p>
+<h3 id="1-1-密码学基础"><a href="#1-1-密码学基础" class="headerlink" title="1.1 密码学基础"></a>1.1 密码学基础</h3><table>
+<thead>
+<tr>
+<th>算法</th>
+<th>密钥</th>
+<th>用途</th>
+<th>常见例子</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>对称密码</td>
+<td>加密和解密共用同一把密钥</td>
+<td>大量数据加密，使用前要安全地共享密钥</td>
+<td>AES、SM4、DES、ZUC</td>
+</tr>
+<tr>
+<td>非对称密码</td>
+<td>公钥与私钥成对</td>
+<td>用于加密或签名，具体能力取决于算法</td>
+<td>RSA、基于 ECC 的方案、SM2、SM9</td>
+</tr>
+<tr>
+<td>哈希</td>
+<td>普通哈希无需密钥</td>
+<td>为任意长度的输入生成固定长度摘要，用于完整性验证等</td>
+<td>SHA-256、Keccak-256、SM3、MD5</td>
+</tr>
+</tbody></table>
+<p>①对称密码算法<br>加密和解密使用同一个密钥。<br><img src="/img/articles/ethereum-intro/symmetric-encryption.svg" alt="对称加密流程：同一密钥用于加密和解密"><br>②非对称密码算法<br>使用两个不同的密钥：公钥（Public Key）和私钥（Private Key）。<br><img src="/img/Pasted%20image%2020261201211709.png"><br><strong>公钥加密</strong>保护机密性：Alice 使用 Bob 的公钥加密，由 Bob 用自己的私钥解密。<strong>数字签名</strong>验证授权和完整性：Alice 用自己的私钥给交易签名，其他节点用对应的公钥信息验签。两种操作里，公私钥都属于同一方，但所属角色分别是接收者和签名者。<br>③ 杂凑算法（Hash）<br>任意长度的消息输入，产生固定长度的输出。<br>例如 Keccak-256：<br><img src="/img/Pasted%20image%2020261201211829.png">Keccak-256 的输出固定为 256 位，也就是 32 字节。<strong>确定性让相同输入产生相同摘要，单向性让恢复原输入在计算上困难，抗碰撞性让找到同摘要的不同输入在计算上困难。</strong> </p>
+<h3 id="1-2-以太坊基础"><a href="#1-2-以太坊基础" class="headerlink" title="1.2 以太坊基础"></a>1.2 以太坊基础</h3><h4 id="区块链与节点"><a href="#区块链与节点" class="headerlink" title="区块链与节点"></a>区块链与节点</h4><p>狭义上，区块链是用密码学连接区块的分布式账本。<br>广义上，它把数据结构、共识和密码学组织成分布式基础架构，智能合约平台还提供共享计算环境。每个后继区块引用前一块的哈希，历史修改会破坏这种引用关系，也要面对网络共识约束。<br><img src="/img/articles/ethereum-intro/block-hash-chain.svg" alt="新区块通过前一块哈希建立链式关系"></p>
+<p>五个常见特征可以记为<strong>去中心化、分布式、公开可验证、历史难以篡改、隐私保护（地址通常不直接暴露现实身份）</strong>。</p>
+<table>
+<thead>
+<tr>
+<th>节点</th>
+<th>数据和能力</th>
+<th>常见用途</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>轻节点</td>
+<td>保留验证所需的少量信息，通过证明核验按需获取的数据</td>
+<td>资源受限设备</td>
+</tr>
+<tr>
+<td>全节点</td>
+<td>验证区块和交易，维护正常运行所需的链和状态</td>
+<td>常规验证、区块链服务</td>
+</tr>
+<tr>
+<td>归档节点</td>
+<td>在全节点能力上额外保留历史状态</td>
+<td>区块链浏览器、历史余额和合约状态查询</td>
+</tr>
+</tbody></table>
+<p><img src="/img/Pasted%20image%2020261201212100.png"><br><strong>客户端是软件，节点是运行中的客户端实例。</strong> 以太坊主网现已采用 PoS。现代全节点通过执行客户端和共识客户端协作运行，归档模式的区别主要在于历史状态的保存和查询能力。<a target="_blank" rel="noopener" href="https://ethereum.org/developers/docs/nodes-and-clients/">以太坊节点与客户端</a></p>
+<blockquote>
+<p><strong>为什么不让所有节点都成为归档节点？</strong><br>因为保存全部历史状态需要大量存储资源，而普通节点进行交易验证并不需要随时查询所有历史状态。</p>
+</blockquote>
+<h4 id="两种账户、四个字段"><a href="#两种账户、四个字段" class="headerlink" title="两种账户、四个字段"></a>两种账户、四个字段</h4><p>以太坊传统账户模型中有两类账户：</p>
+<ul>
+<li>外部账户（Externally Owned Account，EOA）</li>
+<li>合约账户（Contract Account，CA）<br><img src="/img/Pasted%20image%2020261201212319.png"></li>
+</ul>
+<p>以计数器为合约例，部署后 <code>count</code> 保持初始状态，直到第一次调用 <code>increment()</code>。合约的自动执行指<strong>收到调用后按代码规则执行</strong>。所以，智能合约的自动执行是指<strong>被触发后按照代码规则自动执行</strong>，而不是能够自行启动。</p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line">contract Counter &#123;</span><br><span class="line">    uint256 public count;</span><br><span class="line"></span><br><span class="line">    function increment() external &#123;</span><br><span class="line">        count++;</span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+
+<table>
+<thead>
+<tr>
+<th>字段</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>nonce</code></td>
+<td>外部账户的交易序号，合约账户的 nonce 还与创建合约相关</td>
+</tr>
+<tr>
+<td><code>balance</code></td>
+<td>ETH 余额，按 wei 记录</td>
+</tr>
+<tr>
+<td><code>storageRoot</code></td>
+<td>该账户存储树的根哈希</td>
+</tr>
+<tr>
+<td><code>codeHash</code></td>
+<td>账户关联代码的哈希</td>
+</tr>
+</tbody></table>
+<p><strong>当第一笔交易已经成功执行后，账户的 nonce 发生变化。</strong> Alice 从 nonce 0 开始连续提交三笔交易，序号依次是 0、1、2。第一笔被链上纳入后，账户下一笔需要 nonce 1。再次广播 nonce 0 的旧交易会因序号过低而被拒绝。同一链上，这也为一个账户的交易提供了顺序约束。因此 nonce 的作用包括<strong>记录交易相关计数、确定交易顺序、防止重复执行。</strong><a target="_blank" rel="noopener" href="https://ethereum.org/developers/docs/accounts/">以太坊账户</a></p>
+<p><strong>对比两种模型：比特币UTXO与以太坊Account</strong><br>同样是 Alice 有 10、付给 Bob 3，忽略手续费时两种账本的写法不同。</p>
+<table>
+<thead>
+<tr>
+<th>模型</th>
+<th>状态变化</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>比特币 UTXO</td>
+<td>消耗原有的 10 单位未花费输出，创建 Bob 的 3 和 Alice 的 7 两个新输出</td>
+</tr>
+<tr>
+<td>以太坊 Account</td>
+<td>Alice 的余额从 10 变为 7，Bob 的余额从 0 变为 3</td>
+</tr>
+</tbody></table>
+<p><strong>三棵树</strong>对应三种信息：<strong>状态树</strong>记录账户状态，<strong>交易树</strong>记录区块里的交易，<strong>收据树</strong>记录交易执行结果与日志。</p>
+<h4 id="交易与消息的区别"><a href="#交易与消息的区别" class="headerlink" title="交易与消息的区别"></a>交易与消息的区别</h4><p><img src="/img/Pasted%20image%2020261201212831.png"></p>
+<table>
+<thead>
+<tr>
+<th>对比项</th>
+<th>交易</th>
+<th>消息调用</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>产生方式</td>
+<td>外部账户签名并提交网络</td>
+<td>EVM 执行期间产生，例如合约 A 调用合约 B</td>
+</tr>
+<tr>
+<td>独立签名、广播</td>
+<td>有</td>
+<td>与外层交易共用一次链上执行</td>
+</tr>
+<tr>
+<td>携带数据和 Gas</td>
+<td>可以</td>
+<td>可以</td>
+</tr>
+</tbody></table>
+<p><strong>一次顶层交易可包含多次调用。</strong> 消息调用可触发另一个合约，也可以向外部账户转移 ETH。</p>
+<h3 id="1-3-以太坊虚拟机-EVM"><a href="#1-3-以太坊虚拟机-EVM" class="headerlink" title="1.3 以太坊虚拟机 EVM"></a>1.3 以太坊虚拟机 EVM</h3><p>EVM（Ethereum Virtual Machine）是部署和执行智能合约字节码的运行环境。Solidity 源码由编译器生成字节码，网络节点按同一指令规则，在相同输入、状态和执行环境下得到一致结果。这个关系类似于 Java 源码编译成字节码后交给 JVM 执行。<br><img src="/img/Pasted%20image%2020261201212956.png"></p>
+<blockquote>
+<p><strong>为什么以太坊需要 EVM？</strong><br>因为以太坊存在大量不同的节点，这些节点可能使用不同操作系统、不同硬件设备。<br>为了让相同的交易在相同状态和执行环境下获得一致结果，以太坊需要定义统一的指令集和执行规则。<br>EVM 就提供了这样的运行环境。</p>
+</blockquote>
+<h4 id="Stack、Memory、Storage"><a href="#Stack、Memory、Storage" class="headerlink" title="Stack、Memory、Storage"></a>Stack、Memory、Storage</h4><p>EVM 是一种<strong>基于栈（Stack）的虚拟机架构</strong>，而不是传统的通用寄存器式架构。<br><img src="/img/articles/ethereum-intro/evm-architecture.svg" alt="EVM 架构：字节码执行访问 Stack、Memory 和 Storage"></p>
+<table>
+<thead>
+<tr>
+<th>区域</th>
+<th>基本组织</th>
+<th>作用与生命周期</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Stack</strong></td>
+<td>每项 256 位（32 字节），最多 1024 项</td>
+<td>指令的中间操作数，后进先出，当前调用结束后丢弃</td>
+</tr>
+<tr>
+<td><strong>Memory</strong></td>
+<td>按字节寻址，按需扩展</td>
+<td>暂存数据，例如函数内的 <code>memory</code> 数组，当前调用结束后丢弃</td>
+</tr>
+<tr>
+<td><strong>Storage</strong></td>
+<td>256 位键到 256 位值的映射</td>
+<td>保存合约持久状态。成功提交的写入可在下一次交易中读到</td>
+</tr>
+</tbody></table>
+<p>合约代码和持久 Storage 是两个区域。Storage 写入要更新可由各节点验证的链上状态，成本通常比在 Memory 中暂存数据高。<a target="_blank" rel="noopener" href="https://ethereum.org/developers/docs/evm/">以太坊虚拟机</a></p>
+<section class="ethereum-widget" data-evm-stack aria-label="EVM 堆栈演示">
+<header><strong>EVM 堆栈演示</strong><span data-stack-progress>1 / 4</span></header>
+<div class="ethereum-stack-layout">
+<ol class="ethereum-stack" data-stack-items aria-label="从栈顶到栈底"><li>空栈</li></ol>
+<div role="status"><code data-stack-instruction>初始状态</code><p data-stack-explanation>执行指令前，栈为空。</p></div>
+</div>
+<div class="ethereum-widget-actions"><button type="button" data-stack-move="-1" disabled>上一步</button><button type="button" data-stack-reset>重置</button><button type="button" data-stack-move="1">执行下一条</button></div>
+</section>
+
+<h4 id="架构、输入输出与指令"><a href="#架构、输入输出与指令" class="headerlink" title="架构、输入输出与指令"></a>架构、输入输出与指令</h4><p>EVM 的执行以栈为中心，PC 指示下一条指令。从代码和数据分开组织的角度看，它更接近哈佛架构。<br>左图：冯·诺依曼架构 右图：哈佛架构</p>
+<div class="ethereum-diagram-pair">
+<figure><img src="/img/articles/ethereum-intro/von-neumann.svg" alt="冯·诺依曼架构：指令与数据共用存储空间"><figcaption>冯·诺依曼架构</figcaption></figure>
+<figure><img src="/img/articles/ethereum-intro/harvard.svg" alt="哈佛架构：指令和数据分开存放"><figcaption>哈佛架构</figcaption></figure>
+</div>
+
+<p>EVM 的输入包括交易或合约调用带来的数据和执行环境。代码执行可能修改状态、产生事件日志或返回数据。查询余额和读取变量是只读操作，写入状态或转账则会改变状态。通过节点的 <code>eth_call</code> 在链下模拟调用时，执行仍有 Gas 计量，调用者无需支付链上交易费。</p>
+<table>
+<thead>
+<tr>
+<th>指令</th>
+<th>作用</th>
+<th>指令</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>PUSH</code>、<code>POP</code></td>
+<td>入栈、出栈</td>
+<td><code>ADD</code>、<code>SUB</code>、<code>MUL</code>、<code>DIV</code></td>
+<td>算术运算</td>
+</tr>
+<tr>
+<td><code>MLOAD</code>、<code>MSTORE</code></td>
+<td>读写临时内存</td>
+<td><code>SLOAD</code>、<code>SSTORE</code></td>
+<td>读写持久存储</td>
+</tr>
+<tr>
+<td><code>CALL</code></td>
+<td>发起消息调用</td>
+<td><code>RETURN</code>、<code>STOP</code></td>
+<td>返回数据、结束执行</td>
+</tr>
+</tbody></table>
+<h3 id="1-4-Gas-与-EIP-1559"><a href="#1-4-Gas-与-EIP-1559" class="headerlink" title="1.4 Gas 与 EIP-1559"></a>1.4 Gas 与 EIP-1559</h3><p>Gas 计量执行消耗的资源。不同指令成本不同，例如 <code>ADD</code> 为 3，<code>MUL</code> 为 5，<code>ADDMOD</code> 为 8。执行上限能让无限循环有限终止，也让昂贵的操作有成本，鼓励减少资源使用。区块的 Gas 目标与基础费变化一起调节拥塞。</p>
+<p><strong>金额换算</strong>：1 ETH &#x3D; 10⁹ Gwei &#x3D; 10¹⁸ wei，1 Gwei &#x3D; 10⁹ wei。Gas 用来数资源，Gwei&#x2F;每单位 Gas 用来表示单价。</p>
+<table>
+<thead>
+<tr>
+<th>字段</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>gasLimit</code></td>
+<td>交易愿意使用的 Gas 数量上限</td>
+</tr>
+<tr>
+<td><code>gasUsed</code></td>
+<td>实际计费的 Gas 数量</td>
+</tr>
+<tr>
+<td><code>baseFeePerGas</code></td>
+<td>区块确定的基础费，协议销毁</td>
+</tr>
+<tr>
+<td><code>maxPriorityFeePerGas</code></td>
+<td>交易愿意支付的每单位最高小费</td>
+</tr>
+<tr>
+<td><code>maxFeePerGas</code></td>
+<td>交易愿意支付的每单位最高总价</td>
+</tr>
+</tbody></table>
+<h4 id="实际单价与费用"><a href="#实际单价与费用" class="headerlink" title="实际单价与费用"></a>实际单价与费用</h4><p>设基础费为 <code>b</code>、最高优先费为 <code>p</code>、最高总价为 <code>m</code>。在费用上限有效的前提下，<strong>实际优先费 &#x3D; min(p, m − b)</strong>，<strong>实际单价 &#x3D; b + 实际优先费 &#x3D; min(m, b + p)</strong>，<strong>交易费 &#x3D; gasUsed × 实际单价</strong>。小费付给区块指定的费用接收地址。若 <code>m &lt; b</code>，交易无法纳入当前基础费的区块。EIP-1559 交易还要求 <code>p ≤ m</code>。<a target="_blank" rel="noopener" href="https://eips.ethereum.org/EIPS/eip-1559">EIP-1559</a></p>
+<table>
+<thead>
+<tr>
+<th>练习</th>
+<th>输入</th>
+<th>计算</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>费用未碰到上限</td>
+<td><code>b=5, p=3, m=9</code> Gwei，<code>gasUsed=3,000</code></td>
+<td>实际单价 8 Gwei，费用 24,000 Gwei。3,000 只用于代入练习</td>
+</tr>
+<tr>
+<td>上限挤压小费</td>
+<td><code>b=5, p=3, m=6</code> Gwei，<code>gasUsed=21,000</code></td>
+<td>实际小费 1 Gwei，实际单价 6 Gwei，费用 126,000 Gwei</td>
+</tr>
+</tbody></table>
+<section class="ethereum-widget" data-evm-gas aria-label="EIP-1559 Gas 费用计算器">
+<header><strong>EIP-1559 Gas 费用计算器</strong></header>
+<form>
+<div class="ethereum-gas-inputs">
+<label>执行所需 Gas <output>21,000</output><input name="required" type="range" min="21000" max="100000" step="1000" value="21000"></label>
+<label>Gas 上限 <output>30,000</output><input name="limit" type="range" min="21000" max="100000" step="1000" value="30000"></label>
+<label>基础费（Gwei） <output>5</output><input name="base" type="range" min="0" max="30" value="5"></label>
+<label>最高优先费（Gwei） <output>3</output><input name="priority" type="range" min="0" max="30" value="3"></label>
+<label>最高总价（Gwei） <output>9</output><input name="cap" type="range" min="0" max="50" value="9"></label>
+</div>
+<div class="ethereum-gas-result" role="status">
+<strong data-gas-total>168,000 Gwei · 0.000168 ETH</strong>
+<span data-gas-breakdown>基础费 105,000 Gwei · 优先费 63,000 Gwei</span>
+<span data-gas-status>Gas 预算充足。</span>
+</div>
+<div class="ethereum-widget-actions"><button type="reset">重置参数</button></div>
+</form>
+</section>
+
+<p>把最高总价从 9 调到 6，实际小费被压到 1 Gwei，再调到 4 就无法覆盖当前的基础费。计算器采用单笔普通交易的简化模型。</p>
+<h4 id="Gas-耗尽时会怎样"><a href="#Gas-耗尽时会怎样" class="headerlink" title="Gas 耗尽时会怎样"></a>Gas 耗尽时会怎样</h4><p>假设 <code>count</code> 从 10 临时写到 20，顶层调用随后耗尽 Gas，写入会回滚，<code>count</code> 仍是 10。<strong>已执行的计算照常计费</strong>，发送账户的手续费和交易序号仍会更新。这里讨论顶层执行失败，内部调用失败后被外层处理时，外层可以继续执行。</p>
+<h2 id="第二章-智能合约基础"><a href="#第二章-智能合约基础" class="headerlink" title="第二章 智能合约基础"></a>第二章 智能合约基础</h2><h3 id="2-1-智能合约引言"><a href="#2-1-智能合约引言" class="headerlink" title="2.1 智能合约引言"></a>2.1 智能合约引言</h3><h4 id="自动执行与自动售货机"><a href="#自动执行与自动售货机" class="headerlink" title="自动执行与自动售货机"></a>自动执行与自动售货机</h4><p>把能程序化的约定写进代码，调用发生后，系统就能检查条件并按规则履行。售货机的价格对应业务规则，库存对应状态变量，投币金额对应输入，出货、找零和库存变化对应执行结果。投够钱为什么还要等确认？程序需要一次操作来触发，智能合约同样需要顶层交易或执行期间的消息调用。</p>
+<section class="ethereum-widget" data-vending data-price="3" data-stock="3" aria-label="自动售货机实验">
+<header><strong>自动售货机实验</strong></header>
+<dl class="ethereum-lesson-stats">
+<div><dt>商品售价</dt><dd>¥3</dd></div>
+<div><dt>已投入</dt><dd><output data-vend-credit>¥0</output></dd></div>
+<div><dt>库存</dt><dd><output data-vend-stock>3 瓶</output></dd></div>
+</dl>
+<div class="ethereum-widget-actions"><button type="button" data-vend-coin="1">投入 ¥1</button><button type="button" data-vend-coin="2">投入 ¥2</button><button type="button" data-vend-coin="5">投入 ¥5</button><button type="button" data-vend-purchase>确认购买</button><button type="button" data-vend-reset>重置</button></div>
+<p data-vend-result role="status">投币后确认购买，观察余额和库存。</p>
+</section>
+
+<h4 id="地址、代码与状态"><a href="#地址、代码与状态" class="headerlink" title="地址、代码与状态"></a>地址、代码与状态</h4><p>以太坊智能合约由关联到<strong>链上地址</strong>的代码和状态数据组成。代码决定如何处理调用，状态记录当前数据，地址定位具体实例。<code>Counter</code> 是源代码中的合约名，同一份代码能部署成多个地址和状态互相独立的实例。<br><img src="/img/articles/ethereum-contracts/contract-account.svg" alt="合约账户的地址、可调用代码和持久状态"></p>
+<ul class="ethereum-card-grid" aria-label="智能合约三个基本问题">
+<li><strong>代码存在哪里？</strong><span>代码关联到合约账户，可通过合约地址找到。</span></li>
+<li><strong>代码在哪里执行？</strong><span>EVM 按统一的字节码规则执行。</span></li>
+<li><strong>怎样触发执行？</strong><span>顶层交易，或执行中的消息调用。</span></li>
+</ul>
+
+<p>事件日志记录执行发生了什么。需要事件驱动的业务时，通常由链下服务监听日志，再提交新的交易。</p>
+<table>
+<thead>
+<tr>
+<th>特点</th>
+<th>记忆要点</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>自动执行</td>
+<td>收到调用并满足条件后，按代码执行</td>
+</tr>
+<tr>
+<td>结果可预测</td>
+<td>相同代码、输入、初始状态和执行环境产生相同结果</td>
+</tr>
+<tr>
+<td>公开透明</td>
+<td>公有链上的代码、交易和状态可观察或验证</td>
+</tr>
+<tr>
+<td>隐私保护</td>
+<td>地址提供一定的假名性，公开交易仍可被追踪和关联</td>
+</tr>
+<tr>
+<td>图灵完备</td>
+<td>在理想资源条件下具备通用计算能力，实际执行由 Gas 限制</td>
+</tr>
+</tbody></table>
+<details class="note default"><summary><p>为什么执行有确定性，合约还是可能出错？</p>
+</summary>
+<p>确定性保证各节点用相同条件算出相同结果。检查条件、业务规则或实现写错时，每个节点仍会一致地算出错误的业务结果。图灵完备也只说明可表达的计算范围，实际调用在 Gas 耗尽时会停止。</p>
+
+</details>
+
+<h4 id="传统合约与应用"><a href="#传统合约与应用" class="headerlink" title="传统合约与应用"></a>传统合约与应用</h4><p>传统合约依靠文字约定权利义务，通常由各方人工履行，发生争议时还要协商或由第三方介入。智能合约把可编码的部分交给系统执行，可以减少人工步骤，同时要承担部署、运行和审计成本。<strong>Code is Law</strong> 描述链上系统按写入的代码执行这一点，现实中的约定和争议仍要结合实际情境处理。<br>常见应用包括稳定币的发行与转移、NFT 所有权、DEX 的流动性和兑换、虚拟社区权益，以及有可验证触发条件的保险。以 Uniswap V2 为例，<code>mint()</code>、<code>burn()</code>、<code>swap()</code> 分别把添加流动性、移除流动性和资产兑换写成执行规则。</p>
+<h3 id="2-2-智能合约生命周期"><a href="#2-2-智能合约生命周期" class="headerlink" title="2.2 智能合约生命周期"></a>2.2 智能合约生命周期</h3><ol class="ethereum-card-grid ethereum-flow" aria-label="合约生命周期">
+<li><strong>编译</strong><span>源代码生成 ABI 与字节码。</span></li>
+<li><strong>部署</strong><span>执行初始化代码，形成合约地址和初始状态。</span></li>
+<li><strong>执行</strong><span>以地址定位合约，EVM 执行调用。</span></li>
+<li><strong>销毁</strong><span>传统生命周期的阶段，删除范围取决于协议规则。</span></li>
+</ol>
+
+<h4 id="编译：Bytecode-与-ABI"><a href="#编译：Bytecode-与-ABI" class="headerlink" title="编译：Bytecode 与 ABI"></a>编译：Bytecode 与 ABI</h4><p><code>solc</code> 把 Solidity 源码编译为 EVM 指令，并产生 JSON ABI 等文件。<strong>Bytecode</strong>（字节码）回答「EVM 执行什么」。<strong>ABI</strong>（Application Binary Interface，应用程序二进制接口）约定调用参数、返回值和事件数据的编码规则。JSON ABI 描述函数名、参数、输出和状态可变性等信息，供钱包、网页和开发工具使用。知道合约地址和接口约定即可组织调用，无需拿到源码。例如 <code>getCount</code> 在 JSON ABI 中标为 <code>view</code>，输入为空，输出为 <code>uint256</code>。<a target="_blank" rel="noopener" href="https://docs.soliditylang.org/en/latest/abi-spec.html">Solidity ABI 规范</a><br><img src="/img/articles/ethereum-contracts/solc-outputs.svg" alt="Solidity 源码经过编译器生成 Bytecode 和 ABI"></p>
+<details class="note default"><summary><p>编译成功后，链上已经有这个合约了吗？</p>
+</summary>
+<p>这时得到的是本地编译产物。合约创建成功后，链上才有可按地址调用的实例和初始 Storage。</p>
+
+</details>
+
+<h4 id="部署：构造函数与两种字节码"><a href="#部署：构造函数与两种字节码" class="headerlink" title="部署：构造函数与两种字节码"></a>部署：构造函数与两种字节码</h4><p>外部账户直接部署时，创建交易携带初始化代码和编码后的构造参数。EVM 执行初始化代码，在这里运行 <code>constructor</code> 设置初始值。初始化代码返回的<strong>运行时代码</strong>随新合约账户存储，供后续调用使用。部署消耗 Gas，编译本身没有链上手续费。工厂合约也可以在一笔交易的执行过程中创建合约。<br><img src="/img/articles/ethereum-contracts/contract-deploy.svg" alt="部署流程：EOA 签名提交，EVM 初始化并生成合约实例"></p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br></pre></td><td class="code"><pre><span class="line">// SPDX-License-Identifier: MIT</span><br><span class="line">pragma solidity ^0.8.20;</span><br><span class="line">contract Counter &#123;</span><br><span class="line">    uint256 public count;</span><br><span class="line">    constructor(uint256 initialValue) &#123;</span><br><span class="line">        count = initialValue;</span><br><span class="line">    &#125;</span><br><span class="line">    function increment() external &#123;</span><br><span class="line">        count++;</span><br><span class="line">    &#125;</span><br><span class="line">    function getCount() external view returns (uint256) &#123;</span><br><span class="line">        return count;</span><br><span class="line">    &#125;</span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>
+<p>部署时传入 10，<code>count</code> 初始为 10。下面的模拟器固定传入 0，方便跟踪第一次写入。</p>
+<h4 id="执行：写入和只读"><a href="#执行：写入和只读" class="headerlink" title="执行：写入和只读"></a>执行：写入和只读</h4><p><code>increment()</code> 经链上交易成功执行后，<code>count</code> 增加 1，新值留在 Storage。通过 RPC 的 <code>eth_call</code> 调用 <code>getCount()</code> 时，节点模拟执行并返回当前值，状态不变，调用者无需支付链上手续费。放在链上交易内部的读取仍然计量 Gas。</p>
+<section class="ethereum-widget" data-contract-lifecycle aria-label="Counter 生命周期模拟器">
+<header><strong>Counter 生命周期模拟器</strong></header>
+<ol class="ethereum-stage-list" aria-label="当前阶段"><li aria-current="step">源代码</li><li>编译</li><li>部署</li><li>调用</li></ol>
+<dl class="ethereum-lesson-stats">
+<div><dt>ABI</dt><dd data-life-abi>尚未生成</dd></div>
+<div><dt>Bytecode</dt><dd data-life-bytecode>尚未生成</dd></div>
+<div><dt>合约账户</dt><dd data-life-account>未部署</dd></div>
+<div><dt>Storage</dt><dd data-life-storage>尚无链上状态</dd></div>
+</dl>
+<div class="ethereum-widget-actions"><button type="button" data-life-compile>编译</button><button type="button" data-life-deploy disabled>部署</button><button type="button" data-life-increment disabled>increment() +1</button><button type="button" data-life-read disabled>getCount() 读取</button><button type="button" data-life-reset>重置</button></div>
+<p data-life-result role="status">等待编译 Counter.sol。</p>
+</section>
+
+<h4 id="销毁：历史机制与-EIP-6780"><a href="#销毁：历史机制与-EIP-6780" class="headerlink" title="销毁：历史机制与 EIP-6780"></a>销毁：历史机制与 EIP-6780</h4><p>传统生命周期中的销毁涉及转移余额、删除代码和存储，历史交易仍留在链上。现代题目还要判断执行销毁的交易是否就是创建合约的那一笔。<a target="_blank" rel="noopener" href="https://eips.ethereum.org/EIPS/eip-6780">EIP-6780</a></p>
+<div class="tabs" id="chapter-two-selfdestruct"><ul class="nav-tabs"><li class="tab active"><a href="#chapter-two-selfdestruct-1">历史机制</a></li><li class="tab"><a href="#chapter-two-selfdestruct-2">EIP-6780 后</a></li></ul><div class="tab-content"><div class="tab-pane active" id="chapter-two-selfdestruct-1"><p><code>SELFDESTRUCT</code> 停止当前执行帧，把余额转给指定目标，并按当时规则删除合约账户、代码与存储。历史记录仍可查。</p></div><div class="tab-pane" id="chapter-two-selfdestruct-2"><p>对于在此前交易中已经部署的合约，指令仍会终止当前执行帧并转移余额，账户、代码和存储保留。只有合约在<strong>创建它的同一笔交易</strong>中执行该指令，旧式删除行为才适用。</p></div></div></div>
+
+<h3 id="2-3-智能合约编程语言"><a href="#2-3-智能合约编程语言" class="headerlink" title="2.3 智能合约编程语言"></a>2.3 智能合约编程语言</h3><p>以太坊主网采用账户模型和 PoS，合约由 EVM 执行，实际计算受 Gas 限制。Fabric、Corda、Stellar、Rootstock 等平台采用不同的网络或执行模型。下面四种语言主要按在以太坊生态中的用途来区分。</p>
+<ul class="ethereum-card-grid" aria-label="以太坊合约语言对比">
+<li><strong>Solidity</strong><span>静态检查类型，支持合约、继承等面向对象特性，是本课程的主要语言。</span></li>
+<li><strong>Vyper</strong><span>语法接近 Python，偏向简洁和可审计，限制继承等复杂特性。</span></li>
+<li><strong>Yul+</strong><span>在 Yul 基础上扩展的低级语言，适合阅读底层逻辑和讨论 Gas 优化。</span></li>
+<li><strong>Fe</strong><span>以太坊合约语言。早期项目与使用 Rust 实现 Vyper 编译器的尝试有关。</span></li>
+</ul>
+
+<p><strong>静态类型</strong>关注何时确定和检查类型，<strong>强类型</strong>关注允许哪些操作与转换。把字符串直接赋给声明为 <code>uint256</code> 的变量，会在编译时因类型不匹配被拒绝。</p>
+<h3 id="2-4-智能合约开发工具"><a href="#2-4-智能合约开发工具" class="headerlink" title="2.4 智能合约开发工具"></a>2.4 智能合约开发工具</h3><table>
+<thead>
+<tr>
+<th>工具</th>
+<th>主要职责</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Gitee</td>
+<td>远程代码托管、任务与团队协作</td>
+</tr>
+<tr>
+<td>Git</td>
+<td>分布式版本控制，管理提交记录和分支</td>
+</tr>
+<tr>
+<td>TortoiseGit</td>
+<td>Windows 上的 Git 图形界面</td>
+</tr>
+<tr>
+<td>Remix IDE &#x2F; Remix Desktop</td>
+<td>浏览器或桌面版集成开发环境，编写、编译、部署、测试、调用和调试合约</td>
+</tr>
+<tr>
+<td>Truffle &#x2F; Hardhat</td>
+<td>工程化开发框架，组织编译、部署脚本与测试</td>
+</tr>
+<tr>
+<td>Node.js</td>
+<td>基于 V8 的 JavaScript 运行环境，用于运行开发框架和脚本</td>
+</tr>
+<tr>
+<td>Cygwin</td>
+<td>在 Windows 提供类 Unix&#x2F;POSIX 的环境和工具</td>
+</tr>
+<tr>
+<td>WSL</td>
+<td>Windows Subsystem for Linux，允许在 Windows 使用 Linux 环境。WSL 2 使用轻量虚拟机运行 Linux 内核</td>
+</tr>
+</tbody></table>
+<p>区分三层：<strong>项目文件 → Hardhat 或 Truffle → Node.js</strong>。Node.js 运行 JavaScript，链上的 EVM 运行合约字节码。Git 负责版本记录，Gitee 可以充当远端，TortoiseGit 则把 Git 操作呈现在界面上。<a target="_blank" rel="noopener" href="https://learn.microsoft.com/en-us/windows/wsl/compare-versions">WSL 版本对比</a><br><strong>Remix 操作路径</strong>：在 File Explorer 写好 <code>.sol</code> → 用 Solidity Compiler 选版本并编译 → 在 Deploy &amp; Run Transactions 选环境与账户 → 填构造参数并部署 → 在 Deployed Contracts 调用函数。Environment 决定在哪个环境运行，Account 是发送者，Gas Limit 限制可消耗的 Gas，Value 是随交易传入的 ETH 金额，与执行手续费分别计算。<a target="_blank" rel="noopener" href="https://remix-ide.readthedocs.io/en/latest/run.html">Remix 部署与运行</a></p>
+<h3 id="本章自测"><a href="#本章自测" class="headerlink" title="本章自测"></a>本章自测</h3><section class="ethereum-widget" data-ethereum-quiz data-questions="/lesson-data/ethereum-contracts.json" aria-label="第二章客观题">
+<header><strong>第二章客观题 · 70 分</strong></header>
+<button type="button" data-quiz-load>开始答题</button>
+<p data-quiz-status role="status"></p>
+<div data-quiz-groups></div>
+</section>
+
+<p><strong>第 15 题</strong>　写出合约生命周期的四个阶段和各自的作用，说明 ABI 与 Bytecode 的区别。</p>
+<details class="ethereum-review-answer">
+<summary>查看第 15 题答案</summary>
+<p>编译将源码变成 ABI 与字节码。部署执行初始化代码和构造函数，建立可调用实例。执行时由 EVM 处理调用，可返回数据、更新状态或写入日志。传统模型的销毁可以转移余额并按相应规则删除账户数据，现代规则需判断是否与创建在同一笔交易。ABI 供调用方按规则编码和解码，Bytecode 提供 EVM 指令。</p>
+</details>
+
+<p><strong>第 16 题</strong>　代码存在哪里、在哪里运行、由什么触发？为什么「自动执行」不等于「自行在后台执行」？</p>
+<details class="ethereum-review-answer">
+<summary>查看第 16 题答案</summary>
+<p>运行时代码关联到合约账户，EVM 按统一规则运行代码。调用来自已签名的顶层交易或执行期间的消息调用。自动执行描述的是触发之后按条件和代码处理业务，部署本身只建立了可调用的实例。</p>
+</details>
+
+
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+          <div class="post-tags">
+              <a href="/tags/%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6/" rel="tag"># 智能合约</a>
+              <a href="/tags/%E4%BB%A5%E5%A4%AA%E5%9D%8A/" rel="tag"># 以太坊</a>
+              <a href="/tags/EVM/" rel="tag"># EVM</a>
+              <a href="/tags/Gas/" rel="tag"># Gas</a>
+          </div>
+
+        
+
+          <div class="post-nav">
+            <div class="post-nav-item">
+                <a href="/2026/11/27/%E5%85%B6%E4%BB%96/%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1%E5%88%86%E6%9E%90/" rel="prev" title="数理统计分析">
+                  <i class="fa fa-angle-left"></i> 数理统计分析
+                </a>
+            </div>
+            <div class="post-nav-item">
+            </div>
+          </div>
+    </footer>
+  </article>
+</div>
+
+
+
+
+
+
+</div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+
+  <div class="copyright">
+    &copy; 
+    <span itemprop="copyrightYear">2026</span>
+    <span class="with-love">
+      <i class="fa fa-heart"></i>
+    </span>
+    <span class="author" itemprop="copyrightHolder">March</span>
+  </div>
+  <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 强力驱动
+  </div>
+
+    </div>
+  </footer>
+
+  
+  <div class="toggle sidebar-toggle" role="button">
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+  </div>
+  <div class="sidebar-dimmer"></div>
+  <div class="back-to-top" role="button" aria-label="返回顶部">
+    <i class="fa fa-arrow-up fa-lg"></i>
+    <span>0%</span>
+  </div>
+  <div class="reading-progress-bar"></div>
+
+<noscript>
+  <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
+</noscript>
+
+</body>
+</html>

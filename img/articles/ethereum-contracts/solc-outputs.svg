@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 255" width="680" height="510" font-family="system-ui, sans-serif" color="#0d0d0d" fill="currentColor" text-anchor="middle">
+  <title>Solidity 编译输出 Bytecode 与 ABI</title>
+  <rect width="340" height="255" rx="8" fill="#fff"/>
+  <rect x="65" y="4" width="210" height="43" rx="6" stroke="#7895B4" fill="#7895B4" fill-opacity=".12"/>
+  <text x="170" y="22" font-size="13" font-weight="bold">Counter.sol</text>
+  <text x="170" y="37" font-size="10.5">Solidity 源代码</text>
+  <path d="M170 47 V64 l-4 -5 m4 5 l4 -5" stroke="currentColor" fill="none"/>
+  <rect x="65" y="66" width="210" height="40" rx="6" stroke="#7895B4" fill="#7895B4" fill-opacity=".22"/>
+  <text x="170" y="90" font-size="13" font-weight="bold">Solidity Compiler（solc）</text>
+  <path d="M170 106 V119 H84 V133 M170 119 H256 V133" stroke="currentColor" fill="none"/>
+  <rect x="3" y="135" width="162" height="76" rx="6" stroke="#7895B4" fill="#7895B4" fill-opacity=".1"/>
+  <text x="84" y="155" font-size="13" font-weight="bold">Bytecode</text>
+  <text x="84" y="174" font-size="11">6080604052...</text>
+  <text x="84" y="194" font-size="11">提供 EVM 指令</text>
+  <rect x="175" y="135" width="162" height="76" rx="6" stroke="#539480" fill="#539480" fill-opacity=".1"/>
+  <text x="256" y="155" font-size="13" font-weight="bold">ABI</text>
+  <text x="256" y="174" font-size="11">JSON 接口描述</text>
+  <text x="256" y="194" font-size="11">描述调用方式</text>
+  <path d="M84 211 V225 M256 211 V225" stroke="currentColor" fill="none"/>
+  <text x="84" y="241" font-size="11">供合约部署和执行</text>
+  <text x="256" y="241" font-size="11">供外部程序交互</text>
+</svg>

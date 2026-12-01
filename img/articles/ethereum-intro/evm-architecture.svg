@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="566" viewBox="0 0 340 283" font-family="system-ui, Microsoft YaHei, sans-serif" fill="#20262d">
+  <title>以太坊虚拟机数据区域</title>
+  <rect x="3" y="4" width="334" height="274" rx="9" stroke="#7895b4" stroke-width="1.5" fill="#f8fafc"/>
+  <rect x="15" y="38" width="310" height="33" rx="5" fill="#e2ebf4" stroke="#7895b4"/>
+  <path d="M170 71 V87 l-4 -5 m4 5 l4 -5" stroke="#20262d" fill="none"/>
+  <rect x="15" y="88" width="310" height="38" rx="5" stroke="#7895b4" fill="#eef3f8"/>
+  <path d="M64 126 V144 l-4 -5 m4 5 l4 -5" stroke="#648cb8" fill="none"/>
+  <path d="M170 126 V144 l-4 -5 m4 5 l4 -5" stroke="#539480" fill="none"/>
+  <path d="M276 126 V144 l-4 -5 m4 5 l4 -5" stroke="#b4894e" fill="none"/>
+  <rect x="15" y="145" width="98" height="114" rx="6" fill="#eaf1f8" stroke="#648cb8"/>
+  <rect x="121" y="145" width="98" height="114" rx="6" fill="#e8f2ed" stroke="#539480"/>
+  <rect x="227" y="145" width="98" height="114" rx="6" fill="#f7f0e5" stroke="#b4894e"/>
+  <g text-anchor="middle" font-size="10.5">
+    <text x="170" y="24" font-size="13" font-weight="700">Ethereum Virtual Machine</text>
+    <text x="170" y="59" font-size="12">EVM Code（字节码）</text>
+    <text x="170" y="103" font-size="11">指令执行</text>
+    <text x="170" y="118">PC 程序计数器 · Gas 剩余量</text>
+    <text x="64" y="164" font-size="13" font-weight="700">Stack</text><text x="64" y="181">堆栈</text>
+    <text x="64" y="203">中间运算</text><text x="64" y="221">256 位元素</text><text x="64" y="239">最多 1024 项</text>
+    <text x="170" y="164" font-size="13" font-weight="700">Memory</text><text x="170" y="181">内存</text>
+    <text x="170" y="203">临时数据</text><text x="170" y="221">按字节寻址</text><text x="170" y="239">调用结束清除</text>
+    <text x="276" y="164" font-size="13" font-weight="700">Storage</text><text x="276" y="181">存储</text>
+    <text x="276" y="203">合约状态</text><text x="276" y="221">256 位键值</text><text x="276" y="239">跨交易保存</text>
+  </g>
+</svg>

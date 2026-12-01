@@ -1,338 +1,526 @@
-<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>March - 流水不争先，争的是滔滔不绝。</title><meta name="author" content="March"><meta name="copyright" content="March"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta property="og:type" content="website">
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: dark)"><meta name="generator" content="Hexo 7.3.0">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/img/site/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="/img/site/favicon.ico">
+  <link rel="mask-icon" href="/images/logo.svg" color="#222">
+
+<link rel="stylesheet" href="/css/main.css">
+
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha256-VHqXKFhhMxcpubYf9xiWdCiojEbY9NexQ4jh8AxbvcM=" crossorigin="anonymous">
+
+<script class="next-config" data-name="main" type="application/json">{"hostname":"0xmarch-food.github.io","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.24.0","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":null},"fold":{"enable":false,"height":500},"language":true},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":false,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"},"path":"/search.json","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
+
+    <meta name="description" content="March 的学习笔记，记录区块链、前后端开发和 AI 实践。">
+<meta property="og:type" content="website">
 <meta property="og:title" content="March">
-<meta property="og:url" content="http://example.com/index.html">
+<meta property="og:url" content="https://0xmarch-food.github.io/index.html">
 <meta property="og:site_name" content="March">
+<meta property="og:description" content="March 的学习笔记，记录区块链、前后端开发和 AI 实践。">
 <meta property="og:locale" content="zh_CN">
-<meta property="og:image" content="http://example.com/img/avatar.jpg">
 <meta property="article:author" content="March">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:image" content="http://example.com/img/avatar.jpg"><script type="application/ld+json">{
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "March",
-  "alternateName": [
-    "流水不争先，争的是滔滔不绝。",
-    "example.com"
-  ],
-  "url": "http://example.com/"
-}</script><link rel="shortcut icon" href="/img/favicon.ico"><link rel="canonical" href="http://example.com/index.html"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><link rel="stylesheet" href="/css/index.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free/css/all.min.css"><script>
-    (() => {
-      
-    const saveToLocal = {
-      set: (key, value, ttl) => {
-        if (!ttl) return
-        const expiry = Date.now() + ttl * 86400000
-        localStorage.setItem(key, JSON.stringify({ value, expiry }))
-      },
-      get: key => {
-        const itemStr = localStorage.getItem(key)
-        if (!itemStr) return undefined
-        const { value, expiry } = JSON.parse(itemStr)
-        if (Date.now() > expiry) {
-          localStorage.removeItem(key)
-          return undefined
-        }
-        return value
-      }
-    }
 
-    window.btf = {
-      saveToLocal,
-      getScript: (url, attr = {}) => new Promise((resolve, reject) => {
-        const script = document.createElement('script')
-        script.src = url
-        script.async = true
-        Object.entries(attr).forEach(([key, val]) => script.setAttribute(key, val))
-        script.onload = script.onreadystatechange = () => {
-          if (!script.readyState || /loaded|complete/.test(script.readyState)) resolve()
-        }
-        script.onerror = reject
-        document.head.appendChild(script)
-      }),
-      getCSS: (url, id) => new Promise((resolve, reject) => {
-        const link = document.createElement('link')
-        link.rel = 'stylesheet'
-        link.href = url
-        if (id) link.id = id
-        link.onload = link.onreadystatechange = () => {
-          if (!link.readyState || /loaded|complete/.test(link.readyState)) resolve()
-        }
-        link.onerror = reject
-        document.head.appendChild(link)
-      }),
-      addGlobalFn: (key, fn, name = false, parent = window) => {
-        if (!false && key.startsWith('pjax')) return
-        const globalFn = parent.globalFn || {}
-        globalFn[key] = globalFn[key] || {}
-        globalFn[key][name || Object.keys(globalFn[key]).length] = fn
-        parent.globalFn = globalFn
-      }
-    }
+
+<link rel="canonical" href="https://0xmarch-food.github.io/">
+
+
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":true,"isPost":false,"lang":"zh-CN","comments":"","permalink":"","path":"index.html","title":""}</script>
+
+<script class="next-config" data-name="calendar" type="application/json">""</script>
+<title>March - 流水不争先，争的是滔滔不绝。</title>
   
-      
-      const activateDarkMode = () => {
-        document.documentElement.setAttribute('data-theme', 'dark')
-        if (document.querySelector('meta[name="theme-color"]') !== null) {
-          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0d0d0d')
-        }
-      }
-      const activateLightMode = () => {
-        document.documentElement.setAttribute('data-theme', 'light')
-        if (document.querySelector('meta[name="theme-color"]') !== null) {
-          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#ffffff')
-        }
-      }
 
-      btf.activateDarkMode = activateDarkMode
-      btf.activateLightMode = activateLightMode
 
-      const theme = saveToLocal.get('theme')
-    
-          theme === 'dark' ? activateDarkMode() : theme === 'light' ? activateLightMode() : null
+
+
+
+
+
+
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js" integrity="sha256-XL2inqUJaslATFnHdJOi9GfQ60on8Wx1C2H8DYiN1xY=" crossorigin="anonymous" defer></script>
+<script src="/js/utils.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-generator-searchdb/1.5.0/search.js" integrity="sha256-xFC6PJ82SL9b3WkGjFavNiA9gm5z6UBxWPiu4CYjptg=" crossorigin="anonymous" defer></script>
+<script src="/js/third-party/search/local-search.js" defer></script>
+
+
+
+
+
+
+
+  
+
+
+
+
+<link rel="stylesheet" href="/css/article-image-resize.css">
+<script src="/js/article-image-resize.js" defer></script>
+
+<link rel="stylesheet" href="/css/next-home.css">
+
+
+<style>
+  .main-inner.post .post-body[itemprop="articleBody"] {
+    font-size: 0.9375rem;
+  }
+
+  .sidebar .post-toc .nav > .nav-item > .nav-child {
+    height: auto;
+    opacity: 1;
+    overflow: visible;
+    visibility: visible;
+    transition: none;
+  }
+</style>
+
+  <noscript>
+    <link rel="stylesheet" href="/css/noscript.css">
+  </noscript>
+</head>
+
+<body itemscope itemtype="http://schema.org/WebPage">
+  <div class="headband"></div>
+
+  <main class="main">
+    <div class="column">
+      <header class="header" itemscope itemtype="http://schema.org/WPHeader"><div class="site-brand-container">
+  <div class="site-nav-toggle">
+    <div class="toggle" aria-label="切换导航栏" role="button">
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+    </div>
+  </div>
+
+  <div class="site-meta">
+
+    <a href="/" class="brand" rel="start">
+      <i class="logo-line"></i>
+      <h1 class="site-title">March</h1>
+      <i class="logo-line"></i>
+    </a>
+      <p class="site-subtitle" itemprop="description">流水不争先，争的是滔滔不绝。</p>
+  </div>
+
+  <div class="site-nav-right">
+    <div class="toggle popup-trigger" aria-label="搜索" role="button">
+        <i class="fa fa-search fa-fw fa-lg"></i>
+    </div>
+  </div>
+</div>
+
+
+
+<nav class="site-nav">
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首页</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>关于</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>标签<span class="badge">47</span></a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分类<span class="badge">5</span></a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>归档<span class="badge">30</span></a></li><li class="menu-item menu-item-友链"><a href="/link/" rel="section"><i class="fa fa-link fa-fw"></i>友链</a></li>
+      <li class="menu-item menu-item-search">
+        <a role="button" class="popup-trigger"><i class="fa fa-search fa-fw"></i>搜索
+        </a>
+      </li>
+  </ul>
+</nav>
+
+
+
+  <div class="search-pop-overlay">
+    <div class="popup search-popup">
+      <div class="search-header">
+        <span class="search-icon">
+          <i class="fa fa-search"></i>
+        </span>
+        <div class="search-input-container">
+          <input autocomplete="off" autocapitalize="off" maxlength="80"
+                placeholder="搜索..." spellcheck="false"
+                type="search" class="search-input">
+        </div>
+        <span class="popup-btn-close" role="button">
+          <i class="fa fa-times-circle"></i>
+        </span>
+      </div>
+      <div class="search-result-container">
+        <div class="search-result-icon">
+          <i class="fa fa-spinner fa-pulse fa-5x"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</header>
         
-      
-      const asideStatus = saveToLocal.get('aside-status')
-      if (asideStatus !== undefined) {
-        document.documentElement.classList.toggle('hide-aside', asideStatus === 'hide')
-      }
+  <aside class="sidebar">
+
+    <div class="sidebar-inner sidebar-overview-active">
+      <ul class="sidebar-nav">
+        <li class="sidebar-nav-toc">
+          文章目录
+        </li>
+        <li class="sidebar-nav-overview">
+          站点概览
+        </li>
+      </ul>
+
+      <div class="sidebar-panel-container">
+        <!--noindex-->
+        <div class="post-toc-wrap sidebar-panel">
+        </div>
+        <!--/noindex-->
+
+        <div class="site-overview-wrap sidebar-panel">
+          <div class="site-author animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
+    <img class="site-author-image" itemprop="image" alt="March"
+      src="/img/site/avatar.jpg">
+  <p class="site-author-name" itemprop="name">March</p>
+  <div class="site-description" itemprop="description">March 的学习笔记，记录区块链、前后端开发和 AI 实践。</div>
+</div>
+<div class="site-state-wrap animated">
+  <nav class="site-state">
+      <div class="site-state-item site-state-posts">
+        <a href="/archives/">
+          <span class="site-state-item-count">30</span>
+          <span class="site-state-item-name">日志</span>
+        </a>
+      </div>
+      <div class="site-state-item site-state-categories">
+          <a href="/categories/">
+        <span class="site-state-item-count">5</span>
+        <span class="site-state-item-name">分类</span></a>
+      </div>
+      <div class="site-state-item site-state-tags">
+          <a href="/tags/">
+        <span class="site-state-item-count">47</span>
+        <span class="site-state-item-name">标签</span></a>
+      </div>
+  </nav>
+</div>
+  <div class="links-of-author animated">
+      <span class="links-of-author-item">
+        <a href="https://github.com/0xMarch-food" title="GitHub → https:&#x2F;&#x2F;github.com&#x2F;0xMarch-food" rel="noopener me" target="_blank"><i class="fab fa-github fa-fw"></i>GitHub</a>
+      </span>
+  </div>
+
+        </div>
+      </div>
+    </div>
+
     
-      
-    const detectApple = () => {
-      if (/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) {
-        document.documentElement.classList.add('apple')
-      }
-    }
-    detectApple()
+  </aside>
+
+    </div>
+
+    <div class="main-inner index home-feed">
+
   
-    })()
-  </script><script>const GLOBAL_CONFIG = {
-  root: '/',
-  algolia: undefined,
-  localSearch: undefined,
-  translate: {"defaultEncoding":2,"translateDelay":0,"msgToTraditionalChinese":"繁","msgToSimplifiedChinese":"簡"},
-  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false,"highlightFullpage":false,"highlightMacStyle":false},
-  copy: {
-    success: '复制成功',
-    error: '复制失败',
-    noSupport: '浏览器不支持'
-  },
-  relativeDate: {
-    homepage: false,
-    post: false
-  },
-  runtime: '',
-  dateSuffix: {
-    just: '刚刚',
-    min: '分钟前',
-    hour: '小时前',
-    day: '天前',
-    month: '个月前'
-  },
-  copyright: undefined,
-  lightbox: 'null',
-  Snackbar: undefined,
-  infinitegrid: {
-    js: 'https://cdn.jsdelivr.net/npm/@egjs/infinitegrid/dist/infinitegrid.min.js',
-    buttonText: '加载更多'
-  },
-  isPhotoFigcaption: false,
-  islazyloadPlugin: false,
-  isAnchor: false,
-  percent: {
-    toc: true,
-    rightside: true,
-  },
-  autoDarkmode: false
-}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
-  title: 'March',
-  isHighlightShrink: false,
-  isToc: false,
-  pageType: 'home'
-}</script><link rel="stylesheet" href="/css/article-image-resize.css"><meta name="generator" content="Hexo 7.3.0"></head><body><div id="web_bg" style="background-image: url(/img/background.jpg);"></div><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img text-center"><img src="/img/avatar.jpg" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="site-data text-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">28</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">45</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">5</div></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> 时间轴</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></div><div class="menus_item"><a class="site-page" href="/link/"><i class="fa-fw fas fa-link"></i><span> 友链</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> 关于</span></a></div></div></div></div><div class="page" id="body-wrap"><header class="full_page" id="page-header" style="background-image: url(/img/top.jpg);"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/"><span class="site-name">March</span></a></span><div id="menus"><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> 时间轴</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></div><div class="menus_item"><a class="site-page" href="/link/"><i class="fa-fw fas fa-link"></i><span> 友链</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> 关于</span></a></div></div><div id="toggle-menu"><span class="site-page"><i class="fas fa-bars fa-fw"></i></span></div></div></nav><div id="site-info"><h1 id="site-title">March</h1><div id="site-subtitle"><span id="subtitle"></span></div></div><div id="scroll-down"><i class="fas fa-angle-down scroll-down-effects"></i></div></header><main class="layout" id="content-inner"><div class="recent-posts nc" id="recent-posts"><div class="recent-post-items"><div class="recent-post-item"><div class="post_cover left"><a href="/2026/11/26/%E5%8C%BA%E5%9D%97%E9%93%BE/%E5%8C%BA%E5%9D%97%E9%93%BE%E4%B8%93%E4%B8%9A%E5%89%8D%E6%B2%BF/" title="区块链专业前沿"><img class="post-bg" src="/img/xixi.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="区块链专业前沿"></a></div><div class="recent-post-info"><a class="article-title" href="/2026/11/26/%E5%8C%BA%E5%9D%97%E9%93%BE/%E5%8C%BA%E5%9D%97%E9%93%BE%E4%B8%93%E4%B8%9A%E5%89%8D%E6%B2%BF/" title="区块链专业前沿">区块链专业前沿</a><div class="article-meta-wrap"><span class="post-meta-date"><i class="far fa-calendar-alt"></i><span class="article-meta-label">发表于</span><time datetime="2026-11-25T16:00:00.000Z" title="发表于 2026-11-26 00:00:00">2026-11-26</time></span><span class="article-meta"><span class="article-meta-separator">|</span><i class="fas fa-inbox"></i><a class="article-meta__categories" href="/categories/%E5%8C%BA%E5%9D%97%E9%93%BE/">区块链</a></span><span class="article-meta tags"><span class="article-meta-separator">|</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/Web3/">Web3</a><span class="article-meta-link">•</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/%E5%A4%A7%E5%AD%A6%E8%AF%BE%E7%A8%8B/">大学课程</a></span></div><div class="content">从 Web3 看区块链的用途Web1.0 主要是浏览发布者提供的页面，Web2.0 中用户也生产内容，Web3 则尝试让一部分身份、资产和应用状态可以由用户控制，并在不同应用中验证或使用。 比特币展示了在开放网络中记账与转移价值的方式，以太坊把这种共同维护的状态扩展到可编程合约，后续公链和联盟链再把重点放在性能、治理、跨组织协作等不同问题上。以太坊主网于 2015 年以 Frontier 启动，2022 年通过 The Merge 更换共识机制，已有的执行层历史得以延续。 以太坊发布记录 · The Merge    名词 它指什么 例子    DApp 由分布式网络执行部分核心逻辑的应用 用户用钱包连接一个链上应用   DeFi、GameFi 区块链金融、区块链游戏经济等应用领域 合约兑换、借贷、游戏道具流转   NFT 有可区分标识的非同质化通证 某个合约下的 tokenId 对应一个凭证   DAO 用社区规则、提案、投票等方式开展治理的组织形式 社区表决公共资金如何使用   EIP、ERC 以太坊改进提案及应用层标准体系 EIP-1559 是费用机制提案，ERC-20、7...</div></div></div><div class="recent-post-item"><div class="post_cover right"><a href="/2026/10/20/AI/%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%B5%81%E9%87%8F%E5%A4%9A%E5%88%86%E7%B1%BB%E5%85%A5%E4%BE%B5%E6%A3%80%E6%B5%8B/" title="机器人流量多分类入侵检测"><img class="post-bg" src="/img/post24.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="机器人流量多分类入侵检测"></a></div><div class="recent-post-info"><a class="article-title" href="/2026/10/20/AI/%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%B5%81%E9%87%8F%E5%A4%9A%E5%88%86%E7%B1%BB%E5%85%A5%E4%BE%B5%E6%A3%80%E6%B5%8B/" title="机器人流量多分类入侵检测">机器人流量多分类入侵检测</a><div class="article-meta-wrap"><span class="post-meta-date"><i class="far fa-calendar-alt"></i><span class="article-meta-label">发表于</span><time datetime="2026-10-20T12:41:06.508Z" title="发表于 2026-10-20 20:41:06">2026-10-20</time></span><span class="article-meta"><span class="article-meta-separator">|</span><i class="fas fa-inbox"></i><a class="article-meta__categories" href="/categories/AI/">AI</a></span><span class="article-meta tags"><span class="article-meta-separator">|</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/%E6%B5%81%E9%87%8F%E5%88%86%E7%B1%BB/">流量分类</a><span class="article-meta-link">•</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/%E5%AE%89%E5%85%A8/">安全</a><span class="article-meta-link">•</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/%E5%AE%9E%E9%AA%8C%E8%AE%B0%E5%BD%95/">实验记录</a></span></div><div class="content">1. 目标利用机器人网络流量识别不同攻击类型，验证DPHF能否通过联合建模“数据包内容”和“通信行为”提高分类效果，并分析各模块的作用及计算开销。 2. 对比方法 NetMamba：利用Mamba结构学习流量字节序列特征。 ET-BERT：通过预训练学习上下文数据报表示，再针对目标任务微调。 TFE-GNN：利用图神经网络提取报头与载荷特征，并进行融合和时序建模。  3. 数据集   数据集 采集场景 分类    NAVBOT25 ROS1移动机器人自主导航场景 正常与不同攻击类型的8分类   ROSIDS23 包含机械臂、控制器和ROS Master的实验环境 正常与不同攻击类型的5分类   4. 实验流程 读取原始PCAP：获得数据包及其时间、方向等信息。  提取TCP流样本：按照双向通信关系重建网络流，并依据标注确定类别。  划分数据池：按同一捕获场景中的5分钟时间块分组，兼顾类别比例划分训练池、验证池和测试池，减少相近样本被随机打散的问题。  公共预处理：清洗直接标识字段，每流最多保留50个包，每包保留80字节报头和256字节载荷，统一存储为HDF5格式。  分层抽样：从...</div></div></div><div class="recent-post-item"><div class="post_cover left"><a href="/2026/07/28/AI/%E6%99%BA%E8%83%BD%E4%BD%93/" title="智能体"><img class="post-bg" src="/img/xixi.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="智能体"></a></div><div class="recent-post-info"><a class="article-title" href="/2026/07/28/AI/%E6%99%BA%E8%83%BD%E4%BD%93/" title="智能体">智能体</a><div class="article-meta-wrap"><span class="post-meta-date"><i class="far fa-calendar-alt"></i><span class="article-meta-label">发表于</span><time datetime="2026-07-28T07:39:22.915Z" title="发表于 2026-07-28 15:39:22">2026-07-28</time></span><span class="article-meta"><span class="article-meta-separator">|</span><i class="fas fa-inbox"></i><a class="article-meta__categories" href="/categories/AI/">AI</a></span><span class="article-meta tags"><span class="article-meta-separator">|</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/AI-Agent/">AI Agent</a><span class="article-meta-link">•</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/%E5%A4%A7%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B/">大语言模型</a><span class="article-meta-link">•</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/%E5%B7%A5%E5%85%B7%E8%B0%83%E7%94%A8/">工具调用</a></span></div><div class="content">Agent 可以看成能交互与任务执行循环的外壳，壳里面挂载大模型、记忆、工具。这个壳只负责流程调度，大模型负责思考决策。 比如ClaudeCode+deepseekV4pro就是说ClaudeCode这个外壳接入ds大模型。  比如Nuwax就可以搭建自己的智能体。https://agent.nuwax.com用户使用手册https://nuwax.com/user-manual.html  NUWAX平台现在把智能体大致分成：  问答型 Agent 通用型 Agent AgentFlow AgentGroup  在Nuwax里面，Agent 是员工，AgentGroup 是一个团队，AgentFlow 是团队的SOP流程图。 System Prompt 系统提示词：定义Agent角色、能用什么工具，属于底层预设，用户看不见，最先给到模型。User Prompt 用户提示词：就是用户发出去的问题、指令。 工作流：一套预先规定好任务先做什么、再做什么、分支怎么走、循环多少次的执行流程。 </div></div></div><div class="recent-post-item"><div class="post_cover right"><a href="/2026/06/20/%E5%8C%BA%E5%9D%97%E9%93%BE/%E5%8C%BA%E5%9D%97%E9%93%BE%E5%8E%9F%E7%90%86/" title="区块链原理"><img class="post-bg" src="/img/xixi.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="区块链原理"></a></div><div class="recent-post-info"><a class="article-title" href="/2026/06/20/%E5%8C%BA%E5%9D%97%E9%93%BE/%E5%8C%BA%E5%9D%97%E9%93%BE%E5%8E%9F%E7%90%86/" title="区块链原理">区块链原理</a><div class="article-meta-wrap"><span class="post-meta-date"><i class="far fa-calendar-alt"></i><span class="article-meta-label">发表于</span><time datetime="2026-06-20T08:02:35.000Z" title="发表于 2026-06-20 16:02:35">2026-06-20</time></span><span class="article-meta"><span class="article-meta-separator">|</span><i class="fas fa-inbox"></i><a class="article-meta__categories" href="/categories/%E5%8C%BA%E5%9D%97%E9%93%BE/">区块链</a></span><span class="article-meta tags"><span class="article-meta-separator">|</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/%E5%A4%A7%E5%AD%A6%E8%AF%BE%E7%A8%8B/">大学课程</a><span class="article-meta-link">•</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/%E6%AF%94%E7%89%B9%E5%B8%81/">比特币</a><span class="article-meta-link">•</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/%E5%85%B1%E8%AF%86%E6%9C%BA%E5%88%B6/">共识机制</a></span></div><div class="content">区块链技术概述区块链，这个概念最早出现于2008年10月31日（北美东部时间）署名“中本聪”的作者发表的比特币系统技术白皮书《比特币：一种点对点的电子现金系统》（Bitcoin: A Peer-to-Peer Electronic Cash System），在该白皮书中首次提出区块链是一种用于记录交易账本的数据结构。 2019年10月25日，习近平在中央政治局第十八次集体学习时强调把区块链作为核心技术自主创新重要突破口，加快推动区块链技术和产业创新发展。 区块链技术背景（1）随着人类处理大数据的数量、质量和速度的能力不断增强，推动人类经济形态由工业经济向数字经济形态转化，数字技术被广泛使用并由此带来了整个经济环境和经济活动的根本变化。（2）企业、消费者和政府之间通过网络进行的交易迅速增长，必须极大地降低社会交易成本，提高资源优化配置效率，才能提高产品、企业、产业附加值，推动社会生产力快速发展。（3）人类社会交易是个体或组织的价值创造、价值交换与价值记录的过程。在这个过程中，所有环节的“可信”是有效社会交易活动的前提与基础，信任是确保人类社会交易甚至生产关系得以维系发展的核心要素。...</div></div></div><div class="recent-post-item"><div class="post_cover left"><a href="/2026/06/10/%E5%89%8D%E7%AB%AF/React/" title="React"><img class="post-bg" src="/img/post21.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="React"></a></div><div class="recent-post-info"><a class="article-title" href="/2026/06/10/%E5%89%8D%E7%AB%AF/React/" title="React">React</a><div class="article-meta-wrap"><span class="post-meta-date"><i class="far fa-calendar-alt"></i><span class="article-meta-label">发表于</span><time datetime="2026-06-10T09:16:27.000Z" title="发表于 2026-06-10 17:16:27">2026-06-10</time></span><span class="article-meta"><span class="article-meta-separator">|</span><i class="fas fa-inbox"></i><a class="article-meta__categories" href="/categories/%E5%89%8D%E7%AB%AF/">前端</a></span><span class="article-meta tags"><span class="article-meta-separator">|</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/React/">React</a><span class="article-meta-link">•</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/Vite/">Vite</a></span></div><div class="content">开始用Vite创建: 1npm create vite@latest frontend -- --template react 创建完成后 12cd frontend npm install 安装项目所需的组件库: 12// 比如：npm install antd @ant-design/icons react-router-dom web3 zustand     库 作用    antd UI组件库，按钮、表格、输入框等直接拿来用   @ant-design/icons Ant Design 的图标库   react-router-dom 页面路由，点菜单切换页面   web3 连接FISCO BCOS链，调合约   zustand 状态管理，存用户地址、合约实例等全局数据   </div></div></div><div class="recent-post-item"><div class="post_cover right"><a href="/2026/05/28/%E5%85%B6%E4%BB%96/%E5%BC%80%E5%A7%8B%E4%B8%80%E4%B8%AA%E5%B0%8F%E9%A1%B9%E7%9B%AE-%E4%BC%B4%E5%AD%A6/" title="开始一个小项目-伴学"><img class="post-bg" src="/img/post22.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="开始一个小项目-伴学"></a></div><div class="recent-post-info"><a class="article-title" href="/2026/05/28/%E5%85%B6%E4%BB%96/%E5%BC%80%E5%A7%8B%E4%B8%80%E4%B8%AA%E5%B0%8F%E9%A1%B9%E7%9B%AE-%E4%BC%B4%E5%AD%A6/" title="开始一个小项目-伴学">开始一个小项目-伴学</a><div class="article-meta-wrap"><span class="post-meta-date"><i class="far fa-calendar-alt"></i><span class="article-meta-label">发表于</span><time datetime="2026-05-28T14:59:35.000Z" title="发表于 2026-05-28 22:59:35">2026-05-28</time></span><span class="article-meta"><span class="article-meta-separator">|</span><i class="fas fa-inbox"></i><a class="article-meta__categories" href="/categories/%E7%BC%96%E7%A8%8B%E5%AE%9E%E8%B7%B5/">编程实践</a></span><span class="article-meta tags"><span class="article-meta-separator">|</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/%E5%85%A8%E6%A0%88%E5%BC%80%E5%8F%91/">全栈开发</a><span class="article-meta-link">•</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/Vue/">Vue</a></span></div><div class="content">开始◆前端框架创建前端文件夹，Vue框架初始化。简单 不赘述 官网就有命令 然后一直Enter ◆后端框架目标：创建后端文件夹，Express框架初始化。 1234567# 第一步 初始化npm init -y # 第二步 安装依赖包npm install express mongoose cors dotenv bcryptjs jsonwebtoken npm install nodemon -D 第二步说明：  express — Web框架（处理HTTP请求） mongoose — 连接和操作MongoDB的工具 cors — 允许前端跨域请求后端 dotenv — 管理敏感配置（数据库密码等） bcryptjs — 密码加密 jsonwebtoken — 登录令牌（JWT） nodemon — 代码改动后自动重启服务器（开发用）  第三步，打开 backend\package.json，找到 &quot;scripts&quot; 那一段，替换成： 1234&quot;scripts&quot;: &#123;  	&quot;dev&quot;: &quot;node...</div></div></div><div class="recent-post-item"><div class="post_cover left"><a href="/2026/05/19/AI/ET-BERT/" title="ET-BERT"><img class="post-bg" src="/img/xixi.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="ET-BERT"></a></div><div class="recent-post-info"><a class="article-title" href="/2026/05/19/AI/ET-BERT/" title="ET-BERT">ET-BERT</a><div class="article-meta-wrap"><span class="post-meta-date"><i class="far fa-calendar-alt"></i><span class="article-meta-label">发表于</span><time datetime="2026-05-19T09:02:35.000Z" title="发表于 2026-05-19 17:02:35">2026-05-19</time></span><span class="article-meta"><span class="article-meta-separator">|</span><i class="fas fa-inbox"></i><a class="article-meta__categories" href="/categories/AI/">AI</a></span><span class="article-meta tags"><span class="article-meta-separator">|</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/%E6%B5%81%E9%87%8F%E5%88%86%E7%B1%BB/">流量分类</a><span class="article-meta-link">•</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/%E9%A2%84%E8%AE%AD%E7%BB%83/">预训练</a><span class="article-meta-link">•</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/%E5%AE%89%E5%85%A8/">安全</a></span></div><div class="content">摘要加密流量分类需要从内容不可见、样本不均衡的流量数据中，提取区分度强、鲁棒性好的流量表征，以实现精准分类；这对网络安全与网络管理至关重要，但也极具挑战。现有方法过度依赖人工设计的深层特征，严重依赖数据规模，难以泛化到未知流量场景。如何利用开放域海量无标注流量数据学习强泛化表征，仍是关键难题。 本文提出ET‑BERT（加密流量 Transformer 双向编码器），从大规模无标注加密流量中预训练数据报级上下文感知表征。预训练完成后，仅需少量任务专属标注数据微调，即可在五大加密流量分类任务上达到当前最优性能：  ISCX‑VPN‑Service 数据集 F1：98.9%（↑5.2%） 安卓跨平台任务 F1：92.5%（↑5.4%） CSTNET‑TLS 1.3 任务 F1：97.4%（↑10.0%）  同时，本文通过加密算法随机性分析，从理论上解释了预训练模型的优异表现，为理解加密流量分类能力的边界提供了重要依据。代码开源：https://github.com/linwhitehat/ET-BERT 关键词：加密流量分类、预训练、Transformer、掩码突发模型、同源突发预测 ...</div></div></div><div class="recent-post-item"><div class="post_cover right"><a href="/2026/05/14/%E5%89%8D%E7%AB%AF/Vue/" title="Vue"><img class="post-bg" src="/img/post20.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="Vue"></a></div><div class="recent-post-info"><a class="article-title" href="/2026/05/14/%E5%89%8D%E7%AB%AF/Vue/" title="Vue">Vue</a><div class="article-meta-wrap"><span class="post-meta-date"><i class="far fa-calendar-alt"></i><span class="article-meta-label">发表于</span><time datetime="2026-05-14T15:48:35.000Z" title="发表于 2026-05-14 23:48:35">2026-05-14</time></span><span class="article-meta"><span class="article-meta-separator">|</span><i class="fas fa-inbox"></i><a class="article-meta__categories" href="/categories/%E5%89%8D%E7%AB%AF/">前端</a></span><span class="article-meta tags"><span class="article-meta-separator">|</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/Vue/">Vue</a><span class="article-meta-link">•</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/%E6%A8%A1%E6%9D%BF%E8%AF%AD%E6%B3%95/">模板语法</a></span></div><div class="content">开始Vue是一款用于构建用户界面的渐进式JavaScript框架，它本身只关注视图层，不仅易于上手，还便于与第三方库或既有项目整合，同时能够驱动复杂的单页应用或多页应用。 渐进式，它类似于迭代开发，Vue只包含一些核心代码，可以让开发者搭建基本页面，如果开发者所开发项目的页面功能相对比较丰富，那么需要使用相关插件去完成搭建。 Vue官方插件有Pinia、Vuex、VueRouter等，而Vue第三方插件也是用来额外添加功能的，是非官方人员编写的插件，如VueLazyload、VeeValidate、Element-Plus等。 声明式渲染可以理解为，Vue基于标准HTML拓展了一套模板语法，使得开发者可以声明式地描述最终输出的HTML和JavaScript状态之间的关系；响应式可以理解为，Vue会自动跟踪JavaScript的状态变化，并在状态发生改变时响应式地更新DOM。 Vue2是以JavaScript为开发基础的，而Vue3是从0开始重构的，将开发基础切换为TypeScript（将弱类型程序语言开发转向强类型程序语言开发），不仅可以满足中小型项目的开发，还更适合中大型项目的...</div></div></div><div class="recent-post-item"><div class="post_cover left"><a href="/2026/05/14/%E5%90%8E%E7%AB%AF/Go%E8%AF%AD%E8%A8%80%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1/" title="Go语言"><img class="post-bg" src="/img/post23.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="Go语言"></a></div><div class="recent-post-info"><a class="article-title" href="/2026/05/14/%E5%90%8E%E7%AB%AF/Go%E8%AF%AD%E8%A8%80%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1/" title="Go语言">Go语言</a><div class="article-meta-wrap"><span class="post-meta-date"><i class="far fa-calendar-alt"></i><span class="article-meta-label">发表于</span><time datetime="2026-05-14T06:27:35.000Z" title="发表于 2026-05-14 14:27:35">2026-05-14</time></span><span class="article-meta"><span class="article-meta-separator">|</span><i class="fas fa-inbox"></i><a class="article-meta__categories" href="/categories/%E5%90%8E%E7%AB%AF/">后端</a></span><span class="article-meta tags"><span class="article-meta-separator">|</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80/">编程语言</a><span class="article-meta-link">•</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/%E5%A4%A7%E5%AD%A6%E8%AF%BE%E7%A8%8B/">大学课程</a><span class="article-meta-link">•</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/Go/">Go</a></span></div><div class="content">开始Go（又称 Golang）是谷歌 2007 年设计、2009 年开源的静态强类型、编译型、原生并发编程语言，主打简洁、高效、原生高并发，专为解决 C++ 编译缓慢、并发编程复杂、项目依赖管理混乱等开发痛点而生。 应用场景： 后端高并发服务、区块链开发、云原生底层工具。    语言&#x2F;框架 RPS（每秒请求数） 内存占用 延迟    Go (Gin) 105,000 190 MB 10 ms   Java (Spring) 40,000 1.4 GB 50 ms   Python (FastAPI) 8,000 1.2 GB 150 ms   同样的 Web 服务，Go 的处理能力是 Java 的 2.6 倍、Python 的 13 倍，内存只用了 Java 的 1&#x2F;7、Python 的 1&#x2F;6，延迟也最低。 12345678910# 开发时快速测试代码go run start.go # 先编译生成.exe文件 （构建生产版本）go build start.go./start.exego fmt # 统一代码风格go test # 进行单元测试  开...</div></div></div><div class="recent-post-item"><div class="post_cover right"><a href="/2026/03/10/%E5%85%B6%E4%BB%96/%E7%AE%97%E6%B3%95%E4%B8%8E%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/" title="算法与数据结构"><img class="post-bg" src="/img/post21.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="算法与数据结构"></a></div><div class="recent-post-info"><a class="article-title" href="/2026/03/10/%E5%85%B6%E4%BB%96/%E7%AE%97%E6%B3%95%E4%B8%8E%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/" title="算法与数据结构">算法与数据结构</a><div class="article-meta-wrap"><span class="post-meta-date"><i class="far fa-calendar-alt"></i><span class="article-meta-label">发表于</span><time datetime="2026-03-10T12:13:12.000Z" title="发表于 2026-03-10 20:13:12">2026-03-10</time></span><span class="article-meta"><span class="article-meta-separator">|</span><i class="fas fa-inbox"></i><a class="article-meta__categories" href="/categories/%E7%BC%96%E7%A8%8B%E5%AE%9E%E8%B7%B5/">编程实践</a></span><span class="article-meta tags"><span class="article-meta-separator">|</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/%E7%AE%97%E6%B3%95/">算法</a><span class="article-meta-link">•</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/">数据结构</a><span class="article-meta-link">•</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/C/">C++</a></span></div><div class="content">灵神：如何科学刷题？ https://leetcode.cn/discuss/post/3141566/ru-he-ke-xue-shua-ti-by-endlesscheng-q3yd/新动计划： https://leetcode.cn/studyplan/primers-list/    结果 含义 核心排查方向 出错记录    PE 格式错误 空格 &#x2F; 换行 &#x2F; 大小写 &#x2F; 输出顺序 &#x2F; 字符宽度（如 %5d）&#x2F; 标点 打印时多了一个空格   WA 答案错误 逻辑漏洞、边界条件、数据类型溢出、特殊用例未处理（如 0 &#x2F; 负数 &#x2F; 极值） 边界0没处理   RE 运行时错误 数组越界、除 0、空指针、栈溢出、递归爆栈、scanf 参数漏 &amp;    TLE 超时 算法复杂度太高、死循环、不必要的重复计算    MLE 内存超限 数组开太大、内存泄漏、重复申请内存    CE 编译错误 语法错误（少分号 &#x2F; 括号）、头文件缺失、变量未定义、数据类型写错    平衡二叉树要求所有节点的左右子树高...</div></div></div></div><nav id="pagination"><div class="pagination"><span class="page-number current">1</span><a class="page-number" href="/page/2/#content-inner">2</a><a class="page-number" href="/page/3/#content-inner">3</a><a class="extend next" rel="next" href="/page/2/#content-inner"><i class="fas fa-chevron-right fa-fw"></i></a></div></nav></div><div class="aside-content" id="aside-content"><div class="card-widget card-info text-center"><div class="avatar-img"><img src="/img/avatar.jpg" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="author-info-name">March</div><div class="author-info-description">Major in BlackChain | learner</div><div class="site-data"><a href="/archives/"><div class="headline">文章</div><div class="length-num">28</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">45</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">5</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://github.com/0xMarch-food"><i class="fab fa-github"></i><span>Follow Me</span></a></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>公告</span></div><div class="announcement_content">欢迎来到我的博客，这里是对自己一些学习内容的记录，欢迎探讨指正！</div></div><div class="sticky_layout"><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/05/28/%E5%85%B6%E4%BB%96/%E5%BC%80%E5%A7%8B%E4%B8%80%E4%B8%AA%E5%B0%8F%E9%A1%B9%E7%9B%AE-%E4%BC%B4%E5%AD%A6/" title="开始一个小项目-伴学">开始一个小项目-伴学</a><time datetime="2026-11-26T09:09:00.775Z" title="更新于 2026-11-26 17:09:00">2026-11-26</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/03/10/%E5%85%B6%E4%BB%96/%E7%AE%97%E6%B3%95%E4%B8%8E%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/" title="算法与数据结构">算法与数据结构</a><time datetime="2026-11-26T09:03:45.676Z" title="更新于 2026-11-26 17:03:45">2026-11-26</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2025/11/20/%E5%85%B6%E4%BB%96/Rust%E5%9F%BA%E7%A1%80/" title="Rust">Rust</a><time datetime="2026-11-26T09:03:45.669Z" title="更新于 2026-11-26 17:03:45">2026-11-26</time></div></div></div></div><div class="card-widget card-categories"><div class="item-headline">
-            <i class="fas fa-folder-open"></i>
-            <span>分类</span>
+    <section class="post-block home-topics" aria-labelledby="home-topics-title">
+      <h1 id="home-topics-title">学习专题</h1>
+      <ul class="home-topic-list">
+        
+          
+            <li>
+              <a href="/categories/AI/">
+                <strong>AI</strong>
+                <span>3 篇</span>
+              </a>
+            </li>
+          
+        
+          
+            <li>
+              <a href="/categories/%E5%89%8D%E7%AB%AF/">
+                <strong>前端</strong>
+                <span>7 篇</span>
+              </a>
+            </li>
+          
+        
+          
+            <li>
+              <a href="/categories/%E5%8C%BA%E5%9D%97%E9%93%BE/">
+                <strong>区块链</strong>
+                <span>11 篇</span>
+              </a>
+            </li>
+          
+        
+          
+            <li>
+              <a href="/categories/%E5%90%8E%E7%AB%AF/">
+                <strong>后端</strong>
+                <span>4 篇</span>
+              </a>
+            </li>
+          
+        
+          
+            <li>
+              <a href="/categories/%E7%BC%96%E7%A8%8B%E5%AE%9E%E8%B7%B5/">
+                <strong>编程实践</strong>
+                <span>4 篇</span>
+              </a>
+            </li>
+          
+        
+      </ul>
+    </section>
+  
+
+  <section aria-labelledby="home-posts-title">
+    <div class="home-feed-heading">
+      
+        <h2 id="home-posts-title">最新文章</h2>
+      
+      <a href="/archives/">全部归档 <span aria-hidden="true">→</span></a>
+    </div>
+
+    <article class="post-block home-post">
+        <div class="home-post__content">
+          <h3 class="home-post__title"><a href="/2026/12/01/%E5%8C%BA%E5%9D%97%E9%93%BE/%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6%E6%8A%80%E6%9C%AF/">智能合约技术</a></h3>
+          <div class="home-post__meta">
+            <time datetime="2026-12-01">2026-12-01</time>
+            
+              <span aria-hidden="true">·</span>
+              
+                <a href="/categories/%E5%8C%BA%E5%9D%97%E9%93%BE/">区块链</a>
+              
             
           </div>
-          <ul class="card-category-list" id="aside-cat-list">
-            <li class="card-category-list-item "><a class="card-category-list-link" href="/categories/AI/"><span class="card-category-list-name">AI</span><span class="card-category-list-count">3</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/%E5%89%8D%E7%AB%AF/"><span class="card-category-list-name">前端</span><span class="card-category-list-count">7</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/%E5%8C%BA%E5%9D%97%E9%93%BE/"><span class="card-category-list-name">区块链</span><span class="card-category-list-count">10</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/%E5%90%8E%E7%AB%AF/"><span class="card-category-list-name">后端</span><span class="card-category-list-count">4</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/%E7%BC%96%E7%A8%8B%E5%AE%9E%E8%B7%B5/"><span class="card-category-list-name">编程实践</span><span class="card-category-list-count">4</span></a></li>
-          </ul></div><div class="card-widget card-tags"><div class="item-headline"><i class="fas fa-tags"></i><span>标签</span></div><div class="card-tag-cloud"><a href="/tags/Hardhat/" style="font-size: 1.1em; color: #999">Hardhat</a> <a href="/tags/%E5%A4%A7%E5%AD%A6%E8%AF%BE%E7%A8%8B/" style="font-size: 1.5em; color: #99a9bf">大学课程</a> <a href="/tags/%E5%AE%9E%E9%AA%8C%E8%AE%B0%E5%BD%95/" style="font-size: 1.1em; color: #999">实验记录</a> <a href="/tags/Java/" style="font-size: 1.18em; color: #999ca1">Java</a> <a href="/tags/Vite/" style="font-size: 1.1em; color: #999">Vite</a> <a href="/tags/%E7%89%88%E6%9C%AC%E6%8E%A7%E5%88%B6/" style="font-size: 1.1em; color: #999">版本控制</a> <a href="/tags/Foundry/" style="font-size: 1.1em; color: #999">Foundry</a> <a href="/tags/AI-Agent/" style="font-size: 1.1em; color: #999">AI Agent</a> <a href="/tags/%E5%AE%9E%E8%B7%B5%E8%AE%B0%E5%BD%95/" style="font-size: 1.1em; color: #999">实践记录</a> <a href="/tags/%E6%95%B0%E6%8D%AE%E5%BA%93/" style="font-size: 1.1em; color: #999">数据库</a> <a href="/tags/C/" style="font-size: 1.1em; color: #999">C++</a> <a href="/tags/%E4%BB%A5%E5%A4%AA%E5%9D%8A/" style="font-size: 1.1em; color: #999">以太坊</a> <a href="/tags/%E6%95%B0%E6%8D%AE%E6%A8%A1%E5%9E%8B/" style="font-size: 1.1em; color: #999">数据模型</a> <a href="/tags/Solidity/" style="font-size: 1.1em; color: #999">Solidity</a> <a href="/tags/Rust/" style="font-size: 1.1em; color: #999">Rust</a> <a href="/tags/DOM/" style="font-size: 1.1em; color: #999">DOM</a> <a href="/tags/%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6/" style="font-size: 1.42em; color: #99a6b7">智能合约</a> <a href="/tags/JavaScript/" style="font-size: 1.26em; color: #999fa8">JavaScript</a> <a href="/tags/%E6%A8%A1%E6%9D%BF%E8%AF%AD%E6%B3%95/" style="font-size: 1.1em; color: #999">模板语法</a> <a href="/tags/%E6%B5%8B%E8%AF%95%E5%B7%A5%E5%85%B7/" style="font-size: 1.1em; color: #999">测试工具</a> <a href="/tags/HTML/" style="font-size: 1.1em; color: #999">HTML</a> <a href="/tags/%E5%85%B1%E8%AF%86%E6%9C%BA%E5%88%B6/" style="font-size: 1.18em; color: #999ca1">共识机制</a> <a href="/tags/%E6%AF%94%E7%89%B9%E5%B8%81/" style="font-size: 1.1em; color: #999">比特币</a> <a href="/tags/Node-js/" style="font-size: 1.1em; color: #999">Node.js</a> <a href="/tags/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/" style="font-size: 1.1em; color: #999">数据结构</a> <a href="/tags/%E9%92%B1%E5%8C%85/" style="font-size: 1.1em; color: #999">钱包</a> <a href="/tags/ERC-20/" style="font-size: 1.1em; color: #999">ERC-20</a> <a href="/tags/CSS/" style="font-size: 1.18em; color: #999ca1">CSS</a> <a href="/tags/%E5%AF%86%E7%A0%81%E5%AD%A6/" style="font-size: 1.18em; color: #999ca1">密码学</a> <a href="/tags/%E5%AE%89%E5%85%A8/" style="font-size: 1.34em; color: #99a3b0">安全</a> <a href="/tags/%E5%A4%A7%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B/" style="font-size: 1.1em; color: #999">大语言模型</a> <a href="/tags/Flex-%E5%B8%83%E5%B1%80/" style="font-size: 1.1em; color: #999">Flex 布局</a> <a href="/tags/%E7%AE%97%E6%B3%95/" style="font-size: 1.1em; color: #999">算法</a> <a href="/tags/%E5%85%A8%E6%A0%88%E5%BC%80%E5%8F%91/" style="font-size: 1.1em; color: #999">全栈开发</a> <a href="/tags/Vue/" style="font-size: 1.18em; color: #999ca1">Vue</a> <a href="/tags/React/" style="font-size: 1.1em; color: #999">React</a> <a href="/tags/%E5%90%88%E7%BA%A6%E6%B5%8B%E8%AF%95/" style="font-size: 1.26em; color: #999fa8">合约测试</a> <a href="/tags/Web3/" style="font-size: 1.18em; color: #999ca1">Web3</a> <a href="/tags/%E9%A2%84%E8%AE%AD%E7%BB%83/" style="font-size: 1.1em; color: #999">预训练</a> <a href="/tags/HTTP/" style="font-size: 1.1em; color: #999">HTTP</a></div></div><div class="card-widget card-archives">
-    <div class="item-headline">
-      <i class="fas fa-archive"></i>
-      <span>归档</span>
-      <a class="card-more-btn" href="/archives/"
-            title="查看更多">
-            <i class="fas fa-angle-right"></i>
-          </a>
+          
+            <p class="home-post__summary">讲解以太坊</p>
+          
+        </div>
+        
+      </article>
+    <article class="post-block home-post">
+        <div class="home-post__content">
+          <h3 class="home-post__title"><a href="/2026/11/27/%E5%85%B6%E4%BB%96/%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1%E5%88%86%E6%9E%90/">数理统计分析</a></h3>
+          <div class="home-post__meta">
+            <time datetime="2026-11-27">2026-11-27</time>
+            
+          </div>
+          
+            <p class="home-post__summary">从判断数据的测度尺度开始，学习如何用 R 导入数据、处理缺失值，并用向量、因子和数据框组织观测记录。</p>
+          
+        </div>
+        
+      </article>
+    <article class="post-block home-post home-post--covered">
+        <div class="home-post__content">
+          <h3 class="home-post__title"><a href="/2026/11/26/%E5%8C%BA%E5%9D%97%E9%93%BE/%E5%8C%BA%E5%9D%97%E9%93%BE%E4%B8%93%E4%B8%9A%E5%89%8D%E6%B2%BF/">区块链专业前沿</a></h3>
+          <div class="home-post__meta">
+            <time datetime="2026-11-26">2026-11-26</time>
+            
+              <span aria-hidden="true">·</span>
+              
+                <a href="/categories/%E5%8C%BA%E5%9D%97%E9%93%BE/">区块链</a>
+              
+            
+          </div>
+          
+            <p class="home-post__summary">从比特币的区块验证和以太坊的状态机讲起，串联 MPT、联盟链、跨链、稳定币及产业应用，保留课程讲解中的原始图解和关键计算例题。</p>
+          
+        </div>
+        
+          <img class="home-post__cover" src="/img/covers/lakeside-reading.jpg" alt="" width="180" height="120"
+            decoding="async" loading="lazy">
+        
+      </article>
+    <article class="post-block home-post home-post--covered">
+        <div class="home-post__content">
+          <h3 class="home-post__title"><a href="/2026/10/20/AI/%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%B5%81%E9%87%8F%E5%A4%9A%E5%88%86%E7%B1%BB%E5%85%A5%E4%BE%B5%E6%A3%80%E6%B5%8B/">机器人流量多分类入侵检测</a></h3>
+          <div class="home-post__meta">
+            <time datetime="2026-10-20">2026-10-20</time>
+            
+              <span aria-hidden="true">·</span>
+              
+                <a href="/categories/AI/">AI</a>
+              
+            
+          </div>
+          
+            <p class="home-post__summary">利用机器人网络流量识别不同攻击类型，验证DPHF能否通过联合建模“数据包内容”和“通信行为”提高分类效果，并分析各模块的作用及计算开销。</p>
+          
+        </div>
+        
+          <img class="home-post__cover" src="/img/covers/traffic-classification.jpg" alt="" width="180" height="120"
+            decoding="async" loading="lazy">
+        
+      </article>
+    <article class="post-block home-post home-post--covered">
+        <div class="home-post__content">
+          <h3 class="home-post__title"><a href="/2026/07/28/AI/%E6%99%BA%E8%83%BD%E4%BD%93/">智能体</a></h3>
+          <div class="home-post__meta">
+            <time datetime="2026-07-28">2026-07-28</time>
+            
+              <span aria-hidden="true">·</span>
+              
+                <a href="/categories/AI/">AI</a>
+              
+            
+          </div>
+          
+            <p class="home-post__summary">Agent 可以看成能交互与任务执行循环的外壳，壳里面挂载大模型、记忆、工具。这个壳只负责流程调度，大模型负责思考决策。</p>
+          
+        </div>
+        
+          <img class="home-post__cover" src="/img/covers/river-village.jpg" alt="" width="180" height="120"
+            decoding="async" loading="lazy">
+        
+      </article>
+    <article class="post-block home-post home-post--covered">
+        <div class="home-post__content">
+          <h3 class="home-post__title"><a href="/2026/06/20/%E5%8C%BA%E5%9D%97%E9%93%BE/%E5%8C%BA%E5%9D%97%E9%93%BE%E5%8E%9F%E7%90%86/">区块链原理</a></h3>
+          <div class="home-post__meta">
+            <time datetime="2026-06-20">2026-06-20</time>
+            
+              <span aria-hidden="true">·</span>
+              
+                <a href="/categories/%E5%8C%BA%E5%9D%97%E9%93%BE/">区块链</a>
+              
+            
+          </div>
+          
+            <p class="home-post__summary">区块链，这个概念最早出现于2008年10月31日（北美东部时间）署名“中本聪”的作者发表的比特币系统技术白皮书《比特币：一种点对点的电子现金系统》（Bitcoin: A Peer-to-Peer Electronic Ca…</p>
+          
+        </div>
+        
+          <img class="home-post__cover" src="/img/covers/autumn-stream.jpg" alt="" width="180" height="120"
+            decoding="async" loading="lazy">
+        
+      </article>
+    <article class="post-block home-post home-post--covered">
+        <div class="home-post__content">
+          <h3 class="home-post__title"><a href="/2026/06/10/%E5%89%8D%E7%AB%AF/React/">React</a></h3>
+          <div class="home-post__meta">
+            <time datetime="2026-06-10">2026-06-10</time>
+            
+              <span aria-hidden="true">·</span>
+              
+                <a href="/categories/%E5%89%8D%E7%AB%AF/">前端</a>
+              
+            
+          </div>
+          
+        </div>
+        
+          <img class="home-post__cover" src="/img/covers/algorithms.jpg" alt="" width="180" height="120"
+            decoding="async" loading="lazy">
+        
+      </article>
+    <article class="post-block home-post home-post--covered">
+        <div class="home-post__content">
+          <h3 class="home-post__title"><a href="/2026/05/28/%E5%85%B6%E4%BB%96/%E5%BC%80%E5%A7%8B%E4%B8%80%E4%B8%AA%E5%B0%8F%E9%A1%B9%E7%9B%AE-%E4%BC%B4%E5%AD%A6/">开始一个小项目-伴学</a></h3>
+          <div class="home-post__meta">
+            <time datetime="2026-05-28">2026-05-28</time>
+            
+              <span aria-hidden="true">·</span>
+              
+                <a href="/categories/%E7%BC%96%E7%A8%8B%E5%AE%9E%E8%B7%B5/">编程实践</a>
+              
+            
+          </div>
+          
+            <p class="home-post__summary">◆前端框架 创建前端文件夹，Vue框架初始化。 简单 不赘述 官网就有命令 然后一直Enter</p>
+          
+        </div>
+        
+          <img class="home-post__cover" src="/img/covers/project-practice.jpg" alt="" width="180" height="120"
+            decoding="async" loading="lazy">
+        
+      </article>
+    <article class="post-block home-post home-post--covered">
+        <div class="home-post__content">
+          <h3 class="home-post__title"><a href="/2026/05/19/AI/ET-BERT/">ET-BERT</a></h3>
+          <div class="home-post__meta">
+            <time datetime="2026-05-19">2026-05-19</time>
+            
+              <span aria-hidden="true">·</span>
+              
+                <a href="/categories/AI/">AI</a>
+              
+            
+          </div>
+          
+            <p class="home-post__summary">加密流量分类需要从内容不可见、样本不均衡的流量数据中，提取区分度强、鲁棒性好的流量表征，以实现精准分类；这对网络安全与网络管理至关重要，但也极具挑战。现有方法过度依赖人工设计的深层特征，严重依赖数据规模，难以泛化到未知流量…</p>
+          
+        </div>
+        
+          <img class="home-post__cover" src="/img/covers/et-bert.jpg" alt="" width="180" height="120"
+            decoding="async" loading="lazy">
+        
+      </article>
+    <article class="post-block home-post home-post--covered">
+        <div class="home-post__content">
+          <h3 class="home-post__title"><a href="/2026/05/14/%E5%89%8D%E7%AB%AF/Vue/">Vue</a></h3>
+          <div class="home-post__meta">
+            <time datetime="2026-05-14">2026-05-14</time>
+            
+              <span aria-hidden="true">·</span>
+              
+                <a href="/categories/%E5%89%8D%E7%AB%AF/">前端</a>
+              
+            
+          </div>
+          
+            <p class="home-post__summary">Vue是一款用于构建用户界面的渐进式JavaScript框架，它本身只关注视图层，不仅易于上手，还便于与第三方库或既有项目整合，同时能够驱动复杂的单页应用或多页应用。</p>
+          
+        </div>
+        
+          <img class="home-post__cover" src="/img/covers/vue.jpg" alt="" width="180" height="120"
+            decoding="async" loading="lazy">
+        
+      </article>
+    
+  </section>
+  <nav class="pagination">
+    <span class="page-number current">1</span><a class="page-number" href="/page/2/">2</a><a class="page-number" href="/page/3/">3</a><a class="extend next" rel="next" title="下一页" aria-label="下一页" href="/page/2/"><i class="fa fa-angle-right"></i></a>
+  </nav>
+
+</div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+
+  <div class="copyright">
+    &copy; 
+    <span itemprop="copyrightYear">2026</span>
+    <span class="with-love">
+      <i class="fa fa-heart"></i>
+    </span>
+    <span class="author" itemprop="copyrightHolder">March</span>
+  </div>
+  <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 强力驱动
+  </div>
+
     </div>
+  </footer>
+
   
-    <ul class="card-archive-list">
-      
-        <li class="card-archive-list-item">
-          <a class="card-archive-list-link" href="/archives/2026/11/">
-            <span class="card-archive-list-date">
-              十一月 2026
-            </span>
-            <span class="card-archive-list-count">1</span>
-          </a>
-        </li>
-      
-        <li class="card-archive-list-item">
-          <a class="card-archive-list-link" href="/archives/2026/10/">
-            <span class="card-archive-list-date">
-              十月 2026
-            </span>
-            <span class="card-archive-list-count">1</span>
-          </a>
-        </li>
-      
-        <li class="card-archive-list-item">
-          <a class="card-archive-list-link" href="/archives/2026/07/">
-            <span class="card-archive-list-date">
-              七月 2026
-            </span>
-            <span class="card-archive-list-count">1</span>
-          </a>
-        </li>
-      
-        <li class="card-archive-list-item">
-          <a class="card-archive-list-link" href="/archives/2026/06/">
-            <span class="card-archive-list-date">
-              六月 2026
-            </span>
-            <span class="card-archive-list-count">2</span>
-          </a>
-        </li>
-      
-        <li class="card-archive-list-item">
-          <a class="card-archive-list-link" href="/archives/2026/05/">
-            <span class="card-archive-list-date">
-              五月 2026
-            </span>
-            <span class="card-archive-list-count">4</span>
-          </a>
-        </li>
-      
-        <li class="card-archive-list-item">
-          <a class="card-archive-list-link" href="/archives/2026/03/">
-            <span class="card-archive-list-date">
-              三月 2026
-            </span>
-            <span class="card-archive-list-count">3</span>
-          </a>
-        </li>
-      
-        <li class="card-archive-list-item">
-          <a class="card-archive-list-link" href="/archives/2026/02/">
-            <span class="card-archive-list-date">
-              二月 2026
-            </span>
-            <span class="card-archive-list-count">2</span>
-          </a>
-        </li>
-      
-        <li class="card-archive-list-item">
-          <a class="card-archive-list-link" href="/archives/2026/01/">
-            <span class="card-archive-list-date">
-              一月 2026
-            </span>
-            <span class="card-archive-list-count">2</span>
-          </a>
-        </li>
-      
-    </ul>
-  </div><div class="card-widget card-webinfo"><div class="item-headline"><i class="fas fa-chart-line"></i><span>网站信息</span></div><div class="webinfo"><div class="webinfo-item"><div class="item-name">文章数目 :</div><div class="item-count">28</div></div><div class="webinfo-item"><div class="item-name">本站总字数 :</div><div class="item-count">160.4k</div></div><div class="webinfo-item"><div class="item-name">本站访客数 :</div><div class="item-count" id="busuanzi_value_site_uv"><i class="fa-solid fa-spinner fa-spin"></i></div></div><div class="webinfo-item"><div class="item-name">本站总浏览量 :</div><div class="item-count" id="busuanzi_value_site_pv"><i class="fa-solid fa-spinner fa-spin"></i></div></div><div class="webinfo-item"><div class="item-name">最后更新时间 :</div><div class="item-count" id="last-push-date" data-lastPushDate="2026-11-26T09:35:21.500Z"><i class="fa-solid fa-spinner fa-spin"></i></div></div></div></div></div></div></main><footer id="footer" style="background-image: url(/img/top.jpg);"><div class="footer-other"><div class="footer-copyright"><span class="copyright">&copy;&nbsp;2025 - 2026 By March</span><span class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo 7.3.0</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly 5.4.3</a></span></div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="translateLink" type="button" title="简繁转换">繁</button><button id="darkmode" type="button" title="日间和夜间模式切换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js"></script><script src="/js/main.js"></script><script src="/js/tw_cn.js"></script><div class="js-pjax"><script>window.typedJSFn = {
-  init: str => {
-    window.typed = new Typed('#subtitle', Object.assign({
-      strings: str,
-      startDelay: 300,
-      typeSpeed: 150,
-      loop: true,
-      backSpeed: 50,
-    }, null))
-  },
-  run: subtitleType => {
-    if (true) {
-      if (typeof Typed === 'function') {
-        subtitleType()
-      } else {
-        btf.getScript('https://cdn.jsdelivr.net/npm/typed.js/dist/typed.umd.min.js').then(subtitleType)
-      }
-    } else {
-      subtitleType()
-    }
-  },
-  processSubtitle: (content, extraContents = []) => {
-    if (true) {
-      const sub = ["流水不争先，争的是滔滔不绝"].slice()
+  <div class="toggle sidebar-toggle" role="button">
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+  </div>
+  <div class="sidebar-dimmer"></div>
+  <div class="back-to-top" role="button" aria-label="返回顶部">
+    <i class="fa fa-arrow-up fa-lg"></i>
+    <span>0%</span>
+  </div>
+  <div class="reading-progress-bar"></div>
 
-      if (extraContents.length > 0) {
-        sub.unshift(...extraContents)
-      }
+<noscript>
+  <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
+</noscript>
 
-      if (typeof content === 'string') {
-        sub.unshift(content)
-      } else if (Array.isArray(content)) {
-        sub.unshift(...content)
-      }
-
-      sub.length > 0 && typedJSFn.init(sub)
-    } else {
-      document.getElementById('subtitle').textContent = typeof content === 'string' ? content :
-        (Array.isArray(content) && content.length > 0 ? content[0] : '')
-    }
-  }
-}
-btf.addGlobalFn('pjaxSendOnce', () => { typed.destroy() }, 'typedDestroy')
-</script><script>function subtitleType () {
-  typedJSFn.processSubtitle(["流水不争先，争的是滔滔不绝"])
-}
-typedJSFn.run(subtitleType)</script><script>(() => {
-  const runMermaid = ele => {
-    window.loadMermaid = true
-    const theme = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'default'
-
-    ele.forEach((item, index) => {
-      const mermaidSrc = item.firstElementChild
-      const mermaidThemeConfig = `%%{init:{ 'theme':'${theme}'}}%%\n`
-      const mermaidID = `mermaid-${index}`
-      const mermaidDefinition = mermaidThemeConfig + mermaidSrc.textContent
-
-      const renderFn = mermaid.render(mermaidID, mermaidDefinition)
-      const renderMermaid = svg => {
-        mermaidSrc.insertAdjacentHTML('afterend', svg)
-      }
-
-      // mermaid v9 and v10 compatibility
-      typeof renderFn === 'string' ? renderMermaid(renderFn) : renderFn.then(({ svg }) => renderMermaid(svg))
-    })
-  }
-
-  const codeToMermaid = () => {
-    const codeMermaidEle = document.querySelectorAll('pre > code.mermaid')
-    if (codeMermaidEle.length === 0) return
-
-    codeMermaidEle.forEach(ele => {
-      const preEle = document.createElement('pre')
-      preEle.className = 'mermaid-src'
-      preEle.hidden = true
-      preEle.textContent = ele.textContent
-      const newEle = document.createElement('div')
-      newEle.className = 'mermaid-wrap'
-      newEle.appendChild(preEle)
-      ele.parentNode.replaceWith(newEle)
-    })
-  }
-
-  const loadMermaid = () => {
-    if (true) codeToMermaid()
-    const $mermaid = document.querySelectorAll('#article-container .mermaid-wrap')
-    if ($mermaid.length === 0) return
-
-    const runMermaidFn = () => runMermaid($mermaid)
-    btf.addGlobalFn('themeChange', runMermaidFn, 'mermaid')
-    window.loadMermaid ? runMermaidFn() : btf.getScript('https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js').then(runMermaidFn)
-  }
-
-  btf.addGlobalFn('encrypt', loadMermaid, 'mermaid')
-  window.pjax ? loadMermaid() : document.addEventListener('DOMContentLoaded', loadMermaid)
-})()</script></div><script src="/js/article-image-resize.js" defer></script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script></div></body></html>
+</body>
+</html>

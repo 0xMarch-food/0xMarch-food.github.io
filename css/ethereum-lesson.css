@@ -1,0 +1,296 @@
+.ethereum-widget {
+  --lesson-accent: #216961;
+  --lesson-line: color-mix(in srgb, var(--text-color) 22%, transparent);
+  margin: 1rem 0 1.25rem;
+  padding: clamp(12px, 3vw, 20px);
+  border: 1px solid var(--lesson-line);
+  border-radius: 8px;
+  background: var(--card-bg-color);
+  line-height: 1.6;
+}
+
+.ethereum-widget > header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: .7rem;
+  margin-bottom: .75rem;
+}
+
+.ethereum-widget > header strong {
+  color: var(--link-hover-color);
+  font-size: 1.06rem;
+}
+
+.ethereum-widget > header span,
+.ethereum-widget > header output {
+  color: var(--lesson-accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.ethereum-widget p {
+  margin: .4rem 0 0;
+}
+
+.ethereum-widget button {
+  padding: .35rem .7rem;
+  border: 1px solid var(--lesson-line);
+  border-radius: 5px;
+  background: var(--content-bg-color);
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.ethereum-widget button:hover:not(:disabled),
+.ethereum-widget button:focus-visible {
+  border-color: var(--lesson-accent);
+  color: var(--lesson-accent);
+}
+
+.ethereum-widget button:disabled {
+  opacity: .5;
+  cursor: default;
+}
+
+.ethereum-widget-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem;
+  margin-top: .75rem;
+}
+
+.ethereum-stack-layout {
+  display: grid;
+  grid-template-columns: minmax(72px, 110px) minmax(0, 1fr);
+  align-items: start;
+  gap: .8rem;
+}
+
+.post-body .ethereum-stack {
+  min-height: 5rem;
+  margin: 0;
+  padding: .4rem;
+  border: solid var(--lesson-line);
+  border-width: 0 1px 1px;
+  list-style: none;
+  text-align: center;
+}
+
+.ethereum-stack li {
+  margin: .15rem 0;
+  padding: .2rem;
+  background: var(--content-bg-color);
+  color: var(--lesson-accent);
+  font-weight: 600;
+}
+
+.ethereum-gas-inputs,
+.ethereum-checklist,
+.ethereum-diagram-pair {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr));
+  gap: .55rem 1rem;
+}
+
+.ethereum-gas-inputs label {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: .05rem .4rem;
+}
+
+.ethereum-gas-inputs label output {
+  color: var(--lesson-accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.ethereum-gas-inputs input {
+  grid-column: 1 / -1;
+  width: 100%;
+  margin: .2rem 0;
+}
+
+.ethereum-widget :is(input, progress) {
+  accent-color: var(--lesson-accent);
+}
+
+.ethereum-gas-result {
+  display: grid;
+  gap: .2rem;
+  margin-top: .85rem;
+  padding: .7rem .8rem;
+  border-radius: 5px;
+  background: var(--content-bg-color);
+  font-size: .91em;
+}
+
+.ethereum-gas-result strong {
+  color: var(--lesson-accent);
+  font-size: 1.1rem;
+}
+
+.ethereum-gas-result span:empty,
+.ethereum-widget p:empty {
+  display: none;
+}
+
+.ethereum-diagram-pair figure {
+  margin: 0;
+}
+
+.ethereum-diagram-pair .article-image-resize {
+  margin-bottom: .35rem;
+}
+
+.ethereum-quiz-group {
+  margin-top: .6rem;
+  padding: .55rem .7rem;
+  border: 1px solid var(--lesson-line);
+  border-radius: 5px;
+  background: var(--content-bg-color);
+}
+
+.ethereum-quiz-group summary {
+  color: var(--link-hover-color);
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.ethereum-quiz-group fieldset {
+  min-width: 0;
+  margin: .75rem 0 0;
+  padding: .4rem .65rem .6rem;
+  border: 1px solid var(--lesson-line);
+  border-radius: 4px;
+}
+
+.ethereum-quiz-group legend {
+  max-width: 100%;
+  white-space: normal;
+}
+
+.ethereum-quiz-group label,
+.ethereum-checklist label {
+  display: flex;
+  align-items: baseline;
+  gap: .45rem;
+}
+
+.ethereum-quiz-group input[type="text"] {
+  box-sizing: border-box;
+  width: min(100%, 19rem);
+  padding: .25rem .4rem;
+  border: 1px solid var(--lesson-line);
+  border-radius: 4px;
+  background: var(--card-bg-color);
+  color: inherit;
+}
+
+.ethereum-feedback[data-correct="true"] {
+  color: var(--lesson-accent);
+}
+
+.ethereum-widget progress {
+  display: block;
+  width: 100%;
+  margin-bottom: .7rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  .ethereum-widget {
+    --lesson-accent: #8ad3c6;
+  }
+}
+
+.post-body .ethereum-card-grid,
+.post-body .ethereum-stage-list,
+.ethereum-lesson-stats {
+  --lesson-line: color-mix(in srgb, var(--text-color) 22%, transparent);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+  gap: .55rem;
+  margin: .65rem 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ethereum-card-grid > li,
+.ethereum-lesson-stats > div {
+  display: grid;
+  align-content: start;
+  gap: .25rem;
+  padding: .65rem .75rem;
+  border: 1px solid var(--lesson-line);
+  border-radius: 6px;
+  background: var(--card-bg-color);
+}
+
+.ethereum-card-grid strong,
+.ethereum-lesson-stats dt {
+  color: var(--link-hover-color);
+  font-weight: 600;
+}
+
+.ethereum-card-grid span {
+  font-size: .9em;
+  line-height: 1.65;
+}
+
+.ethereum-flow {
+  counter-reset: contract-stage;
+}
+
+.ethereum-flow > li {
+  counter-increment: contract-stage;
+}
+
+.ethereum-flow strong::before {
+  content: counter(contract-stage) '. ';
+  font-variant-numeric: tabular-nums;
+}
+
+.ethereum-lesson-stats > div {
+  background: var(--content-bg-color);
+}
+
+.ethereum-lesson-stats dd {
+  margin: 0;
+  color: var(--lesson-accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.post-body .ethereum-stage-list {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: .3rem;
+}
+
+.ethereum-stage-list > li {
+  padding: .3rem .2rem;
+  border-bottom: 2px solid var(--lesson-line);
+  text-align: center;
+}
+
+.ethereum-stage-list > [aria-current='step'] {
+  border-color: var(--lesson-accent);
+  color: var(--lesson-accent);
+  font-weight: 600;
+}
+
+.ethereum-review-answer {
+  margin: .4rem 0 1rem;
+  padding: .45rem .7rem;
+  border: 1px solid color-mix(in srgb, var(--text-color) 22%, transparent);
+  border-radius: 6px;
+  background: var(--card-bg-color);
+}
+
+.ethereum-review-answer summary {
+  color: var(--link-hover-color);
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.post-body .ethereum-review-answer > p {
+  margin: .45rem 0 0;
+}

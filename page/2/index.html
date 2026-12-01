@@ -1,329 +1,487 @@
-<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>March - 流水不争先，争的是滔滔不绝。</title><meta name="author" content="March"><meta name="copyright" content="March"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta property="og:type" content="website">
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: dark)"><meta name="generator" content="Hexo 7.3.0">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/img/site/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="/img/site/favicon.ico">
+  <link rel="mask-icon" href="/images/logo.svg" color="#222">
+
+<link rel="stylesheet" href="/css/main.css">
+
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha256-VHqXKFhhMxcpubYf9xiWdCiojEbY9NexQ4jh8AxbvcM=" crossorigin="anonymous">
+
+<script class="next-config" data-name="main" type="application/json">{"hostname":"0xmarch-food.github.io","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.24.0","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":true,"style":null},"fold":{"enable":false,"height":500},"language":true},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":false,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"},"path":"/search.json","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
+
+    <meta name="description" content="March 的学习笔记，记录区块链、前后端开发和 AI 实践。">
+<meta property="og:type" content="website">
 <meta property="og:title" content="March">
-<meta property="og:url" content="http://example.com/page/2/index.html">
+<meta property="og:url" content="https://0xmarch-food.github.io/page/2/index.html">
 <meta property="og:site_name" content="March">
+<meta property="og:description" content="March 的学习笔记，记录区块链、前后端开发和 AI 实践。">
 <meta property="og:locale" content="zh_CN">
-<meta property="og:image" content="http://example.com/img/avatar.jpg">
 <meta property="article:author" content="March">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:image" content="http://example.com/img/avatar.jpg"><script type="application/ld+json"></script><link rel="shortcut icon" href="/img/favicon.ico"><link rel="canonical" href="http://example.com/page/2/index.html"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><link rel="stylesheet" href="/css/index.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free/css/all.min.css"><script>
-    (() => {
-      
-    const saveToLocal = {
-      set: (key, value, ttl) => {
-        if (!ttl) return
-        const expiry = Date.now() + ttl * 86400000
-        localStorage.setItem(key, JSON.stringify({ value, expiry }))
-      },
-      get: key => {
-        const itemStr = localStorage.getItem(key)
-        if (!itemStr) return undefined
-        const { value, expiry } = JSON.parse(itemStr)
-        if (Date.now() > expiry) {
-          localStorage.removeItem(key)
-          return undefined
-        }
-        return value
-      }
-    }
 
-    window.btf = {
-      saveToLocal,
-      getScript: (url, attr = {}) => new Promise((resolve, reject) => {
-        const script = document.createElement('script')
-        script.src = url
-        script.async = true
-        Object.entries(attr).forEach(([key, val]) => script.setAttribute(key, val))
-        script.onload = script.onreadystatechange = () => {
-          if (!script.readyState || /loaded|complete/.test(script.readyState)) resolve()
-        }
-        script.onerror = reject
-        document.head.appendChild(script)
-      }),
-      getCSS: (url, id) => new Promise((resolve, reject) => {
-        const link = document.createElement('link')
-        link.rel = 'stylesheet'
-        link.href = url
-        if (id) link.id = id
-        link.onload = link.onreadystatechange = () => {
-          if (!link.readyState || /loaded|complete/.test(link.readyState)) resolve()
-        }
-        link.onerror = reject
-        document.head.appendChild(link)
-      }),
-      addGlobalFn: (key, fn, name = false, parent = window) => {
-        if (!false && key.startsWith('pjax')) return
-        const globalFn = parent.globalFn || {}
-        globalFn[key] = globalFn[key] || {}
-        globalFn[key][name || Object.keys(globalFn[key]).length] = fn
-        parent.globalFn = globalFn
-      }
-    }
+
+<link rel="canonical" href="https://0xmarch-food.github.io/page/2/">
+
+
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":true,"isPost":false,"lang":"zh-CN","comments":"","permalink":"","path":"page/2/index.html","title":""}</script>
+
+<script class="next-config" data-name="calendar" type="application/json">""</script>
+<title>March - 流水不争先，争的是滔滔不绝。</title>
   
-      
-      const activateDarkMode = () => {
-        document.documentElement.setAttribute('data-theme', 'dark')
-        if (document.querySelector('meta[name="theme-color"]') !== null) {
-          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0d0d0d')
-        }
-      }
-      const activateLightMode = () => {
-        document.documentElement.setAttribute('data-theme', 'light')
-        if (document.querySelector('meta[name="theme-color"]') !== null) {
-          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#ffffff')
-        }
-      }
 
-      btf.activateDarkMode = activateDarkMode
-      btf.activateLightMode = activateLightMode
 
-      const theme = saveToLocal.get('theme')
-    
-          theme === 'dark' ? activateDarkMode() : theme === 'light' ? activateLightMode() : null
+
+
+
+
+
+
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js" integrity="sha256-XL2inqUJaslATFnHdJOi9GfQ60on8Wx1C2H8DYiN1xY=" crossorigin="anonymous" defer></script>
+<script src="/js/utils.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-generator-searchdb/1.5.0/search.js" integrity="sha256-xFC6PJ82SL9b3WkGjFavNiA9gm5z6UBxWPiu4CYjptg=" crossorigin="anonymous" defer></script>
+<script src="/js/third-party/search/local-search.js" defer></script>
+
+
+
+
+
+
+
+  
+
+
+
+
+<link rel="stylesheet" href="/css/article-image-resize.css">
+<script src="/js/article-image-resize.js" defer></script>
+
+<link rel="stylesheet" href="/css/next-home.css">
+
+
+<style>
+  .main-inner.post .post-body[itemprop="articleBody"] {
+    font-size: 0.9375rem;
+  }
+
+  .sidebar .post-toc .nav > .nav-item > .nav-child {
+    height: auto;
+    opacity: 1;
+    overflow: visible;
+    visibility: visible;
+    transition: none;
+  }
+</style>
+
+  <noscript>
+    <link rel="stylesheet" href="/css/noscript.css">
+  </noscript>
+</head>
+
+<body itemscope itemtype="http://schema.org/WebPage">
+  <div class="headband"></div>
+
+  <main class="main">
+    <div class="column">
+      <header class="header" itemscope itemtype="http://schema.org/WPHeader"><div class="site-brand-container">
+  <div class="site-nav-toggle">
+    <div class="toggle" aria-label="切换导航栏" role="button">
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+    </div>
+  </div>
+
+  <div class="site-meta">
+
+    <a href="/" class="brand" rel="start">
+      <i class="logo-line"></i>
+      <h1 class="site-title">March</h1>
+      <i class="logo-line"></i>
+    </a>
+      <p class="site-subtitle" itemprop="description">流水不争先，争的是滔滔不绝。</p>
+  </div>
+
+  <div class="site-nav-right">
+    <div class="toggle popup-trigger" aria-label="搜索" role="button">
+        <i class="fa fa-search fa-fw fa-lg"></i>
+    </div>
+  </div>
+</div>
+
+
+
+<nav class="site-nav">
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首页</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>关于</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>标签<span class="badge">47</span></a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分类<span class="badge">5</span></a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>归档<span class="badge">30</span></a></li><li class="menu-item menu-item-友链"><a href="/link/" rel="section"><i class="fa fa-link fa-fw"></i>友链</a></li>
+      <li class="menu-item menu-item-search">
+        <a role="button" class="popup-trigger"><i class="fa fa-search fa-fw"></i>搜索
+        </a>
+      </li>
+  </ul>
+</nav>
+
+
+
+  <div class="search-pop-overlay">
+    <div class="popup search-popup">
+      <div class="search-header">
+        <span class="search-icon">
+          <i class="fa fa-search"></i>
+        </span>
+        <div class="search-input-container">
+          <input autocomplete="off" autocapitalize="off" maxlength="80"
+                placeholder="搜索..." spellcheck="false"
+                type="search" class="search-input">
+        </div>
+        <span class="popup-btn-close" role="button">
+          <i class="fa fa-times-circle"></i>
+        </span>
+      </div>
+      <div class="search-result-container">
+        <div class="search-result-icon">
+          <i class="fa fa-spinner fa-pulse fa-5x"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</header>
         
-      
-      const asideStatus = saveToLocal.get('aside-status')
-      if (asideStatus !== undefined) {
-        document.documentElement.classList.toggle('hide-aside', asideStatus === 'hide')
-      }
+  <aside class="sidebar">
+
+    <div class="sidebar-inner sidebar-overview-active">
+      <ul class="sidebar-nav">
+        <li class="sidebar-nav-toc">
+          文章目录
+        </li>
+        <li class="sidebar-nav-overview">
+          站点概览
+        </li>
+      </ul>
+
+      <div class="sidebar-panel-container">
+        <!--noindex-->
+        <div class="post-toc-wrap sidebar-panel">
+        </div>
+        <!--/noindex-->
+
+        <div class="site-overview-wrap sidebar-panel">
+          <div class="site-author animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
+    <img class="site-author-image" itemprop="image" alt="March"
+      src="/img/site/avatar.jpg">
+  <p class="site-author-name" itemprop="name">March</p>
+  <div class="site-description" itemprop="description">March 的学习笔记，记录区块链、前后端开发和 AI 实践。</div>
+</div>
+<div class="site-state-wrap animated">
+  <nav class="site-state">
+      <div class="site-state-item site-state-posts">
+        <a href="/archives/">
+          <span class="site-state-item-count">30</span>
+          <span class="site-state-item-name">日志</span>
+        </a>
+      </div>
+      <div class="site-state-item site-state-categories">
+          <a href="/categories/">
+        <span class="site-state-item-count">5</span>
+        <span class="site-state-item-name">分类</span></a>
+      </div>
+      <div class="site-state-item site-state-tags">
+          <a href="/tags/">
+        <span class="site-state-item-count">47</span>
+        <span class="site-state-item-name">标签</span></a>
+      </div>
+  </nav>
+</div>
+  <div class="links-of-author animated">
+      <span class="links-of-author-item">
+        <a href="https://github.com/0xMarch-food" title="GitHub → https:&#x2F;&#x2F;github.com&#x2F;0xMarch-food" rel="noopener me" target="_blank"><i class="fab fa-github fa-fw"></i>GitHub</a>
+      </span>
+  </div>
+
+        </div>
+      </div>
+    </div>
+
     
-      
-    const detectApple = () => {
-      if (/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) {
-        document.documentElement.classList.add('apple')
-      }
-    }
-    detectApple()
+  </aside>
+
+    </div>
+
+    <div class="main-inner index home-feed">
+
   
-    })()
-  </script><script>const GLOBAL_CONFIG = {
-  root: '/',
-  algolia: undefined,
-  localSearch: undefined,
-  translate: {"defaultEncoding":2,"translateDelay":0,"msgToTraditionalChinese":"繁","msgToSimplifiedChinese":"簡"},
-  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false,"highlightFullpage":false,"highlightMacStyle":false},
-  copy: {
-    success: '复制成功',
-    error: '复制失败',
-    noSupport: '浏览器不支持'
-  },
-  relativeDate: {
-    homepage: false,
-    post: false
-  },
-  runtime: '',
-  dateSuffix: {
-    just: '刚刚',
-    min: '分钟前',
-    hour: '小时前',
-    day: '天前',
-    month: '个月前'
-  },
-  copyright: undefined,
-  lightbox: 'null',
-  Snackbar: undefined,
-  infinitegrid: {
-    js: 'https://cdn.jsdelivr.net/npm/@egjs/infinitegrid/dist/infinitegrid.min.js',
-    buttonText: '加载更多'
-  },
-  isPhotoFigcaption: false,
-  islazyloadPlugin: false,
-  isAnchor: false,
-  percent: {
-    toc: true,
-    rightside: true,
-  },
-  autoDarkmode: false
-}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
-  title: 'March',
-  isHighlightShrink: false,
-  isToc: false,
-  pageType: 'home'
-}</script><link rel="stylesheet" href="/css/article-image-resize.css"><meta name="generator" content="Hexo 7.3.0"></head><body><div id="web_bg" style="background-image: url(/img/background.jpg);"></div><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img text-center"><img src="/img/avatar.jpg" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="site-data text-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">28</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">45</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">5</div></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> 时间轴</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></div><div class="menus_item"><a class="site-page" href="/link/"><i class="fa-fw fas fa-link"></i><span> 友链</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> 关于</span></a></div></div></div></div><div class="page" id="body-wrap"><header class="full_page" id="page-header" style="background-image: url(/img/top.jpg);"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/"><span class="site-name">March</span></a></span><div id="menus"><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> 时间轴</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></div><div class="menus_item"><a class="site-page" href="/link/"><i class="fa-fw fas fa-link"></i><span> 友链</span></a></div><div class="menus_item"><a class="site-page" href="/about/"><i class="fa-fw fas fa-heart"></i><span> 关于</span></a></div></div><div id="toggle-menu"><span class="site-page"><i class="fas fa-bars fa-fw"></i></span></div></div></nav><div id="site-info"><h1 id="site-title">March</h1><div id="site-subtitle"><span id="subtitle"></span></div></div><div id="scroll-down"><i class="fas fa-angle-down scroll-down-effects"></i></div></header><main class="layout" id="content-inner"><div class="recent-posts nc" id="recent-posts"><div class="recent-post-items"><div class="recent-post-item"><div class="post_cover left"><a href="/2026/03/09/%E5%89%8D%E7%AB%AF/%E5%89%8D%E7%AB%AF%E5%B7%A5%E7%A8%8B%E5%8C%96/" title="前端工程化"><img class="post-bg" src="/img/post19.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="前端工程化"></a></div><div class="recent-post-info"><a class="article-title" href="/2026/03/09/%E5%89%8D%E7%AB%AF/%E5%89%8D%E7%AB%AF%E5%B7%A5%E7%A8%8B%E5%8C%96/" title="前端工程化">前端工程化</a><div class="article-meta-wrap"><span class="post-meta-date"><i class="far fa-calendar-alt"></i><span class="article-meta-label">发表于</span><time datetime="2026-03-09T15:57:12.000Z" title="发表于 2026-03-09 23:57:12">2026-03-09</time></span><span class="article-meta"><span class="article-meta-separator">|</span><i class="fas fa-inbox"></i><a class="article-meta__categories" href="/categories/%E5%89%8D%E7%AB%AF/">前端</a></span><span class="article-meta tags"><span class="article-meta-separator">|</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/Git/">Git</a><span class="article-meta-link">•</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/JavaScript/">JavaScript</a><span class="article-meta-link">•</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/Node-js/">Node.js</a></span></div><div class="content">ES+ Git Node.js Express MongoDB Ajax Axios ES6+ECMAScript是标准，JavaScript是其主要实现。 ES5的严格模式1&#x27;use strict&#x27; ◆严格模式下八进制的限制严格模式下不允许使用0开头的八进制数字表示法（如012）。会抛出Uncaught SyntaxError: Octal literals are not allowed in strict mode。不过允许使用十六进制表示法（如0x12）。设计原因: 数字前导零存在语义歧义（数学上012应与12等价），属于历史遗留问题。 ◆严格模式下变量声明的限制不允许未声明直接使用变量（如username &#x3D; 100），会抛出username is not defined错误。非严格模式对比: 普通模式下会自动创建全局变量，属于隐式变量声明。 let 与 const◆ES6新增了let命令。  不存在变量提升：let不像var那样会发生“变量提升”现象。所以，变量一定要在声明后使用，否则报错。 暂时性死区：只要块级作用域内存在let命令，它...</div></div></div><div class="recent-post-item"><div class="post_cover right"><a href="/2026/03/08/%E5%89%8D%E7%AB%AF/JavaScript%E8%BF%9B%E9%98%B6/" title="JavaScript进阶"><img class="post-bg" src="/img/post18.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="JavaScript进阶"></a></div><div class="recent-post-info"><a class="article-title" href="/2026/03/08/%E5%89%8D%E7%AB%AF/JavaScript%E8%BF%9B%E9%98%B6/" title="JavaScript进阶">JavaScript进阶</a><div class="article-meta-wrap"><span class="post-meta-date"><i class="far fa-calendar-alt"></i><span class="article-meta-label">发表于</span><time datetime="2026-03-08T07:54:25.000Z" title="发表于 2026-03-08 15:54:25">2026-03-08</time></span><span class="article-meta"><span class="article-meta-separator">|</span><i class="fas fa-inbox"></i><a class="article-meta__categories" href="/categories/%E5%89%8D%E7%AB%AF/">前端</a></span><span class="article-meta tags"><span class="article-meta-separator">|</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/JavaScript/">JavaScript</a><span class="article-meta-link">•</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/DOM/">DOM</a></span></div><div class="content">HTMLCollection与NodeList区别① HTMLCollection 对象 能够返回HTMLCollection 对象的属性和方法： getElementsByTagName()、getElementsByClassName()、children HTMLCollection 对象的成员只能是元素类型对象 。 没有 forEach 方法。 是动态的集合，如果文档中新增了满足条件的元素，集合会自动更新。  ② NodeList 能够返回 NodeList 对象的属性和方法： querySelectorAll()、getElementsByName()、childNodes NodeList 对象的成员可以是节点类型的对象（包括元素类型、document 等）。 具有 forEach 方法。 静态的集合。  执行上下文全局执行上下文1.在JS代码执行前，就会创建一个window对象，这个window就是全局执行上下文对象。 2.预处理  变量处理：找到所有使用var声明的全局变量，给全局执行上下文对象添加属性，但不赋值（或者说值为undefined）。 函数处理：找到使...</div></div></div><div class="recent-post-item"><div class="post_cover left"><a href="/2026/02/13/%E5%89%8D%E7%AB%AF/JavaScript%E5%9F%BA%E7%A1%80/" title="JavaScript基础"><img class="post-bg" src="/img/post17.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="JavaScript基础"></a></div><div class="recent-post-info"><a class="article-title" href="/2026/02/13/%E5%89%8D%E7%AB%AF/JavaScript%E5%9F%BA%E7%A1%80/" title="JavaScript基础">JavaScript基础</a><div class="article-meta-wrap"><span class="post-meta-date"><i class="far fa-calendar-alt"></i><span class="article-meta-label">发表于</span><time datetime="2026-02-13T12:52:28.000Z" title="发表于 2026-02-13 20:52:28">2026-02-13</time></span><span class="article-meta"><span class="article-meta-separator">|</span><i class="fas fa-inbox"></i><a class="article-meta__categories" href="/categories/%E5%89%8D%E7%AB%AF/">前端</a></span><span class="article-meta tags"><span class="article-meta-separator">|</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80/">编程语言</a><span class="article-meta-link">•</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/JavaScript/">JavaScript</a></span></div><div class="content">JavaScript 是一门动态的，弱类型的，解释型的，基于对象的脚本语言。  动态： 程序执行的时候才会确定数据类型。 静态： 书写代码的时候提前确定数据类型。 弱类型： 数据类型可以自动转换。 强类型： 数据类型无法自动转换。 解释型： 边解释，边运行，开发效率更高。 编译型： 编译后运行二进制文件。 脚本： 一般都是可以嵌在其它计算机语言当中执行。   ◆javaScript 的运行环境（解释器）：  浏览器，如Chrome浏览器中的V8引擎。 Node.js。  ◆浏览器端的 JavaScript 组成部分：  基本代码语法， ECMAScript，ECMA指定。 BOM， 浏览器提供的API，W3C指定。 DOM， 文档提供的API，W3C指定。  ◆其他特点：  指令结束符（语句结束符）是分号或者换行。 严格区分大小写。  开始JavaScript 在 HTML 中使用的三种方式： ① 行内式（内联脚本） 1&lt;元素 onclick=&quot;代码..&quot; ondblclick=&quot;代码..&quot;&gt;&lt;/元素&gt;  ② 内嵌式...</div></div></div><div class="recent-post-item"><div class="post_cover right"><a href="/2026/02/13/%E5%89%8D%E7%AB%AF/HTML+CSS/" title="HTML+CSS"><img class="post-bg" src="/img/post16.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="HTML+CSS"></a></div><div class="recent-post-info"><a class="article-title" href="/2026/02/13/%E5%89%8D%E7%AB%AF/HTML+CSS/" title="HTML+CSS">HTML+CSS</a><div class="article-meta-wrap"><span class="post-meta-date"><i class="far fa-calendar-alt"></i><span class="article-meta-label">发表于</span><time datetime="2026-02-13T12:40:28.000Z" title="发表于 2026-02-13 20:40:28">2026-02-13</time></span><span class="article-meta"><span class="article-meta-separator">|</span><i class="fas fa-inbox"></i><a class="article-meta__categories" href="/categories/%E5%89%8D%E7%AB%AF/">前端</a></span><span class="article-meta tags"><span class="article-meta-separator">|</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/HTML/">HTML</a><span class="article-meta-link">•</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/CSS/">CSS</a></span></div><div class="content">开始开发工具：VsCodectrl + z 撤销ctrl + s 保存alt + shift + f 代码自动格式化Emmet快捷键： https://docs.emmet.io/abbreviations/syntax/在本地开发，在服务器共享。 HTML5W3C 官网：  https://html.spec.whatwg.org/multipage/MDN: https://developer.mozilla.org/zh-CN/docs/Web/HTML 基础标签排版标签   标签名 语义和功能 单标签还是双标签    h1 ~ h6 一级标题~六级标题 双标签   p 段落 双标签   hr 分隔线 单标签   br 换行 单标签   pre 原格式显示 双标签   div 无语义，用于页面布局 双标签   文本标签   标签名 语义和功能 单标签还是双标签    ins 表示增加的内容，默认添加下划线 双标签   del 表示删除的内容，默认添加删除线 双标签   sub 下标字 双标签   sup 上标字 双标签   em 强调，默认表现斜体字 双标签   stron...</div></div></div><div class="recent-post-item"><div class="post_cover left"><a href="/2026/01/13/%E5%90%8E%E7%AB%AF/Web%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91%EF%BC%88Java%EF%BC%89/" title="Web应用开发（Java）"><img class="post-bg" src="/img/post15.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="Web应用开发（Java）"></a></div><div class="recent-post-info"><a class="article-title" href="/2026/01/13/%E5%90%8E%E7%AB%AF/Web%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91%EF%BC%88Java%EF%BC%89/" title="Web应用开发（Java）">Web应用开发（Java）</a><div class="article-meta-wrap"><span class="post-meta-date"><i class="far fa-calendar-alt"></i><span class="article-meta-label">发表于</span><time datetime="2026-01-13T03:59:21.000Z" title="发表于 2026-01-13 11:59:21">2026-01-13</time></span><span class="article-meta"><span class="article-meta-separator">|</span><i class="fas fa-inbox"></i><a class="article-meta__categories" href="/categories/%E5%90%8E%E7%AB%AF/">后端</a></span><span class="article-meta tags"><span class="article-meta-separator">|</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/%E5%A4%A7%E5%AD%A6%E8%AF%BE%E7%A8%8B/">大学课程</a><span class="article-meta-link">•</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/Java/">Java</a><span class="article-meta-link">•</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/HTTP/">HTTP</a></span></div><div class="content">概述Web 应用架构示意图◆Web 浏览器：就是你电脑 &#x2F; 手机上的 Chrome这些，是用户的 “窗口”。用户在浏览器里输入网址、点击按钮，就会向服务器发出 “请求”，等服务器处理完再接收 “响应” 并展示内容。◆红色防火墙：它是整个系统的 “保安”，所有进出的网络流量都要经过它检查。它会拦截恶意攻击（比如黑客的非法请求），只把合法的请求放行到后面的 Web 服务器，同时也保护内部服务器不被直接暴露在公网上。◆Web 服务器：网站服务器，负责接收浏览器的请求，然后把请求分发给对应的 Web 应用来处理。处理完后，再把结果打包成 “响应” 发回给浏览器。◆Web 应用：是具体干活的 “办事员”，比如处理用户登录、生成动态页面、计算课程成绩等。它们会根据需要去数据库里读写数据，完成业务逻辑。◆数据库：是系统的 “档案库”，用来存储用户信息、课程数据、交易记录等。Web 应用需要数据时就来这里查，有新数据时也存在这里。 浏览器和服务器之间一次完整的 HTTP 请求 - 响应过程访问过程：通过浏览器，请求IP地址或域名，返回网页（html代码）。Web服务器：一种软件或硬件系...</div></div></div><div class="recent-post-item"><div class="post_cover right"><a href="/2026/01/09/%E5%8C%BA%E5%9D%97%E9%93%BE/%E5%8C%BA%E5%9D%97%E9%93%BE%E5%AE%89%E5%85%A8%E5%9F%BA%E7%A1%80/" title="区块链安全基础"><img class="post-bg" src="/img/post14.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="区块链安全基础"></a></div><div class="recent-post-info"><a class="article-title" href="/2026/01/09/%E5%8C%BA%E5%9D%97%E9%93%BE/%E5%8C%BA%E5%9D%97%E9%93%BE%E5%AE%89%E5%85%A8%E5%9F%BA%E7%A1%80/" title="区块链安全基础">区块链安全基础</a><div class="article-meta-wrap"><span class="post-meta-date"><i class="far fa-calendar-alt"></i><span class="article-meta-label">发表于</span><time datetime="2026-01-09T14:32:21.000Z" title="发表于 2026-01-09 22:32:21">2026-01-09</time></span><span class="article-meta"><span class="article-meta-separator">|</span><i class="fas fa-inbox"></i><a class="article-meta__categories" href="/categories/%E5%8C%BA%E5%9D%97%E9%93%BE/">区块链</a></span><span class="article-meta tags"><span class="article-meta-separator">|</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/%E5%AE%89%E5%85%A8/">安全</a><span class="article-meta-link">•</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/%E5%A4%A7%E5%AD%A6%E8%AF%BE%E7%A8%8B/">大学课程</a><span class="article-meta-link">•</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/%E5%AF%86%E7%A0%81%E5%AD%A6/">密码学</a></span></div><div class="content">概述信息安全，没有公认和统一的定义，但国内外对信息安全的论述大致可以分成两大类：◆一是指具体的信息系统的安全；◆二是指某一特定信息体系（比如一个国家的金融系统、军事指挥系统等）的安全。 网络安全，从本质上讲就是网络上信息的安全，即网络上信息保存、传输的安全，指网络系统的硬件、软件及其系统中的数据受到保护，不受偶然和或者恶意的原因而遭到破坏、更改、泄露，系统连续可靠正常地运行，网络服务不中断。 网络安全应包含4层含义：◆运行系统安全，即信息处理和传输系统的安全。◆网络上系统信息的安全，包括用口令鉴别、数据加密等。◆网络上信息传播的安全，即信息传播后的安全。◆网络上信息内容的安全，本质是保护用户的利益和隐私。 信息安全或网络安全的特征：◆保密性：保密性是指信息不泄漏给非授权的个人、实体和过程，或供其使用的特性。◆完整性：完整性是指信息未经授权不能被修改、不被破坏、不被插入、不延迟、不乱序和不丢失的特性。对网络信息安全进行攻击其最终目的就是破坏信息的完整性。◆可用性：可用性是指合法用户访问并能按要求顺序使用信息的特性，即保证合法用户在需要时可以访问到信息及相关资产。◆可控性：可控性是指...</div></div></div><div class="recent-post-item"><div class="post_cover left"><a href="/2025/12/27/%E5%90%8E%E7%AB%AF/%E6%95%B0%E6%8D%AE%E5%BA%93/" title="数据库"><img class="post-bg" src="/img/post13.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="数据库"></a></div><div class="recent-post-info"><a class="article-title" href="/2025/12/27/%E5%90%8E%E7%AB%AF/%E6%95%B0%E6%8D%AE%E5%BA%93/" title="数据库">数据库</a><div class="article-meta-wrap"><span class="post-meta-date"><i class="far fa-calendar-alt"></i><span class="article-meta-label">发表于</span><time datetime="2025-12-27T08:11:21.000Z" title="发表于 2025-12-27 16:11:21">2025-12-27</time></span><span class="article-meta"><span class="article-meta-separator">|</span><i class="fas fa-inbox"></i><a class="article-meta__categories" href="/categories/%E5%90%8E%E7%AB%AF/">后端</a></span><span class="article-meta tags"><span class="article-meta-separator">|</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/%E5%A4%A7%E5%AD%A6%E8%AF%BE%E7%A8%8B/">大学课程</a><span class="article-meta-link">•</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/%E6%95%B0%E6%8D%AE%E5%BA%93/">数据库</a><span class="article-meta-link">•</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/%E6%95%B0%E6%8D%AE%E6%A8%A1%E5%9E%8B/">数据模型</a></span></div><div class="content">概述描述事物的符号记录称为数据，其特点是数据与其语义是不可分的。 四个基本概念◆数据库(Database，DB)：长期储存在计算机内有组织、可共享的大量数据的集合。◆数据库管理系统(Database ManagementSystem，DBMS)：位于用户与操作系统之间的一层数据管理软件。它和操作系统一样是计算机的基础软件，也是一类大型复杂的软件系统。◆数据库系统(DataBaseSystem，DBS)：引入数据库后的计算机系统。一般是指由数据库、数据库管理系统(及其应用开发工具)、应用系统和数据库管理员组成的存储、管理、处理和维护数据的系统。 数据库系统架构图（图源：March）   数据库的本质：它是由DBMS创建的逻辑数据集合，没有安装DBMS的话，电脑中不存在可被管理的数据库；只有通过安装的MySQL&#x2F;Oracle这种软件，才能在电脑的存储介质（硬盘、内存）上创建、存储和维护数据库。 一句话：先装MySQL（DBMS），再用它创建数据库，数据库是DBMS运行后产生的产物，而非电脑自带的内容。  数据管理技术数据管理是指对数据进行分类、组织、编码、存储、检索和维护。...</div></div></div><div class="recent-post-item"><div class="post_cover right"><a href="/2025/12/05/%E5%8C%BA%E5%9D%97%E9%93%BE/%E5%AF%86%E7%A0%81%E5%AD%A6/" title="密码学"><img class="post-bg" src="/img/post12.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="密码学"></a></div><div class="recent-post-info"><a class="article-title" href="/2025/12/05/%E5%8C%BA%E5%9D%97%E9%93%BE/%E5%AF%86%E7%A0%81%E5%AD%A6/" title="密码学">密码学</a><div class="article-meta-wrap"><span class="post-meta-date"><i class="far fa-calendar-alt"></i><span class="article-meta-label">发表于</span><time datetime="2025-12-05T09:09:21.000Z" title="发表于 2025-12-05 17:09:21">2025-12-05</time></span><span class="article-meta"><span class="article-meta-separator">|</span><i class="fas fa-inbox"></i><a class="article-meta__categories" href="/categories/%E5%8C%BA%E5%9D%97%E9%93%BE/">区块链</a></span><span class="article-meta tags"><span class="article-meta-separator">|</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/%E5%AE%89%E5%85%A8/">安全</a><span class="article-meta-link">•</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/%E5%A4%A7%E5%AD%A6%E8%AF%BE%E7%A8%8B/">大学课程</a><span class="article-meta-link">•</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/%E5%AF%86%E7%A0%81%E5%AD%A6/">密码学</a></span></div><div class="content">基础概念研究信息加密和解密方法的科学与技术统称为密码学，是研究信息保密与破译的基本规律为对象的学科。 ◆经典密码学：密码分析学、密码编码学。◆现代密码学：密码分析学、密码编码学、密钥管理学。 经典密码学主要以实现信息的保密性为目的，现代密码学不仅可以实现信息的保密性，而且还可以实现信息的真实性、完整性、可用性、可审查性和可靠性等。 现代密码学最重要的原则是“一切秘密寓于密钥之中”。即算法是公开的，但密钥必须是保密的。当加密完成后，可以将密文通过不安全的渠道发送给收信人，只有拥有密钥的收信人才可以对密文进行解密（即反变换得到明文）。 保密通信模型:香农 -&gt; 概率统计观点 -&gt; 通信系统 12信源-&gt;编码器-&gt;信道-&gt;解码器-&gt;接收者干扰源-&gt;信道 保密通信系统：（不赘述）  在私钥密码体制和公钥密码体制下，保密通信模型的差别主要体现在加密密钥的分发或传递上。私钥密码体制下，接收方和发送方的共享密钥必须通过安全信道传递。而在公钥密码体制下，发送方只需要认证所使用的加密密钥是接收方的。  柯克霍夫原则：密码分析者-&gt;密码算法-x-&gt...</div></div></div><div class="recent-post-item"><div class="post_cover left"><a href="/2025/11/24/%E5%90%8E%E7%AB%AF/Java/" title="Java"><img class="post-bg" src="/img/post2.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="Java"></a></div><div class="recent-post-info"><a class="article-title" href="/2025/11/24/%E5%90%8E%E7%AB%AF/Java/" title="Java">Java</a><div class="article-meta-wrap"><span class="post-meta-date"><i class="far fa-calendar-alt"></i><span class="article-meta-label">发表于</span><time datetime="2025-11-24T05:16:28.000Z" title="发表于 2025-11-24 13:16:28">2025-11-24</time></span><span class="article-meta"><span class="article-meta-separator">|</span><i class="fas fa-inbox"></i><a class="article-meta__categories" href="/categories/%E5%90%8E%E7%AB%AF/">后端</a></span><span class="article-meta tags"><span class="article-meta-separator">|</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/%E7%BC%96%E7%A8%8B%E8%AF%AD%E8%A8%80/">编程语言</a><span class="article-meta-link">•</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/%E5%A4%A7%E5%AD%A6%E8%AF%BE%E7%A8%8B/">大学课程</a><span class="article-meta-link">•</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/Java/">Java</a></span></div><div class="content">开始项目里面放模块，模块里放包。main方法快捷键 psvm+enter:  12public static void main(String[] args) &#123; &#125; 控制台原样输出 sout+enter: 1System.out.println(); ctrl+y:删除一行ctrl+d:复制一行注释：单行//，多行/*+enter 文档注释 无论主方法main在哪个类里，只要文件中存在public类，文件名就由那个类决定。 Java概述诞生：Java是1995年6月由Sun公司引进到我们这个世界的革命性的编程语言。1990年Sun公司成立了由James Gosling领导的开发小组，开始致力于开发一种可移植的、跨平台的语言Java。 Java，一门很好的面向对象语言，其平台无关性让Java成为编写网络应用程序的佼佼者，而且Java也提供了许多以网络应用为核心的技术，使得Java特别适合于网络应用软件的设计与开发。  Java特点：简单、面向对象、平台无关、多线程、动态。   简单：C++需要手动管理内存，而Java采用自动垃圾回收机制。 面向对象：通过封装数...</div></div></div><div class="recent-post-item"><div class="post_cover right"><a href="/2025/11/21/%E5%8C%BA%E5%9D%97%E9%93%BE/%E5%90%88%E7%BA%A6%E6%B5%8B%E8%AF%95/" title="合约测试"><img class="post-bg" src="/img/post10.jpg" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="合约测试"></a></div><div class="recent-post-info"><a class="article-title" href="/2025/11/21/%E5%8C%BA%E5%9D%97%E9%93%BE/%E5%90%88%E7%BA%A6%E6%B5%8B%E8%AF%95/" title="合约测试">合约测试</a><div class="article-meta-wrap"><span class="post-meta-date"><i class="far fa-calendar-alt"></i><span class="article-meta-label">发表于</span><time datetime="2025-11-21T08:57:21.000Z" title="发表于 2025-11-21 16:57:21">2025-11-21</time></span><span class="article-meta"><span class="article-meta-separator">|</span><i class="fas fa-inbox"></i><a class="article-meta__categories" href="/categories/%E5%8C%BA%E5%9D%97%E9%93%BE/">区块链</a></span><span class="article-meta tags"><span class="article-meta-separator">|</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6/">智能合约</a><span class="article-meta-link">•</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/%E5%90%88%E7%BA%A6%E6%B5%8B%E8%AF%95/">合约测试</a><span class="article-meta-link">•</span><i class="fas fa-tag"></i><a class="article-meta__tags" href="/tags/%E6%B5%8B%E8%AF%95%E5%B7%A5%E5%85%B7/">测试工具</a></span></div><div class="content">Testing Smart Contract with Ethers and Mocha:[https://hardhat.org/docs/guides/testing/using-ethers]Hardhat-Ethers-Chai[https://hardhat.org/docs/plugins/hardhat-ethers-chai-matchers]Ether.js V6 文档：[https://docs.ethers.org/v6/]Hardhat Ethers：[https://hardhat.org/docs/plugins/hardhat-ethers] 开始写测试代码其实就是在做科学实验。每一个测试用例（it）都遵循AAA模式：  Arrange (准备)：准备环境、部署合约、准备测试账户。 Act (执行)：调用合约的某个函数（比如 mint 或 transfer）。 Assert (断言)：验证结果是否符合预期（比如余额变了吗？报错了吗？）。  MochaMocha是一个测试框架。提供了一个结构来组织和运行你的测试代码。它定义了测试的骨架。 1234567...</div></div></div></div><nav id="pagination"><div class="pagination"><a class="extend prev" rel="prev" href="/"><i class="fas fa-chevron-left fa-fw"></i></a><a class="page-number" href="/">1</a><span class="page-number current">2</span><a class="page-number" href="/page/3/#content-inner">3</a><a class="extend next" rel="next" href="/page/3/#content-inner"><i class="fas fa-chevron-right fa-fw"></i></a></div></nav></div><div class="aside-content" id="aside-content"><div class="card-widget card-info text-center"><div class="avatar-img"><img src="/img/avatar.jpg" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="author-info-name">March</div><div class="author-info-description">Major in BlackChain | learner</div><div class="site-data"><a href="/archives/"><div class="headline">文章</div><div class="length-num">28</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">45</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">5</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://github.com/0xMarch-food"><i class="fab fa-github"></i><span>Follow Me</span></a></div><div class="card-widget card-announcement"><div class="item-headline"><i class="fas fa-bullhorn fa-shake"></i><span>公告</span></div><div class="announcement_content">欢迎来到我的博客，这里是对自己一些学习内容的记录，欢迎探讨指正！</div></div><div class="sticky_layout"><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/05/28/%E5%85%B6%E4%BB%96/%E5%BC%80%E5%A7%8B%E4%B8%80%E4%B8%AA%E5%B0%8F%E9%A1%B9%E7%9B%AE-%E4%BC%B4%E5%AD%A6/" title="开始一个小项目-伴学">开始一个小项目-伴学</a><time datetime="2026-11-26T09:09:00.775Z" title="更新于 2026-11-26 17:09:00">2026-11-26</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2026/03/10/%E5%85%B6%E4%BB%96/%E7%AE%97%E6%B3%95%E4%B8%8E%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/" title="算法与数据结构">算法与数据结构</a><time datetime="2026-11-26T09:03:45.676Z" title="更新于 2026-11-26 17:03:45">2026-11-26</time></div></div><div class="aside-list-item no-cover"><div class="content"><a class="title" href="/2025/11/20/%E5%85%B6%E4%BB%96/Rust%E5%9F%BA%E7%A1%80/" title="Rust">Rust</a><time datetime="2026-11-26T09:03:45.669Z" title="更新于 2026-11-26 17:03:45">2026-11-26</time></div></div></div></div><div class="card-widget card-categories"><div class="item-headline">
-            <i class="fas fa-folder-open"></i>
-            <span>分类</span>
+
+  <section aria-labelledby="home-posts-title">
+    <div class="home-feed-heading">
+      
+        <h1 id="home-posts-title">文章</h1>
+      
+      <a href="/archives/">全部归档 <span aria-hidden="true">→</span></a>
+    </div>
+
+    <article class="post-block home-post home-post--covered">
+        <div class="home-post__content">
+          <h3 class="home-post__title"><a href="/2026/05/14/%E5%90%8E%E7%AB%AF/Go%E8%AF%AD%E8%A8%80%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1/">Go语言</a></h3>
+          <div class="home-post__meta">
+            <time datetime="2026-05-14">2026-05-14</time>
+            
+              <span aria-hidden="true">·</span>
+              
+                <a href="/categories/%E5%90%8E%E7%AB%AF/">后端</a>
+              
             
           </div>
-          <ul class="card-category-list" id="aside-cat-list">
-            <li class="card-category-list-item "><a class="card-category-list-link" href="/categories/AI/"><span class="card-category-list-name">AI</span><span class="card-category-list-count">3</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/%E5%89%8D%E7%AB%AF/"><span class="card-category-list-name">前端</span><span class="card-category-list-count">7</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/%E5%8C%BA%E5%9D%97%E9%93%BE/"><span class="card-category-list-name">区块链</span><span class="card-category-list-count">10</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/%E5%90%8E%E7%AB%AF/"><span class="card-category-list-name">后端</span><span class="card-category-list-count">4</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/%E7%BC%96%E7%A8%8B%E5%AE%9E%E8%B7%B5/"><span class="card-category-list-name">编程实践</span><span class="card-category-list-count">4</span></a></li>
-          </ul></div><div class="card-widget card-tags"><div class="item-headline"><i class="fas fa-tags"></i><span>标签</span></div><div class="card-tag-cloud"><a href="/tags/Hardhat/" style="font-size: 1.1em; color: #999">Hardhat</a> <a href="/tags/%E5%A4%A7%E5%AD%A6%E8%AF%BE%E7%A8%8B/" style="font-size: 1.5em; color: #99a9bf">大学课程</a> <a href="/tags/%E5%AE%9E%E9%AA%8C%E8%AE%B0%E5%BD%95/" style="font-size: 1.1em; color: #999">实验记录</a> <a href="/tags/Java/" style="font-size: 1.18em; color: #999ca1">Java</a> <a href="/tags/Vite/" style="font-size: 1.1em; color: #999">Vite</a> <a href="/tags/%E7%89%88%E6%9C%AC%E6%8E%A7%E5%88%B6/" style="font-size: 1.1em; color: #999">版本控制</a> <a href="/tags/Foundry/" style="font-size: 1.1em; color: #999">Foundry</a> <a href="/tags/AI-Agent/" style="font-size: 1.1em; color: #999">AI Agent</a> <a href="/tags/%E5%AE%9E%E8%B7%B5%E8%AE%B0%E5%BD%95/" style="font-size: 1.1em; color: #999">实践记录</a> <a href="/tags/%E6%95%B0%E6%8D%AE%E5%BA%93/" style="font-size: 1.1em; color: #999">数据库</a> <a href="/tags/C/" style="font-size: 1.1em; color: #999">C++</a> <a href="/tags/%E4%BB%A5%E5%A4%AA%E5%9D%8A/" style="font-size: 1.1em; color: #999">以太坊</a> <a href="/tags/%E6%95%B0%E6%8D%AE%E6%A8%A1%E5%9E%8B/" style="font-size: 1.1em; color: #999">数据模型</a> <a href="/tags/Solidity/" style="font-size: 1.1em; color: #999">Solidity</a> <a href="/tags/Rust/" style="font-size: 1.1em; color: #999">Rust</a> <a href="/tags/DOM/" style="font-size: 1.1em; color: #999">DOM</a> <a href="/tags/%E6%99%BA%E8%83%BD%E5%90%88%E7%BA%A6/" style="font-size: 1.42em; color: #99a6b7">智能合约</a> <a href="/tags/JavaScript/" style="font-size: 1.26em; color: #999fa8">JavaScript</a> <a href="/tags/%E6%A8%A1%E6%9D%BF%E8%AF%AD%E6%B3%95/" style="font-size: 1.1em; color: #999">模板语法</a> <a href="/tags/%E6%B5%8B%E8%AF%95%E5%B7%A5%E5%85%B7/" style="font-size: 1.1em; color: #999">测试工具</a> <a href="/tags/HTML/" style="font-size: 1.1em; color: #999">HTML</a> <a href="/tags/%E5%85%B1%E8%AF%86%E6%9C%BA%E5%88%B6/" style="font-size: 1.18em; color: #999ca1">共识机制</a> <a href="/tags/%E6%AF%94%E7%89%B9%E5%B8%81/" style="font-size: 1.1em; color: #999">比特币</a> <a href="/tags/Node-js/" style="font-size: 1.1em; color: #999">Node.js</a> <a href="/tags/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/" style="font-size: 1.1em; color: #999">数据结构</a> <a href="/tags/%E9%92%B1%E5%8C%85/" style="font-size: 1.1em; color: #999">钱包</a> <a href="/tags/ERC-20/" style="font-size: 1.1em; color: #999">ERC-20</a> <a href="/tags/CSS/" style="font-size: 1.18em; color: #999ca1">CSS</a> <a href="/tags/%E5%AF%86%E7%A0%81%E5%AD%A6/" style="font-size: 1.18em; color: #999ca1">密码学</a> <a href="/tags/%E5%AE%89%E5%85%A8/" style="font-size: 1.34em; color: #99a3b0">安全</a> <a href="/tags/%E5%A4%A7%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B/" style="font-size: 1.1em; color: #999">大语言模型</a> <a href="/tags/Flex-%E5%B8%83%E5%B1%80/" style="font-size: 1.1em; color: #999">Flex 布局</a> <a href="/tags/%E7%AE%97%E6%B3%95/" style="font-size: 1.1em; color: #999">算法</a> <a href="/tags/%E5%85%A8%E6%A0%88%E5%BC%80%E5%8F%91/" style="font-size: 1.1em; color: #999">全栈开发</a> <a href="/tags/Vue/" style="font-size: 1.18em; color: #999ca1">Vue</a> <a href="/tags/React/" style="font-size: 1.1em; color: #999">React</a> <a href="/tags/%E5%90%88%E7%BA%A6%E6%B5%8B%E8%AF%95/" style="font-size: 1.26em; color: #999fa8">合约测试</a> <a href="/tags/Web3/" style="font-size: 1.18em; color: #999ca1">Web3</a> <a href="/tags/%E9%A2%84%E8%AE%AD%E7%BB%83/" style="font-size: 1.1em; color: #999">预训练</a> <a href="/tags/HTTP/" style="font-size: 1.1em; color: #999">HTTP</a></div></div><div class="card-widget card-archives">
-    <div class="item-headline">
-      <i class="fas fa-archive"></i>
-      <span>归档</span>
-      <a class="card-more-btn" href="/archives/"
-            title="查看更多">
-            <i class="fas fa-angle-right"></i>
-          </a>
+          
+            <p class="home-post__summary">Go（又称 Golang）是谷歌 2007 年设计、2009 年开源的静态强类型、编译型、原生并发编程语言，主打简洁、高效、原生高并发，专为解决 C++ 编译缓慢、并发编程复杂、项目依赖管理混乱等开发痛点而生。</p>
+          
+        </div>
+        
+          <img class="home-post__cover" src="/img/covers/go.jpg" alt="" width="180" height="120"
+            decoding="async">
+        
+      </article>
+    <article class="post-block home-post home-post--covered">
+        <div class="home-post__content">
+          <h3 class="home-post__title"><a href="/2026/03/10/%E5%85%B6%E4%BB%96/%E7%AE%97%E6%B3%95%E4%B8%8E%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/">算法与数据结构</a></h3>
+          <div class="home-post__meta">
+            <time datetime="2026-03-10">2026-03-10</time>
+            
+              <span aria-hidden="true">·</span>
+              
+                <a href="/categories/%E7%BC%96%E7%A8%8B%E5%AE%9E%E8%B7%B5/">编程实践</a>
+              
+            
+          </div>
+          
+            <p class="home-post__summary">INT_MAX 表示int类型能表示的最大整数。 INT_MIN 表示int类型能表示的最小整数。</p>
+          
+        </div>
+        
+          <img class="home-post__cover" src="/img/covers/algorithms.jpg" alt="" width="180" height="120"
+            decoding="async" loading="lazy">
+        
+      </article>
+    <article class="post-block home-post home-post--covered">
+        <div class="home-post__content">
+          <h3 class="home-post__title"><a href="/2026/03/09/%E5%89%8D%E7%AB%AF/%E5%89%8D%E7%AB%AF%E5%B7%A5%E7%A8%8B%E5%8C%96/">前端工程化</a></h3>
+          <div class="home-post__meta">
+            <time datetime="2026-03-09">2026-03-09</time>
+            
+              <span aria-hidden="true">·</span>
+              
+                <a href="/categories/%E5%89%8D%E7%AB%AF/">前端</a>
+              
+            
+          </div>
+          
+            <p class="home-post__summary">ES+ Git Node.js Express MongoDB Ajax Axios</p>
+          
+        </div>
+        
+          <img class="home-post__cover" src="/img/covers/frontend-tooling.jpg" alt="" width="180" height="120"
+            decoding="async" loading="lazy">
+        
+      </article>
+    <article class="post-block home-post home-post--covered">
+        <div class="home-post__content">
+          <h3 class="home-post__title"><a href="/2026/03/08/%E5%89%8D%E7%AB%AF/JavaScript%E8%BF%9B%E9%98%B6/">JavaScript进阶</a></h3>
+          <div class="home-post__meta">
+            <time datetime="2026-03-08">2026-03-08</time>
+            
+              <span aria-hidden="true">·</span>
+              
+                <a href="/categories/%E5%89%8D%E7%AB%AF/">前端</a>
+              
+            
+          </div>
+          
+            <p class="home-post__summary">1.在JS代码执行前，就会创建一个window对象，这个window就是全局执行上下文对象。</p>
+          
+        </div>
+        
+          <img class="home-post__cover" src="/img/covers/javascript-advanced.jpg" alt="" width="180" height="120"
+            decoding="async" loading="lazy">
+        
+      </article>
+    <article class="post-block home-post home-post--covered">
+        <div class="home-post__content">
+          <h3 class="home-post__title"><a href="/2026/02/13/%E5%89%8D%E7%AB%AF/JavaScript%E5%9F%BA%E7%A1%80/">JavaScript基础</a></h3>
+          <div class="home-post__meta">
+            <time datetime="2026-02-13">2026-02-13</time>
+            
+              <span aria-hidden="true">·</span>
+              
+                <a href="/categories/%E5%89%8D%E7%AB%AF/">前端</a>
+              
+            
+          </div>
+          
+            <p class="home-post__summary">JavaScript 是一门动态的，弱类型的，解释型的，基于对象的脚本语言。</p>
+          
+        </div>
+        
+          <img class="home-post__cover" src="/img/covers/javascript-basics.jpg" alt="" width="180" height="120"
+            decoding="async" loading="lazy">
+        
+      </article>
+    <article class="post-block home-post home-post--covered">
+        <div class="home-post__content">
+          <h3 class="home-post__title"><a href="/2026/02/13/%E5%89%8D%E7%AB%AF/HTML+CSS/">HTML+CSS</a></h3>
+          <div class="home-post__meta">
+            <time datetime="2026-02-13">2026-02-13</time>
+            
+              <span aria-hidden="true">·</span>
+              
+                <a href="/categories/%E5%89%8D%E7%AB%AF/">前端</a>
+              
+            
+          </div>
+          
+            <p class="home-post__summary">用途：打广告常用、子窗口 被引入的一方可以拒绝连接，比如京东就拒绝了。</p>
+          
+        </div>
+        
+          <img class="home-post__cover" src="/img/covers/html-css.jpg" alt="" width="180" height="120"
+            decoding="async" loading="lazy">
+        
+      </article>
+    <article class="post-block home-post home-post--covered">
+        <div class="home-post__content">
+          <h3 class="home-post__title"><a href="/2026/01/13/%E5%90%8E%E7%AB%AF/Web%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91%EF%BC%88Java%EF%BC%89/">Web应用开发（Java）</a></h3>
+          <div class="home-post__meta">
+            <time datetime="2026-01-13">2026-01-13</time>
+            
+              <span aria-hidden="true">·</span>
+              
+                <a href="/categories/%E5%90%8E%E7%AB%AF/">后端</a>
+              
+            
+          </div>
+          
+            <p class="home-post__summary">◆Web 浏览器：就是你电脑 / 手机上的 Chrome这些，是用户的 “窗口”。用户在浏览器里输入网址、点击按钮，就会向服务器发出 “请求”，等服务器处理完再接收 “响应” 并展示内容。 ◆红色防火墙：它是整个系统的 “…</p>
+          
+        </div>
+        
+          <img class="home-post__cover" src="/img/covers/java-web.jpg" alt="" width="180" height="120"
+            decoding="async" loading="lazy">
+        
+      </article>
+    <article class="post-block home-post home-post--covered">
+        <div class="home-post__content">
+          <h3 class="home-post__title"><a href="/2026/01/09/%E5%8C%BA%E5%9D%97%E9%93%BE/%E5%8C%BA%E5%9D%97%E9%93%BE%E5%AE%89%E5%85%A8%E5%9F%BA%E7%A1%80/">区块链安全基础</a></h3>
+          <div class="home-post__meta">
+            <time datetime="2026-01-09">2026-01-09</time>
+            
+              <span aria-hidden="true">·</span>
+              
+                <a href="/categories/%E5%8C%BA%E5%9D%97%E9%93%BE/">区块链</a>
+              
+            
+          </div>
+          
+            <p class="home-post__summary">信息安全，没有公认和统一的定义，但国内外对信息安全的论述大致可以分成两大类： ◆一是指具体的信息系统的安全； ◆二是指某一特定信息体系（比如一个国家的金融系统、军事指挥系统等）的安全。</p>
+          
+        </div>
+        
+          <img class="home-post__cover" src="/img/covers/blockchain-security.jpg" alt="" width="180" height="120"
+            decoding="async" loading="lazy">
+        
+      </article>
+    <article class="post-block home-post home-post--covered">
+        <div class="home-post__content">
+          <h3 class="home-post__title"><a href="/2025/12/27/%E5%90%8E%E7%AB%AF/%E6%95%B0%E6%8D%AE%E5%BA%93/">数据库</a></h3>
+          <div class="home-post__meta">
+            <time datetime="2025-12-27">2025-12-27</time>
+            
+              <span aria-hidden="true">·</span>
+              
+                <a href="/categories/%E5%90%8E%E7%AB%AF/">后端</a>
+              
+            
+          </div>
+          
+            <p class="home-post__summary">描述事物的符号记录称为数据，其特点是数据与其语义是不可分的。</p>
+          
+        </div>
+        
+          <img class="home-post__cover" src="/img/covers/database.jpg" alt="" width="180" height="120"
+            decoding="async" loading="lazy">
+        
+      </article>
+    <article class="post-block home-post home-post--covered">
+        <div class="home-post__content">
+          <h3 class="home-post__title"><a href="/2025/12/05/%E5%8C%BA%E5%9D%97%E9%93%BE/%E5%AF%86%E7%A0%81%E5%AD%A6/">密码学</a></h3>
+          <div class="home-post__meta">
+            <time datetime="2025-12-05">2025-12-05</time>
+            
+              <span aria-hidden="true">·</span>
+              
+                <a href="/categories/%E5%8C%BA%E5%9D%97%E9%93%BE/">区块链</a>
+              
+            
+          </div>
+          
+            <p class="home-post__summary">研究信息加密和解密方法的科学与技术统称为密码学，是研究信息保密与破译的基本规律为对象的学科。</p>
+          
+        </div>
+        
+          <img class="home-post__cover" src="/img/covers/cryptography.jpg" alt="" width="180" height="120"
+            decoding="async" loading="lazy">
+        
+      </article>
+    
+  </section>
+  <nav class="pagination">
+    <a class="extend prev" rel="prev" title="上一页" aria-label="上一页" href="/"><i class="fa fa-angle-left"></i></a><a class="page-number" href="/">1</a><span class="page-number current">2</span><a class="page-number" href="/page/3/">3</a><a class="extend next" rel="next" title="下一页" aria-label="下一页" href="/page/3/"><i class="fa fa-angle-right"></i></a>
+  </nav>
+
+</div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+
+  <div class="copyright">
+    &copy; 
+    <span itemprop="copyrightYear">2026</span>
+    <span class="with-love">
+      <i class="fa fa-heart"></i>
+    </span>
+    <span class="author" itemprop="copyrightHolder">March</span>
+  </div>
+  <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 强力驱动
+  </div>
+
     </div>
+  </footer>
+
   
-    <ul class="card-archive-list">
-      
-        <li class="card-archive-list-item">
-          <a class="card-archive-list-link" href="/archives/2026/11/">
-            <span class="card-archive-list-date">
-              十一月 2026
-            </span>
-            <span class="card-archive-list-count">1</span>
-          </a>
-        </li>
-      
-        <li class="card-archive-list-item">
-          <a class="card-archive-list-link" href="/archives/2026/10/">
-            <span class="card-archive-list-date">
-              十月 2026
-            </span>
-            <span class="card-archive-list-count">1</span>
-          </a>
-        </li>
-      
-        <li class="card-archive-list-item">
-          <a class="card-archive-list-link" href="/archives/2026/07/">
-            <span class="card-archive-list-date">
-              七月 2026
-            </span>
-            <span class="card-archive-list-count">1</span>
-          </a>
-        </li>
-      
-        <li class="card-archive-list-item">
-          <a class="card-archive-list-link" href="/archives/2026/06/">
-            <span class="card-archive-list-date">
-              六月 2026
-            </span>
-            <span class="card-archive-list-count">2</span>
-          </a>
-        </li>
-      
-        <li class="card-archive-list-item">
-          <a class="card-archive-list-link" href="/archives/2026/05/">
-            <span class="card-archive-list-date">
-              五月 2026
-            </span>
-            <span class="card-archive-list-count">4</span>
-          </a>
-        </li>
-      
-        <li class="card-archive-list-item">
-          <a class="card-archive-list-link" href="/archives/2026/03/">
-            <span class="card-archive-list-date">
-              三月 2026
-            </span>
-            <span class="card-archive-list-count">3</span>
-          </a>
-        </li>
-      
-        <li class="card-archive-list-item">
-          <a class="card-archive-list-link" href="/archives/2026/02/">
-            <span class="card-archive-list-date">
-              二月 2026
-            </span>
-            <span class="card-archive-list-count">2</span>
-          </a>
-        </li>
-      
-        <li class="card-archive-list-item">
-          <a class="card-archive-list-link" href="/archives/2026/01/">
-            <span class="card-archive-list-date">
-              一月 2026
-            </span>
-            <span class="card-archive-list-count">2</span>
-          </a>
-        </li>
-      
-    </ul>
-  </div><div class="card-widget card-webinfo"><div class="item-headline"><i class="fas fa-chart-line"></i><span>网站信息</span></div><div class="webinfo"><div class="webinfo-item"><div class="item-name">文章数目 :</div><div class="item-count">28</div></div><div class="webinfo-item"><div class="item-name">本站总字数 :</div><div class="item-count">160.4k</div></div><div class="webinfo-item"><div class="item-name">本站访客数 :</div><div class="item-count" id="busuanzi_value_site_uv"><i class="fa-solid fa-spinner fa-spin"></i></div></div><div class="webinfo-item"><div class="item-name">本站总浏览量 :</div><div class="item-count" id="busuanzi_value_site_pv"><i class="fa-solid fa-spinner fa-spin"></i></div></div><div class="webinfo-item"><div class="item-name">最后更新时间 :</div><div class="item-count" id="last-push-date" data-lastPushDate="2026-11-26T09:35:21.500Z"><i class="fa-solid fa-spinner fa-spin"></i></div></div></div></div></div></div></main><footer id="footer" style="background-image: url(/img/top.jpg);"><div class="footer-other"><div class="footer-copyright"><span class="copyright">&copy;&nbsp;2025 - 2026 By March</span><span class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo 7.3.0</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly 5.4.3</a></span></div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="translateLink" type="button" title="简繁转换">繁</button><button id="darkmode" type="button" title="日间和夜间模式切换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js"></script><script src="/js/main.js"></script><script src="/js/tw_cn.js"></script><div class="js-pjax"><script>window.typedJSFn = {
-  init: str => {
-    window.typed = new Typed('#subtitle', Object.assign({
-      strings: str,
-      startDelay: 300,
-      typeSpeed: 150,
-      loop: true,
-      backSpeed: 50,
-    }, null))
-  },
-  run: subtitleType => {
-    if (true) {
-      if (typeof Typed === 'function') {
-        subtitleType()
-      } else {
-        btf.getScript('https://cdn.jsdelivr.net/npm/typed.js/dist/typed.umd.min.js').then(subtitleType)
-      }
-    } else {
-      subtitleType()
-    }
-  },
-  processSubtitle: (content, extraContents = []) => {
-    if (true) {
-      const sub = ["流水不争先，争的是滔滔不绝"].slice()
+  <div class="toggle sidebar-toggle" role="button">
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+  </div>
+  <div class="sidebar-dimmer"></div>
+  <div class="back-to-top" role="button" aria-label="返回顶部">
+    <i class="fa fa-arrow-up fa-lg"></i>
+    <span>0%</span>
+  </div>
+  <div class="reading-progress-bar"></div>
 
-      if (extraContents.length > 0) {
-        sub.unshift(...extraContents)
-      }
+<noscript>
+  <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
+</noscript>
 
-      if (typeof content === 'string') {
-        sub.unshift(content)
-      } else if (Array.isArray(content)) {
-        sub.unshift(...content)
-      }
-
-      sub.length > 0 && typedJSFn.init(sub)
-    } else {
-      document.getElementById('subtitle').textContent = typeof content === 'string' ? content :
-        (Array.isArray(content) && content.length > 0 ? content[0] : '')
-    }
-  }
-}
-btf.addGlobalFn('pjaxSendOnce', () => { typed.destroy() }, 'typedDestroy')
-</script><script>function subtitleType () {
-  typedJSFn.processSubtitle(["流水不争先，争的是滔滔不绝"])
-}
-typedJSFn.run(subtitleType)</script><script>(() => {
-  const runMermaid = ele => {
-    window.loadMermaid = true
-    const theme = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'default'
-
-    ele.forEach((item, index) => {
-      const mermaidSrc = item.firstElementChild
-      const mermaidThemeConfig = `%%{init:{ 'theme':'${theme}'}}%%\n`
-      const mermaidID = `mermaid-${index}`
-      const mermaidDefinition = mermaidThemeConfig + mermaidSrc.textContent
-
-      const renderFn = mermaid.render(mermaidID, mermaidDefinition)
-      const renderMermaid = svg => {
-        mermaidSrc.insertAdjacentHTML('afterend', svg)
-      }
-
-      // mermaid v9 and v10 compatibility
-      typeof renderFn === 'string' ? renderMermaid(renderFn) : renderFn.then(({ svg }) => renderMermaid(svg))
-    })
-  }
-
-  const codeToMermaid = () => {
-    const codeMermaidEle = document.querySelectorAll('pre > code.mermaid')
-    if (codeMermaidEle.length === 0) return
-
-    codeMermaidEle.forEach(ele => {
-      const preEle = document.createElement('pre')
-      preEle.className = 'mermaid-src'
-      preEle.hidden = true
-      preEle.textContent = ele.textContent
-      const newEle = document.createElement('div')
-      newEle.className = 'mermaid-wrap'
-      newEle.appendChild(preEle)
-      ele.parentNode.replaceWith(newEle)
-    })
-  }
-
-  const loadMermaid = () => {
-    if (true) codeToMermaid()
-    const $mermaid = document.querySelectorAll('#article-container .mermaid-wrap')
-    if ($mermaid.length === 0) return
-
-    const runMermaidFn = () => runMermaid($mermaid)
-    btf.addGlobalFn('themeChange', runMermaidFn, 'mermaid')
-    window.loadMermaid ? runMermaidFn() : btf.getScript('https://cdn.jsdelivr.net/npm/mermaid/dist/mermaid.min.js').then(runMermaidFn)
-  }
-
-  btf.addGlobalFn('encrypt', loadMermaid, 'mermaid')
-  window.pjax ? loadMermaid() : document.addEventListener('DOMContentLoaded', loadMermaid)
-})()</script></div><script src="/js/article-image-resize.js" defer></script><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script></div></body></html>
+</body>
+</html>

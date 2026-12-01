@@ -1,9 +1,10 @@
 (() => {
-  const article = document.querySelector('article#article-container.post-content');
-  if (!article) return;
+  const images = document.querySelectorAll(
+    'article#article-container.post-content img, .post-body[itemprop="articleBody"] img'
+  );
 
-  for (const image of article.querySelectorAll('img')) {
-    if (image.closest('.article-image-resize, .gallery-container, .inline-img, table')) continue;
+  for (const image of images) {
+    if (image.closest('.article-image-resize, .gallery-container, .post-gallery, .inline-img, table')) continue;
 
     const media = image.closest('picture') || image;
     const link = media.closest('a');
@@ -14,6 +15,17 @@
     frame.className = 'article-image-resize';
     target.before(frame);
     frame.append(target);
+
+    if (!image.hasAttribute('width') && !image.style.width) {
+      // SVGs with only a viewBox can collapse inside an intrinsically sized frame.
+      const setIntrinsicWidth = () => {
+        if (image.naturalWidth > 0) {
+          frame.style.setProperty('--article-image-intrinsic-width', `${image.naturalWidth}px`);
+        }
+      };
+      image.addEventListener('load', setIntrinsicWidth);
+      setIntrinsicWidth();
+    }
 
     const handle = document.createElement('button');
     handle.type = 'button';

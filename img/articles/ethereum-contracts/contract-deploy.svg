@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 245" width="680" height="490" font-family="system-ui, sans-serif" color="#0d0d0d" fill="currentColor" text-anchor="middle">
+  <title>从外部账户发起的合约部署流程</title>
+  <rect width="340" height="245" rx="8" fill="#fff"/>
+  <rect x="15" y="3" width="310" height="48" rx="6" stroke="#7895B4" fill="#7895B4" fill-opacity=".10"/>
+  <text x="170" y="22" font-size="13" font-weight="bold">外部账户 EOA</text>
+  <text x="170" y="38" font-size="11">创建并签名部署交易</text>
+  <rect x="15" y="66" width="310" height="48" rx="6" stroke="#7895B4" fill="#7895B4" fill-opacity=".10"/>
+  <text x="170" y="85" font-size="13" font-weight="bold">合约创建交易</text>
+  <text x="170" y="101" font-size="11">初始化字节码 + 构造参数</text>
+  <rect x="15" y="129" width="310" height="48" rx="6" stroke="#7895B4" fill="#7895B4" fill-opacity=".10"/>
+  <text x="170" y="148" font-size="13" font-weight="bold">网络处理与 EVM 执行</text>
+  <text x="170" y="164" font-size="11">执行初始化代码与构造函数</text>
+  <rect x="15" y="192" width="310" height="48" rx="6" stroke="#539480" fill="#539480" fill-opacity=".10"/>
+  <text x="170" y="211" font-size="13" font-weight="bold">合约创建成功</text>
+  <text x="170" y="227" font-size="11">合约地址 + 运行时代码 + 初始状态</text>
+  <path d="M170 51 V64 l-4 -5 m4 5 l4 -5" stroke="currentColor" fill="none"/>
+  <path d="M170 114 V127 l-4 -5 m4 5 l4 -5" stroke="currentColor" fill="none"/>
+  <path d="M170 177 V190 l-4 -5 m4 5 l4 -5" stroke="currentColor" fill="none"/>
+</svg>

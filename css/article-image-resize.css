@@ -1,8 +1,8 @@
 .article-image-resize {
   position: relative;
   display: block;
-  width: fit-content;
-  max-width: 100%;
+  width: var(--article-image-intrinsic-width, fit-content);
+  max-width: min(75%, 560px);
   margin: 0 auto 20px;
 }
 
@@ -10,13 +10,25 @@
   display: block;
 }
 
-#article-container .article-image-resize img {
+.article-image-resize img {
+  display: block;
+  max-width: 100%;
+  height: auto;
   margin: 0;
 }
 
-#article-container .article-image-resize[data-resized] img {
+.article-image-resize[data-resized] {
+  max-width: 100%;
+}
+
+.article-image-resize[data-resized] img {
   width: 100%;
-  height: auto;
+}
+
+@media (max-width: 767px) {
+  .article-image-resize:not([data-resized]) {
+    max-width: 86%;
+  }
 }
 
 .article-image-resize__handle {

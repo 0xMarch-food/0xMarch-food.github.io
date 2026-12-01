@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="310" height="300" viewBox="0 0 155 150" font-family="system-ui, Microsoft YaHei, sans-serif" fill="#20262d">
+  <title>哈佛架构</title>
+  <rect width="155" height="150" rx="8" fill="#f8fafc"/>
+  <rect x="42" y="5" width="71" height="36" rx="5" fill="#e2ebf4" stroke="#7895b4"/>
+  <path d="M55 41 L38 79 M100 41 L117 79" stroke="#20262d" fill="none"/>
+  <rect x="3" y="80" width="69" height="56" rx="6" fill="#eaf1f8" stroke="#7895b4"/>
+  <rect x="83" y="80" width="69" height="56" rx="6" fill="#e8f2ed" stroke="#539480"/>
+  <g text-anchor="middle" font-size="11">
+    <text x="77.5" y="27" font-size="13">CPU</text>
+    <text x="37.5" y="105">指令</text><text x="37.5" y="120">存储器</text>
+    <text x="117.5" y="105">数据</text><text x="117.5" y="120">存储器</text>
+  </g>
+</svg>

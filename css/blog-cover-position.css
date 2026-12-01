@@ -1,0 +1,8 @@
+.post_cover img[src$="/img/covers/river-village.jpg"],
+.article-sort-item-img img[src$="/img/covers/river-village.jpg"] {
+  object-position: center 82%;
+}
+
+#page-header[style*="/img/covers/river-village.jpg"] {
+  background-position: center 82%;
+}

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="310" viewBox="0 0 340 155" font-family="system-ui, Microsoft YaHei, sans-serif" fill="#20262d">
+  <title>对称加密共用密钥</title>
+  <rect width="340" height="155" rx="8" fill="#f8fafc"/>
+  <rect x="115" y="5" width="110" height="36" rx="7" fill="#dcebe3" stroke="#619b7c"/>
+  <text x="170" y="27" text-anchor="middle" font-size="12" fill="#286447">相同密钥 K</text>
+  <path d="M140 41 L88 72 M200 41 L252 72" stroke="#619b7c" stroke-width="1.5" stroke-dasharray="4 3" fill="none"/>
+  <g fill="#e7eef5" stroke="#7795b2">
+    <rect x="4" y="75" width="46" height="34" rx="5"/>
+    <rect x="65" y="75" width="46" height="34" rx="5"/>
+    <rect x="138" y="75" width="64" height="34" rx="5"/>
+    <rect x="225" y="75" width="46" height="34" rx="5"/>
+    <rect x="290" y="75" width="46" height="34" rx="5"/>
+  </g>
+  <path d="M50 92 H62 l-4 -3 m4 3 l-4 3 M111 92 H135 l-4 -3 m4 3 l-4 3 M202 92 H222 l-4 -3 m4 3 l-4 3 M271 92 H287 l-4 -3 m4 3 l-4 3" fill="none" stroke="#20262d" stroke-width="1.2"/>
+  <g text-anchor="middle" font-size="12">
+    <text x="27" y="96">明文</text><text x="88" y="96">加密</text><text x="170" y="96">密文</text>
+    <text x="248" y="96">解密</text><text x="313" y="96">明文</text>
+    <text x="88" y="135">Alice</text><text x="248" y="135">Bob</text>
+  </g>
+</svg>
