@@ -1,0 +1,126 @@
+.post-body figure.article-code {
+  --article-code-line: color-mix(in srgb, var(--highlight-foreground) 20%, var(--highlight-background));
+  --article-code-toolbar-bg: color-mix(in srgb, var(--highlight-foreground) 7%, var(--highlight-background));
+  max-width: 100%;
+  margin: 0 0 1.15rem;
+  padding: 0;
+  border: 1px solid var(--article-code-line);
+  border-radius: 0;
+  overflow: hidden;
+}
+
+.article-code-toolbar {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .6rem;
+  min-height: 2.45rem;
+  box-sizing: border-box;
+  padding: .25rem .65rem .25rem .9rem;
+  border-bottom: 1px solid var(--article-code-line);
+  background: var(--article-code-toolbar-bg);
+  color: var(--highlight-foreground);
+  font-size: .8rem;
+  line-height: 1.35;
+}
+
+.article-code-language {
+  overflow-wrap: anywhere;
+  font-weight: 650;
+}
+
+.article-code-copy {
+  flex-shrink: 0;
+  min-width: 3.25rem;
+  min-height: 1.9rem;
+  padding: .2rem .55rem;
+  border: 1px solid var(--article-code-line);
+  border-radius: 5px;
+  background: var(--highlight-background);
+  color: var(--highlight-foreground);
+  font: inherit;
+  cursor: pointer;
+}
+
+.article-code-copy:hover,
+.article-code-copy:focus-visible,
+.article-code-scroll:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: -2px;
+}
+
+.article-code-copy[data-result] {
+  font-weight: 650;
+}
+
+.article-code-status {
+  position: absolute;
+  inline-size: 1px;
+  block-size: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.post-body figure.article-code .article-code-scroll {
+  max-width: 100%;
+  margin: 0;
+  overflow: auto;
+  scrollbar-width: thin;
+}
+
+.post-body figure.article-code table {
+  width: max-content;
+  min-width: 100%;
+  border-spacing: 0;
+}
+
+.post-body figure.article-code pre {
+  padding: .65rem .85rem;
+  color: var(--highlight-foreground);
+  font-size: .875rem;
+  line-height: 1.65;
+  white-space: pre;
+  overflow: visible;
+  tab-size: 4;
+}
+
+.post-body figure.article-code figcaption {
+  padding: .45rem .9rem;
+  border-bottom: 1px solid var(--article-code-line);
+}
+
+.post-body figure.article-code .gutter {
+  position: sticky;
+  z-index: 1;
+  inset-inline-start: 0;
+  width: 1%;
+  border-inline-end: 1px solid var(--article-code-line);
+  background: var(--highlight-gutter-background);
+  font-variant-numeric: tabular-nums;
+}
+
+.post-body figure.article-code .gutter pre {
+  padding-inline: .55rem;
+}
+
+.post-body figure.article-code .code pre {
+  box-sizing: border-box;
+  width: auto;
+}
+
+@media (max-width: 520px) {
+  .article-code-toolbar {
+    padding-inline: .65rem .45rem;
+  }
+
+  .post-body figure.article-code pre {
+    padding-inline: .65rem;
+    font-size: .8125rem;
+  }
+
+  .post-body figure.article-code .gutter pre {
+    padding-inline: .35rem;
+  }
+}

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 538" width="720" height="1076" font-family="system-ui, sans-serif">
+  <title>第三章 Solidity 编程基础知识体系</title>
+  <style>:root{color:#252a32}.canvas{fill:#fff}@media(prefers-color-scheme:dark){:root{color:#e6e9f0}.canvas{fill:#25282f}}</style>
+  <rect class="canvas" x="0" y="0" width="360" height="538" rx="6"/>
+  <rect x="49" y="3" width="262" height="39" rx="6" stroke="#7895B4" fill="#7895B4" fill-opacity=".19"></rect>
+  <text x="180" y="27" text-anchor="middle" font-size="14" font-weight="bold" fill="currentColor">第三章 Solidity 编程基础</text>
+  <path d="M180 42 V54 H16 V510" stroke="#8494A6" stroke-width="1.4" fill="none"></path>
+  <path d="M16 80 H33" stroke="#8494A6" fill="none"></path>
+  <rect x="33" y="65" width="323" height="48" rx="5" stroke="#7895B4" fill="#7895B4" fill-opacity=".07"></rect>
+  <text x="43" y="82" font-size="12" font-weight="bold" fill="currentColor">3.1 Solidity 简介</text>
+  <text x="43" y="99" font-size="10.5" fill="currentColor">静态、强类型、整数运算</text>
+  <path d="M16 137 H33" stroke="#8494A6" fill="none"></path>
+  <rect x="33" y="122" width="323" height="48" rx="5" stroke="#7895B4" fill="#7895B4" fill-opacity=".07"></rect>
+  <text x="43" y="139" font-size="12" font-weight="bold" fill="currentColor">3.2 文件结构</text>
+  <text x="43" y="156" font-size="10.5" fill="currentColor">pragma / contract / library / interface</text>
+  <path d="M16 194 H33" stroke="#8494A6" fill="none"></path>
+  <rect x="33" y="179" width="323" height="48" rx="5" stroke="#539480" fill="#539480" fill-opacity=".07"></rect>
+  <text x="43" y="196" font-size="12" font-weight="bold" fill="currentColor">3.3 合约结构</text>
+  <text x="43" y="213" font-size="10.5" fill="currentColor">状态变量、函数、修饰符 _;</text>
+  <path d="M16 251 H33" stroke="#8494A6" fill="none"></path>
+  <rect x="33" y="236" width="323" height="76" rx="5" stroke="#539480" fill="#539480" fill-opacity=".07"></rect>
+  <text x="43" y="253" font-size="12" font-weight="bold" fill="currentColor">3.4 数据类型</text>
+  <text x="43" y="270" font-size="10.5" fill="currentColor">值类型 / 引用类型</text>
+  <text x="43" y="284" font-size="10.5" fill="currentColor">storage / memory / calldata</text>
+  <text x="43" y="298" font-size="10.5" fill="currentColor">address / bytes / mapping</text>
+  <path d="M16 336 H33" stroke="#8494A6" fill="none"></path>
+  <rect x="33" y="321" width="323" height="48" rx="5" stroke="#7895B4" fill="#7895B4" fill-opacity=".07"></rect>
+  <text x="43" y="338" font-size="12" font-weight="bold" fill="currentColor">3.5 运算符</text>
+  <text x="43" y="355" font-size="10.5" fill="currentColor">++a / a++ / delete / 类型转换</text>
+  <path d="M16 393 H33" stroke="#8494A6" fill="none"></path>
+  <rect x="33" y="378" width="323" height="48" rx="5" stroke="#539480" fill="#539480" fill-opacity=".07"></rect>
+  <text x="43" y="395" font-size="12" font-weight="bold" fill="currentColor">3.6 表达式与控制结构</text>
+  <text x="43" y="412" font-size="10.5" fill="currentColor">引用赋值、元组、作用域、msg.sender</text>
+  <path d="M16 450 H33" stroke="#8494A6" fill="none"></path>
+  <rect x="33" y="435" width="323" height="42" rx="5" stroke="#539480" fill="#539480" fill-opacity=".07"></rect>
+  <text x="43" y="452" font-size="12" font-weight="bold" fill="currentColor">3.7 继承与多态</text>
+  <text x="43" y="469" font-size="10.5" fill="currentColor">is / virtual / override / super / C3</text>
+  <path d="M16 501 H33" stroke="#8494A6" fill="none"></path>
+  <rect x="33" y="486" width="323" height="48" rx="5" stroke="#539480" fill="#539480" fill-opacity=".07"></rect>
+  <text x="43" y="503" font-size="12" font-weight="bold" fill="currentColor">3.8 错误与异常处理</text>
+  <text x="43" y="520" font-size="10.5" fill="currentColor">require / assert / revert / try-catch</text>
+</svg>

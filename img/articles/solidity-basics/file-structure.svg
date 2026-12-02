@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 287" width="680" height="574" font-family="system-ui, sans-serif">
+  <title>Solidity 源文件的组成</title>
+  <style>:root{color:#252a32}.canvas{fill:#fff}@media(prefers-color-scheme:dark){:root{color:#e6e9f0}.canvas{fill:#25282f}}</style>
+  <rect class="canvas" x="0" y="0" width="340" height="287" rx="6"/>
+  <rect x="3" y="3" width="334" height="281" rx="8" stroke="#8494A6" fill="#8494A6" fill-opacity=".04"></rect>
+  <text x="16" y="24" font-size="13" font-weight="bold" fill="currentColor">Example.sol</text>
+  <rect x="13" y="37" width="314" height="29" rx="4" fill="#7895B4" fill-opacity=".09"></rect>
+  <text x="19" y="56" font-size="10" font-family="monospace" fill="currentColor">// SPDX-License-Identifier: MIT</text>
+  <text x="318" y="56" text-anchor="end" font-size="10" fill="currentColor">软件许可</text>
+  <rect x="13" y="71" width="314" height="29" rx="4" fill="#7895B4" fill-opacity=".09"></rect>
+  <text x="19" y="90" font-size="10" font-family="monospace" fill="currentColor">pragma solidity ^0.8.16;</text>
+  <text x="318" y="90" text-anchor="end" font-size="10" fill="currentColor">预编译指令</text>
+  <rect x="13" y="105" width="314" height="29" rx="4" fill="#7895B4" fill-opacity=".09"></rect>
+  <text x="19" y="124" font-size="10" font-family="monospace" fill="currentColor">import &quot;./Math.sol&quot;;</text>
+  <text x="318" y="124" text-anchor="end" font-size="10" fill="currentColor">导入文件</text>
+  <rect x="13" y="139" width="314" height="29" rx="4" fill="#7895B4" fill-opacity=".09"></rect>
+  <text x="19" y="158" font-size="10" font-family="monospace" fill="currentColor">// This is a comment</text>
+  <text x="318" y="158" text-anchor="end" font-size="10" fill="currentColor">注释</text>
+  <rect x="13" y="173" width="314" height="29" rx="4" fill="#539480" fill-opacity=".09"></rect>
+  <text x="19" y="192" font-size="10" font-family="monospace" fill="currentColor">contract Demo { ... }</text>
+  <text x="318" y="192" text-anchor="end" font-size="10" fill="currentColor">合约</text>
+  <rect x="13" y="207" width="314" height="29" rx="4" fill="#539480" fill-opacity=".09"></rect>
+  <text x="19" y="226" font-size="10" font-family="monospace" fill="currentColor">library Math { ... }</text>
+  <text x="318" y="226" text-anchor="end" font-size="10" fill="currentColor">库</text>
+  <rect x="13" y="241" width="314" height="29" rx="4" fill="#539480" fill-opacity=".09"></rect>
+  <text x="19" y="260" font-size="10" font-family="monospace" fill="currentColor">interface IDemo { ... }</text>
+  <text x="318" y="260" text-anchor="end" font-size="10" fill="currentColor">接口</text>
+</svg>

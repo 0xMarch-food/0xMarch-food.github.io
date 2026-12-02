@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 141" width="680" height="282" font-family="system-ui, sans-serif">
+  <title>函数类型的状态可变性隐式转换</title>
+  <style>:root{color:#252a32}.canvas{fill:#fff}@media(prefers-color-scheme:dark){:root{color:#e6e9f0}.canvas{fill:#25282f}}</style>
+  <rect class="canvas" x="0" y="0" width="340" height="141" rx="6"/>
+  <rect x="4" y="4" width="92" height="34" rx="5" stroke="#7895B4" fill="#7895B4" fill-opacity=".12"></rect>
+  <text x="50" y="25" text-anchor="middle" font-size="11" font-weight="bold" fill="currentColor">pure</text>
+  <rect x="124" y="4" width="92" height="34" rx="5" stroke="#7895B4" fill="#7895B4" fill-opacity=".12"></rect>
+  <text x="170" y="25" text-anchor="middle" font-size="11" font-weight="bold" fill="currentColor">view</text>
+  <rect x="244" y="53" width="92" height="34" rx="5" stroke="#7895B4" fill="#7895B4" fill-opacity=".12"></rect>
+  <text x="290" y="74" text-anchor="middle" font-size="11" font-weight="bold" fill="currentColor">nonpayable</text>
+  <rect x="124" y="101" width="92" height="34" rx="5" stroke="#7895B4" fill="#7895B4" fill-opacity=".12"></rect>
+  <text x="170" y="122" text-anchor="middle" font-size="11" font-weight="bold" fill="currentColor">payable</text>
+  <path d="M96 21 H122 l-4 -4 m4 4 l-4 4 M216 21 L243 63 l-7 -3 m7 3 l-1 -7 M96 38 L243 70 l-6 -5 m6 5 l-7 2 M216 118 L243 79 l-6 2 m6 -2 l-1 7" stroke="currentColor" fill="none"></path>
+  <text x="8" y="104" font-size="10" fill="currentColor">箭头表示允许的</text>
+  <text x="8" y="118" font-size="10" fill="currentColor">隐式转换方向</text>
+</svg>

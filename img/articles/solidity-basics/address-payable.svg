@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 124" width="680" height="248" font-family="system-ui, sans-serif">
+  <title>address 与 address payable 转换</title>
+  <style>:root{color:#252a32}.canvas{fill:#fff}@media(prefers-color-scheme:dark){:root{color:#e6e9f0}.canvas{fill:#25282f}}</style>
+  <rect class="canvas" x="0" y="0" width="340" height="124" rx="6"/>
+  <rect x="3" y="39" width="142" height="47" rx="6" stroke="#7895B4" fill="#7895B4" fill-opacity=".12"></rect>
+  <text x="74" y="67" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">address payable</text>
+  <rect x="224" y="39" width="113" height="47" rx="6" stroke="#7895B4" fill="#7895B4" fill-opacity=".12"></rect>
+  <text x="280" y="67" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">address</text>
+  <path d="M145 50 H222 l-5 -4 m5 4 l-5 4" stroke="#539480" stroke-width="1.5" fill="none"></path>
+  <text x="184" y="32" text-anchor="middle" font-size="11" fill="currentColor">隐式转换</text>
+  <path d="M224 77 H147 l5 -4 m-5 4 l5 4" stroke="#7895B4" stroke-width="1.5" fill="none"></path>
+  <text x="184" y="104" text-anchor="middle" font-size="11" fill="currentColor">payable(a) 显式转换</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 216" width="680" height="432" font-family="system-ui, sans-serif">
+  <title>Solidity 钻石继承</title>
+  <style>:root{color:#252a32}.canvas{fill:#fff}@media(prefers-color-scheme:dark){:root{color:#e6e9f0}.canvas{fill:#25282f}}</style>
+  <rect class="canvas" x="0" y="0" width="340" height="216" rx="6"/>
+  <rect x="120" y="3" width="100" height="43" rx="6" stroke="#7895B4" fill="#7895B4" fill-opacity=".12"></rect>
+  <text x="170" y="30" text-anchor="middle" font-size="17" font-weight="bold" fill="currentColor">A</text>
+  <rect x="32" y="82" width="100" height="43" rx="6" stroke="#7895B4" fill="#7895B4" fill-opacity=".12"></rect>
+  <text x="82" y="109" text-anchor="middle" font-size="17" font-weight="bold" fill="currentColor">B</text>
+  <rect x="208" y="82" width="100" height="43" rx="6" stroke="#7895B4" fill="#7895B4" fill-opacity=".12"></rect>
+  <text x="258" y="109" text-anchor="middle" font-size="17" font-weight="bold" fill="currentColor">C</text>
+  <rect x="120" y="165" width="100" height="43" rx="6" stroke="#7895B4" fill="#7895B4" fill-opacity=".12"></rect>
+  <text x="170" y="192" text-anchor="middle" font-size="17" font-weight="bold" fill="currentColor">D</text>
+  <path d="M82 82 L137 54 M258 82 L203 54 M145 165 L93 133 M195 165 L247 133" stroke="currentColor" stroke-width="1.4" fill="none"></path>
+  <path d="M137 54 l-11 -1 6 10 Z M203 54 l11 -1 -6 10 Z M93 133 l2 11 7 -10 Z M247 133 l-2 11 -7 -10 Z" stroke="currentColor" fill="none"></path>
+  <text x="170" y="103" text-anchor="middle" font-size="11" fill="currentColor">钻石继承</text>
+  <text x="170" y="118" text-anchor="middle" font-size="10" fill="currentColor">Diamond Problem</text>
+</svg>

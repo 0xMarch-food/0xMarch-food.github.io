@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 146" width="680" height="292" font-family="system-ui, sans-serif">
+  <title>bytes32 中地址的左对齐和右对齐</title>
+  <style>:root{color:#252a32}.canvas{fill:#fff}@media(prefers-color-scheme:dark){:root{color:#e6e9f0}.canvas{fill:#25282f}}</style>
+  <rect class="canvas" x="0" y="0" width="340" height="146" rx="6"/>
+  <text x="5" y="15" font-size="12" font-weight="bold" fill="currentColor">情况一：ABI 编码的地址（左侧补零）</text>
+  <rect x="5" y="25" width="124" height="29" rx="4" stroke="#8494A6" fill="#8494A6" fill-opacity=".12"></rect>
+  <rect x="129" y="25" width="206" height="29" rx="4" stroke="#539480" fill="#539480" fill-opacity=".18"></rect>
+  <text x="67" y="44" text-anchor="middle" font-size="11" fill="currentColor">12字节 0</text>
+  <text x="232" y="44" text-anchor="middle" font-size="11" fill="currentColor">20字节地址</text>
+  <text x="170" y="71" text-anchor="middle" font-size="11" fill="currentColor">保留右侧20字节</text>
+  <text x="5" y="91" font-size="12" font-weight="bold" fill="currentColor">情况二：地址数据左对齐</text>
+  <rect x="5" y="100" width="206" height="29" rx="4" stroke="#539480" fill="#539480" fill-opacity=".18"></rect>
+  <rect x="211" y="100" width="124" height="29" rx="4" stroke="#8494A6" fill="#8494A6" fill-opacity=".12"></rect>
+  <text x="108" y="119" text-anchor="middle" font-size="11" fill="currentColor">20字节地址</text>
+  <text x="273" y="119" text-anchor="middle" font-size="11" fill="currentColor">12字节填充</text>
+  <text x="170" y="144" text-anchor="middle" font-size="11" fill="currentColor">保留左侧20字节</text>
+</svg>

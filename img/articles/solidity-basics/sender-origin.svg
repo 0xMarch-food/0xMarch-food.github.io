@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 209" width="680" height="418" font-family="system-ui, sans-serif">
+  <title>msg.sender 与 tx.origin 的调用上下文</title>
+  <style>:root{color:#252a32}.canvas{fill:#fff}@media(prefers-color-scheme:dark){:root{color:#e6e9f0}.canvas{fill:#25282f}}</style>
+  <rect class="canvas" x="0" y="0" width="340" height="209" rx="6"/>
+  <rect x="4" y="6" width="95" height="50" rx="6" stroke="#8494A6" fill="#8494A6" fill-opacity=".09"></rect>
+  <text x="51.5" y="36" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">Alice</text>
+  <rect x="122" y="6" width="95" height="50" rx="6" stroke="#7895B4" fill="#7895B4" fill-opacity=".12"></rect>
+  <text x="169.5" y="36" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">合约 A</text>
+  <rect x="240" y="6" width="95" height="50" rx="6" stroke="#539480" fill="#539480" fill-opacity=".12"></rect>
+  <text x="287.5" y="36" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">合约 B</text>
+  <path d="M99 31 H120 l-5 -4 m5 4 l-5 4 M217 31 H238 l-5 -4 m5 4 l-5 4" stroke="currentColor" fill="none"></path>
+  <path d="M170 56 V73 H82 V87 M288 56 V73 H258 V87" stroke="#8494A6" fill="none"></path>
+  <rect x="4" y="88" width="158" height="112" rx="6" stroke="#7895B4" fill="#7895B4" fill-opacity=".07"></rect>
+  <text x="83" y="108" text-anchor="middle" font-size="12" font-weight="bold" fill="currentColor">A 中看到的值</text>
+  <text x="83" y="130" text-anchor="middle" font-size="11" fill="currentColor">msg.sender</text>
+  <text x="83" y="146" text-anchor="middle" font-size="12" fill="currentColor">Alice</text>
+  <text x="83" y="169" text-anchor="middle" font-size="11" fill="currentColor">tx.origin</text>
+  <text x="83" y="186" text-anchor="middle" font-size="12" fill="currentColor">Alice</text>
+  <rect x="178" y="88" width="158" height="112" rx="6" stroke="#539480" fill="#539480" fill-opacity=".07"></rect>
+  <text x="257" y="108" text-anchor="middle" font-size="12" font-weight="bold" fill="currentColor">B 中看到的值</text>
+  <text x="257" y="130" text-anchor="middle" font-size="11" fill="currentColor">msg.sender</text>
+  <text x="257" y="146" text-anchor="middle" font-size="12" font-weight="bold" fill="currentColor">合约 A</text>
+  <text x="257" y="169" text-anchor="middle" font-size="11" fill="currentColor">tx.origin</text>
+  <text x="257" y="186" text-anchor="middle" font-size="12" fill="currentColor">Alice</text>
+</svg>

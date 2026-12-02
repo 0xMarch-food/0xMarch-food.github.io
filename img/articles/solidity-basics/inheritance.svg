@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 186" width="680" height="372" font-family="system-ui, sans-serif">
+  <title>Animal 与 Dog 的继承关系</title>
+  <style>:root{color:#252a32}.canvas{fill:#fff}@media(prefers-color-scheme:dark){:root{color:#e6e9f0}.canvas{fill:#25282f}}</style>
+  <rect class="canvas" x="0" y="0" width="340" height="186" rx="6"/>
+  <rect x="65" y="4" width="210" height="67" rx="6" stroke="#7895B4" fill="#7895B4" fill-opacity=".1"></rect>
+  <text x="170" y="23" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">Animal（基类）</text>
+  <text x="170" y="43" text-anchor="middle" font-size="11" fill="currentColor">age = 10</text>
+  <text x="170" y="59" text-anchor="middle" font-size="11" fill="currentColor">eat()</text>
+  <path d="M170 104 V81" stroke="currentColor" fill="none"></path>
+  <path d="M170 71 L164 81 H176 Z" fill="none" stroke="currentColor"></path>
+  <text x="185" y="93" font-size="11" fill="currentColor">is 继承</text>
+  <rect x="65" y="105" width="210" height="76" rx="6" stroke="#539480" fill="#539480" fill-opacity=".1"></rect>
+  <text x="170" y="124" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">Dog（派生类）</text>
+  <text x="170" y="146" text-anchor="middle" font-size="11" fill="currentColor">继承 age = 10</text>
+  <text x="170" y="164" text-anchor="middle" font-size="11" fill="currentColor">继承 eat()</text>
+</svg>

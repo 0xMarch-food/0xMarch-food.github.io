@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 190" width="680" height="380" font-family="system-ui, sans-serif">
+  <title>bytes 与 bytes1[] 的 Memory 布局</title>
+  <style>:root{color:#252a32}.canvas{fill:#fff}@media(prefers-color-scheme:dark){:root{color:#e6e9f0}.canvas{fill:#25282f}}</style>
+  <rect class="canvas" x="0" y="0" width="340" height="190" rx="6"/>
+  <text x="4" y="16" font-size="13" font-weight="bold" fill="currentColor">bytes：数据紧凑排列</text>
+  <rect x="4" y="28" width="23" height="30" rx="2" fill="#539480" stroke="#539480"></rect>
+  <text x="15.5" y="47" text-anchor="middle" font-size="11" fill="#FFFFFF">12</text>
+  <rect x="28" y="28" width="23" height="30" rx="2" fill="#539480" stroke="#539480"></rect>
+  <text x="39.5" y="47" text-anchor="middle" font-size="11" fill="#FFFFFF">34</text>
+  <rect x="52" y="28" width="23" height="30" rx="2" fill="#539480" stroke="#539480"></rect>
+  <text x="63.5" y="47" text-anchor="middle" font-size="11" fill="#FFFFFF">56</text>
+  <rect x="76" y="28" width="260" height="30" rx="3" fill="#8494A6" fill-opacity=".12"></rect>
+  <text x="206" y="47" text-anchor="middle" font-size="11" fill="currentColor">末尾对齐空间</text>
+  <text x="4" y="81" font-size="13" font-weight="bold" fill="currentColor">bytes1[]：每个元素单独占32字节</text>
+  <rect x="4" y="93" width="29" height="27" rx="3" fill="#539480"></rect>
+  <text x="18.5" y="110" font-size="11" text-anchor="middle" fill="#FFFFFF">12</text>
+  <rect x="34" y="93" width="302" height="27" rx="3" fill="#8494A6" fill-opacity=".12" stroke="#8494A6" stroke-opacity=".3"></rect>
+  <text x="185" y="110" font-size="11" text-anchor="middle" fill="currentColor">31字节填充</text>
+  <rect x="4" y="124" width="29" height="27" rx="3" fill="#539480"></rect>
+  <text x="18.5" y="141" font-size="11" text-anchor="middle" fill="#FFFFFF">34</text>
+  <rect x="34" y="124" width="302" height="27" rx="3" fill="#8494A6" fill-opacity=".12" stroke="#8494A6" stroke-opacity=".3"></rect>
+  <text x="185" y="141" font-size="11" text-anchor="middle" fill="currentColor">31字节填充</text>
+  <rect x="4" y="155" width="29" height="27" rx="3" fill="#539480"></rect>
+  <text x="18.5" y="172" font-size="11" text-anchor="middle" fill="#FFFFFF">56</text>
+  <rect x="34" y="155" width="302" height="27" rx="3" fill="#8494A6" fill-opacity=".12" stroke="#8494A6" stroke-opacity=".3"></rect>
+  <text x="185" y="172" font-size="11" text-anchor="middle" fill="currentColor">31字节填充</text>
+</svg>

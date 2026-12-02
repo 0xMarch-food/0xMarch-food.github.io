@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 230" width="680" height="460" font-family="system-ui, sans-serif">
+  <title>call 的代码与状态上下文</title>
+  <style>:root{color:#252a32}.canvas{fill:#fff}@media(prefers-color-scheme:dark){:root{color:#e6e9f0}.canvas{fill:#25282f}}</style>
+  <rect class="canvas" x="0" y="0" width="340" height="230" rx="6"/>
+  <rect x="89" y="3" width="162" height="36" rx="6" stroke="#8494A6" fill="#8494A6" fill-opacity=".1"></rect>
+  <text x="170" y="25" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">Alice（EOA）</text>
+  <path d="M170 39 V67 l-4 -5 m4 5 l4 -5" stroke="currentColor" fill="none"></path>
+  <rect x="4" y="70" width="155" height="132" rx="7" stroke="#7895B4" fill="#7895B4" fill-opacity=".07"></rect>
+  <rect x="181" y="70" width="155" height="132" rx="7" stroke="#539480" fill="#539480" fill-opacity=".07"></rect>
+  <text x="81.5" y="90" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">合约 A</text>
+  <text x="258.5" y="90" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">合约 B</text>
+  <rect x="14" y="102" width="135" height="34" rx="4" stroke="#7895B4" fill="#7895B4" fill-opacity="0.04"></rect>
+  <text x="81.5" y="123" text-anchor="middle" font-size="11" fill="currentColor">Code</text>
+  <rect x="14" y="147" width="135" height="41" rx="4" stroke="#539480" fill="#539480" fill-opacity="0.04"></rect>
+  <text x="81.5" y="164" text-anchor="middle" font-size="11" fill="currentColor">Storage</text>
+  <text x="81.5" y="179" text-anchor="middle" font-size="10" fill="currentColor">不修改</text>
+  <rect x="191" y="102" width="135" height="34" rx="4" stroke="#7895B4" fill="#7895B4" fill-opacity="0.27"></rect>
+  <text x="258.5" y="123" text-anchor="middle" font-size="11" fill="currentColor">Code（执行）</text>
+  <rect x="191" y="147" width="135" height="41" rx="4" stroke="#539480" fill="#539480" fill-opacity="0.29"></rect>
+  <text x="258.5" y="164" text-anchor="middle" font-size="11" fill="currentColor">Storage</text>
+  <text x="258.5" y="179" text-anchor="middle" font-size="10" fill="currentColor">可修改</text>
+  <path d="M160 118 H180 l-4 -4 m4 4 l-4 4" stroke="currentColor" stroke-width="1.5" fill="none"></path>
+  <path d="M258 136 V146 l-3 -4 m3 4 l3 -4" stroke="#539480" stroke-width="1.8" fill="none"></path>
+  <text x="170" y="222" text-anchor="middle" font-size="12" fill="currentColor">在 B 的执行上下文中运行</text>
+</svg>

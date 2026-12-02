@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 165" width="680" height="330" font-family="system-ui, sans-serif">
+  <title>函数覆盖的状态可变性约束</title>
+  <style>:root{color:#252a32}.canvas{fill:#fff}@media(prefers-color-scheme:dark){:root{color:#e6e9f0}.canvas{fill:#25282f}}</style>
+  <rect class="canvas" x="0" y="0" width="340" height="165" rx="6"/>
+  <rect x="8" y="5" width="145" height="36" rx="5" fill="#7895B4" fill-opacity=".1" stroke="#7895B4"></rect>
+  <text x="80.5" y="27" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">nonpayable</text>
+  <rect x="8" y="63" width="145" height="36" rx="5" fill="#7895B4" fill-opacity=".1" stroke="#7895B4"></rect>
+  <text x="80.5" y="85" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">view</text>
+  <rect x="8" y="121" width="145" height="36" rx="5" fill="#7895B4" fill-opacity=".1" stroke="#7895B4"></rect>
+  <text x="80.5" y="143" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">pure</text>
+  <rect x="210" y="63" width="122" height="36" rx="5" fill="#7895B4" fill-opacity=".1" stroke="#7895B4"></rect>
+  <text x="271" y="85" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">payable</text>
+  <path d="M80.5 41 V61 l-4 -5 m4 5 l4 -5 M80.5 99 V119 l-4 -5 m4 5 l4 -5" stroke="#539480" stroke-width="1.6" fill="none"></path>
+  <path d="M8 23 H3 V139 H7" stroke="#539480" stroke-width="1.5" fill="none"></path>
+  <text x="92" y="54" font-size="10" fill="currentColor">允许</text>
+  <text x="92" y="112" font-size="10" fill="currentColor">允许</text>
+  <text x="271" y="117" text-anchor="middle" font-size="11" fill="currentColor">必须保持 payable</text>
+  <text x="271" y="134" text-anchor="middle" font-size="11" fill="currentColor">不能改成其他类型</text>
+</svg>

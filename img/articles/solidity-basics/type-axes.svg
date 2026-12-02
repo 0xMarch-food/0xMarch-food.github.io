@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 236" width="680" height="472" font-family="system-ui, sans-serif">
+  <title>静态与动态、强类型与弱类型</title>
+  <style>:root{color:#252a32}.canvas{fill:#fff}@media(prefers-color-scheme:dark){:root{color:#e6e9f0}.canvas{fill:#25282f}}</style>
+  <rect class="canvas" x="0" y="0" width="340" height="236" rx="6"/>
+  <rect x="18" y="18" width="152" height="96" fill="#7895B4" fill-opacity=".06"></rect>
+  <rect x="170" y="18" width="152" height="96" fill="#539480" fill-opacity=".09"></rect>
+  <path d="M18 114 H322 l-6 -4 m6 4 l-6 4 M170 213 V18 l-4 6 m4 -6 l4 6" stroke="currentColor" stroke-width="1.4" fill="none"></path>
+  <text x="170" y="12" text-anchor="middle" font-size="11" fill="currentColor">强类型</text>
+  <text x="170" y="231" text-anchor="middle" font-size="11" fill="currentColor">弱类型</text>
+  <text x="22" y="130" font-size="11" fill="currentColor">动态</text>
+  <text x="296" y="130" font-size="11" fill="currentColor">静态</text>
+  <circle cx="78" cy="48" r="5" fill="#7895B4"></circle>
+  <text x="89" y="52" font-size="13" fill="currentColor">Python</text>
+  <circle cx="81" cy="166" r="5" fill="#7895B4"></circle>
+  <text x="92" y="170" font-size="12" fill="currentColor">JavaScript</text>
+  <circle cx="215" cy="75" r="5" fill="#7895B4"></circle>
+  <text x="226" y="79" font-size="12" fill="currentColor">Java</text>
+  <rect x="228" y="28" width="91" height="29" rx="5" fill="#539480"></rect>
+  <text x="273.5" y="47" font-weight="bold" font-size="13" text-anchor="middle" fill="#FFFFFF">Solidity</text>
+  <circle cx="230" cy="151" r="4" fill="#7895B4"></circle>
+  <text x="241" y="155" font-size="12" fill="currentColor">C</text>
+</svg>

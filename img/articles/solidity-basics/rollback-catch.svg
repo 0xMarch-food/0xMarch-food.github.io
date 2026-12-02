@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 174" width="680" height="348" font-family="system-ui, sans-serif">
+  <title>异常回滚模拟状态 catch</title>
+  <style>:root{color:#252a32}.canvas{fill:#fff}@media(prefers-color-scheme:dark){:root{color:#e6e9f0}.canvas{fill:#25282f}}</style>
+  <rect class="canvas" x="0" y="0" width="340" height="174" rx="6"/>
+  <rect x="3" y="5" width="153" height="105" rx="7" stroke="#7895B4" fill="#7895B4" fill-opacity=".1"></rect>
+  <text x="79.5" y="26" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">合约 A</text>
+  <text x="79.5" y="61" text-anchor="middle" font-size="23" font-weight="bold" fill="currentColor">x = 1</text>
+  <text x="79.5" y="89" text-anchor="middle" font-size="11" fill="currentColor">保留状态修改</text>
+  <rect x="184" y="5" width="153" height="105" rx="7" stroke="#C46B6B" fill="#C46B6B" fill-opacity=".08"></rect>
+  <text x="260.5" y="26" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">合约 B</text>
+  <text x="260.5" y="61" text-anchor="middle" font-size="23" font-weight="bold" fill="currentColor">y = 0</text>
+  <text x="260.5" y="89" text-anchor="middle" font-size="11" fill="currentColor">修改为10后回滚</text>
+  <path d="M156 46 H182 l-4 -4 m4 4 l-4 4" stroke="currentColor" fill="none"></path>
+  <path d="M184 81 H158 l5 -4 m-5 4 l5 4" stroke="#C46B6B" stroke-width="1.7" fill="none"></path>
+  <rect x="3" y="127" width="334" height="41" rx="6" fill="#539480" fill-opacity=".1" stroke="#539480"></rect>
+  <text x="170" y="152" text-anchor="middle" font-size="12" font-weight="bold" fill="currentColor">A 捕获异常并成功结束</text>
+</svg>

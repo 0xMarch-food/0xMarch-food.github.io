@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 158" width="680" height="316" font-family="system-ui, sans-serif">
+  <title>用 new 创建 Child 合约</title>
+  <style>:root{color:#252a32}.canvas{fill:#fff}@media(prefers-color-scheme:dark){:root{color:#e6e9f0}.canvas{fill:#25282f}}</style>
+  <rect class="canvas" x="0" y="0" width="340" height="158" rx="6"/>
+  <rect x="72" y="3" width="196" height="37" rx="6" stroke="#7895B4" fill="#7895B4" fill-opacity=".1"></rect>
+  <text x="170" y="25" text-anchor="middle" font-size="12" fill="currentColor">外部账户调用 Parent.create()</text>
+  <path d="M170 40 V59 l-4 -5 m4 5 l4 -5" stroke="currentColor" fill="none"></path>
+  <rect x="72" y="61" width="196" height="38" rx="6" stroke="#7895B4" fill="#7895B4" fill-opacity=".17"></rect>
+  <text x="170" y="84" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">new Child(10)</text>
+  <path d="M170 99 V117 l-4 -5 m4 5 l4 -5" stroke="currentColor" fill="none"></path>
+  <rect x="15" y="119" width="310" height="35" rx="6" stroke="#539480" fill="#539480" fill-opacity=".1"></rect>
+  <text x="170" y="141" text-anchor="middle" font-size="12" fill="currentColor">新的 Child 合约账户，x = 10</text>
+</svg>

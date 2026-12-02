@@ -1,0 +1,529 @@
+.solidity-card,
+.solidity-grid {
+  --solidity-surface: var(--card-bg-color, #fff);
+  --solidity-ink: var(--text-color, #292c33);
+  --solidity-muted: color-mix(in srgb, var(--solidity-ink) 78%, var(--solidity-surface));
+  --solidity-line: color-mix(in srgb, var(--solidity-ink) 16%, var(--solidity-surface));
+  --solidity-soft: color-mix(in srgb, var(--solidity-ink) 5%, var(--solidity-surface));
+  --solidity-blue: #7396b8;
+  --solidity-green: #539480;
+  --solidity-amber: #c68e43;
+  --solidity-good: #34775f;
+  --solidity-bad: #b24652;
+}
+
+.solidity-card {
+  display: grid;
+  gap: .85rem;
+  margin: .85rem 0 1.15rem;
+  padding: clamp(.85rem, 3%, 1.25rem);
+  border: 1px solid var(--solidity-line);
+  border-radius: 14px;
+  background: var(--solidity-surface);
+  color: var(--solidity-ink);
+  font-size: .95em;
+  line-height: 1.55;
+}
+
+.solidity-card :is(p, pre, fieldset),
+.post-body .solidity-card :is(ol, h5) {
+  margin: 0;
+}
+
+.solidity-card small,
+.solidity-tile small,
+.solidity-tile > span {
+  color: var(--solidity-muted);
+}
+
+.solidity-card [hidden] {
+  display: none;
+}
+
+.post-toc a[href^='#3-'] > .nav-number {
+  display: none;
+}
+
+.solidity-card-header,
+.solidity-overview-label,
+.solidity-quiz-head,
+.solidity-slider > span,
+.solidity-return {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: .6rem;
+}
+
+.solidity-card-header > strong {
+  color: var(--link-hover-color, inherit);
+  font-size: 1.06rem;
+  line-height: 1.35;
+}
+
+.solidity-card-header > small,
+.solidity-mastery output,
+.solidity-return output {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.solidity-grid,
+.solidity-version-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: .55rem;
+}
+
+.post-body > .solidity-grid {
+  margin: .65rem 0 .9rem;
+}
+
+.solidity-grid:has(> :nth-child(3):last-child) {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.solidity-tile {
+  display: grid;
+  align-content: start;
+  gap: .2rem;
+  padding: .6rem .75rem;
+  min-width: 0;
+  border: 1px solid var(--solidity-line);
+  border-radius: 9px;
+  background: var(--solidity-surface);
+  overflow-wrap: anywhere;
+}
+
+.solidity-tile > strong {
+  color: var(--link-hover-color, inherit);
+  font-weight: 650;
+}
+
+.solidity-tile > span {
+  font-size: .88em;
+}
+
+.solidity-card .solidity-tile > strong {
+  font-variant-numeric: tabular-nums;
+}
+
+.solidity-card[data-solidity="variables"] .solidity-tile > strong,
+.solidity-card[data-solidity="increment"] .solidity-tile > strong,
+.solidity-return output {
+  font-size: 1.5rem;
+}
+
+.solidity-overview {
+  gap: .72rem;
+}
+
+.solidity-overview > div {
+  display: grid;
+  gap: .22rem;
+}
+
+.solidity-overview-label span {
+  flex-shrink: 0;
+  color: var(--solidity-muted);
+  letter-spacing: .08em;
+}
+
+.solidity-overview > div:has(.solidity-priority) .solidity-overview-label span {
+  color: var(--solidity-amber);
+}
+
+.solidity-card progress {
+  display: block;
+  width: 100%;
+  height: 7px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--solidity-soft);
+  color: var(--solidity-blue);
+  accent-color: currentColor;
+}
+
+.solidity-card progress.solidity-priority {
+  color: var(--solidity-amber);
+}
+
+.solidity-mastery progress {
+  color: var(--solidity-green);
+}
+
+.solidity-card progress::-webkit-progress-bar {
+  border-radius: 999px;
+  background: var(--solidity-soft);
+}
+
+.solidity-card progress::-webkit-progress-value {
+  border-radius: 999px;
+  background: currentColor;
+}
+
+.solidity-card progress::-moz-progress-bar {
+  border-radius: 999px;
+  background: currentColor;
+}
+
+.solidity-card button,
+.solidity-card select,
+.solidity-card input[type="text"],
+.solidity-card textarea {
+  box-sizing: border-box;
+  min-width: 0;
+  border: 1px solid var(--solidity-line);
+  border-radius: 8px;
+  background: var(--solidity-surface);
+  color: inherit;
+  font: inherit;
+}
+
+.solidity-card button {
+  min-height: 36px;
+  padding: .42rem .85rem;
+  cursor: pointer;
+}
+
+.solidity-card button:hover:not(:disabled),
+.solidity-card :is(button, select, input, textarea, summary):focus-visible {
+  outline: 2px solid var(--solidity-blue);
+  outline-offset: 2px;
+}
+
+.solidity-card button:disabled {
+  opacity: .5;
+  cursor: default;
+}
+
+.solidity-card .solidity-primary {
+  flex: 1 1 auto;
+  border-color: var(--solidity-ink);
+  background: var(--solidity-ink);
+  color: var(--solidity-surface);
+  font-weight: 600;
+}
+
+.solidity-card .solidity-ghost {
+  border-color: transparent;
+  background: transparent;
+  color: var(--solidity-muted);
+}
+
+.solidity-actions,
+.solidity-segments {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .42rem;
+}
+
+.solidity-segments {
+  gap: .2rem;
+  padding: .24rem;
+  border-radius: 10px;
+  background: var(--solidity-soft);
+}
+
+.solidity-segments button {
+  flex: 1 1 auto;
+  min-height: 34px;
+  padding: .32rem .5rem;
+  border-color: transparent;
+  background: transparent;
+  color: var(--solidity-muted);
+  overflow-wrap: anywhere;
+}
+
+.solidity-segments [aria-pressed='true'] {
+  border-color: var(--solidity-line);
+  background: var(--solidity-surface);
+  color: var(--solidity-ink);
+  font-weight: 650;
+}
+
+.solidity-version-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.solidity-version-grid .solidity-tile,
+.solidity-card[data-solidity="increment"] .solidity-tile {
+  justify-items: center;
+  text-align: center;
+}
+
+.solidity-card [data-pass='true'] {
+  --solidity-tone: var(--solidity-good);
+}
+
+.solidity-card [data-pass='false'] {
+  --solidity-tone: var(--solidity-bad);
+}
+
+.solidity-card .solidity-sign {
+  display: inline-grid;
+  place-items: center;
+  width: 1.38rem;
+  height: 1.38rem;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  color: var(--solidity-tone);
+  font-size: .95rem;
+  font-weight: 650;
+  line-height: 1;
+}
+
+.solidity-result,
+.solidity-card .solidity-code {
+  display: grid;
+  gap: .15rem;
+  padding: .65rem .85rem;
+  border-radius: 9px;
+  background: var(--solidity-soft);
+  color: var(--solidity-ink);
+}
+
+.solidity-result > strong,
+.solidity-judgment strong,
+.solidity-quiz [data-feedback] {
+  color: var(--solidity-tone, inherit);
+}
+
+.solidity-card[data-solidity='modifier'] .solidity-result > strong,
+.solidity-card[data-solidity='overflow'] .solidity-result > strong {
+  font-size: 1.35rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.solidity-card .solidity-code > code {
+  padding: 0;
+  background: transparent;
+  color: inherit;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.post-body .solidity-card .solidity-step-list,
+.post-body .solidity-card .solidity-array {
+  padding: 0;
+  list-style: none;
+}
+
+.solidity-step-list li {
+  display: grid;
+  grid-template-columns: 1.2rem 1fr;
+  gap: .1rem .55rem;
+  padding: .35rem .5rem;
+  border-radius: 7px;
+}
+
+.solidity-step-list li::before {
+  content: '○';
+  grid-row: 1 / span 2;
+  color: var(--solidity-muted);
+}
+
+.solidity-step-list li[data-done='true']::before {
+  content: '✓';
+  color: var(--solidity-good);
+}
+
+.solidity-step-list li[aria-current='step'] {
+  background: var(--solidity-soft);
+}
+
+.solidity-step-list :is(code, span) {
+  grid-column: 2;
+}
+
+.solidity-step-list span {
+  color: var(--solidity-muted);
+  font-size: .88em;
+}
+
+.solidity-slider,
+.solidity-select,
+.solidity-code-answers > label {
+  display: grid;
+  gap: .3rem;
+}
+
+.solidity-slider input {
+  width: 100%;
+  margin: 0;
+  accent-color: var(--solidity-blue);
+}
+
+.solidity-slider output {
+  font-size: 1.14rem;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+
+.solidity-bits {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: .3rem;
+  text-align: center;
+}
+
+.solidity-bits > div,
+.solidity-array > li {
+  display: grid;
+  gap: .16rem;
+  align-content: center;
+  justify-items: center;
+}
+
+.solidity-bits strong {
+  width: 100%;
+  padding: .2rem 0;
+  border: 1px solid var(--solidity-blue);
+  border-radius: 5px;
+  background: color-mix(in srgb, var(--solidity-blue) 5%, var(--solidity-surface));
+  font-size: 1.12rem;
+}
+
+.solidity-bits strong[data-on='true'] {
+  background: color-mix(in srgb, var(--solidity-blue) 28%, var(--solidity-surface));
+}
+
+.post-body img.solidity-live-diagram {
+  display: block;
+  width: 100%;
+  max-width: 34rem;
+  height: auto;
+  margin: 0 auto;
+  border: 0;
+}
+
+.solidity-array {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem;
+}
+
+.solidity-array > li {
+  min-width: 2.55rem;
+  min-height: 2.65rem;
+  padding: .12rem .25rem;
+  border: 1px solid var(--solidity-line);
+  border-radius: 8px;
+}
+
+.solidity-array > li.solidity-array-empty {
+  padding-inline: .65rem;
+  color: var(--solidity-muted);
+}
+
+.solidity-card select,
+.solidity-card input[type="text"],
+.solidity-card textarea {
+  width: 100%;
+  padding: .45rem .65rem;
+}
+
+.solidity-card textarea {
+  resize: vertical;
+}
+
+.solidity-judgment {
+  display: flex;
+  align-items: center;
+  gap: .65rem;
+}
+
+.solidity-judgment > div {
+  display: grid;
+}
+
+.solidity-quiz form {
+  display: grid;
+  gap: .72rem;
+}
+
+.solidity-quiz fieldset {
+  min-width: 0;
+  padding: 0 0 .58rem;
+  border: 0;
+  border-bottom: 1px solid var(--solidity-line);
+}
+
+.solidity-quiz legend {
+  max-width: 100%;
+  padding: 0 0 .25rem;
+  font-weight: 620;
+}
+
+.solidity-options {
+  display: grid;
+  gap: .25rem;
+}
+
+.solidity-options-inline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem 1.2rem;
+}
+
+.solidity-options label,
+.solidity-mastery label {
+  display: flex;
+  gap: .35rem;
+  align-items: baseline;
+  cursor: pointer;
+}
+
+.solidity-options input,
+.solidity-mastery input {
+  accent-color: var(--solidity-blue);
+}
+
+.solidity-mastery input:checked + span {
+  color: var(--solidity-muted);
+  text-decoration: line-through;
+}
+
+.solidity-quiz p[data-score] {
+  padding: .5rem .7rem;
+  border-radius: 8px;
+  background: var(--solidity-soft);
+  font-weight: 650;
+}
+
+.solidity-code-answers details {
+  padding: .5rem .65rem;
+  border: 1px solid var(--solidity-line);
+  border-radius: 8px;
+}
+
+.solidity-code-answers summary {
+  cursor: pointer;
+  font-weight: 620;
+}
+
+.solidity-code-answers details p {
+  margin-top: .4rem;
+}
+
+@media (max-width: 520px) {
+  .solidity-grid:has(> :nth-child(3):last-child) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .solidity-version-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .solidity-overview-label {
+    flex-wrap: wrap;
+    gap: .15rem .45rem;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .solidity-card {
+    --solidity-good: #86cbb2;
+    --solidity-bad: #efa1a7;
+  }
+}
