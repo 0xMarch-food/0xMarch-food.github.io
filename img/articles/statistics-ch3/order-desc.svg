@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 72" width="680" height="144" font-family="system-ui,sans-serif">
+<title>排序后各元素对应的新位置</title>
+<style>:root{color:#262c38}@media(prefers-color-scheme:dark){:root{color:#ebeef6}}</style>
+<path d="M212.5 1 C212.5 35 42.5 35 42.5 70" stroke="#168779" fill="none" stroke-width="2" stroke-opacity=".8">
+</path>
+<path d="M42.5 1 C42.5 35 127.5 35 127.5 70" stroke="#3978c6" fill="none" stroke-width="2" stroke-opacity=".8">
+</path>
+<path d="M297.5 1 C297.5 35 212.5 35 212.5 70" stroke="#9170c5" fill="none" stroke-width="2" stroke-opacity=".8">
+</path>
+<path d="M127.5 1 C127.5 35 297.5 35 297.5 70" stroke="#d69e35" fill="none" stroke-width="2" stroke-opacity=".8">
+</path>
+</svg>

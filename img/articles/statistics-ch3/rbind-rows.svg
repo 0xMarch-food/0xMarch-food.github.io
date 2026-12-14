@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="200" height="200" font-family="system-ui,sans-serif">
+<title>rbind 纵向拼接</title>
+<style>:root{color:#262c38}@media(prefers-color-scheme:dark){:root{color:#ebeef6}}</style>
+<rect x="8" y="5" width="42" height="22" fill="#3978c633" stroke="#3978c6">
+</rect>
+<rect x="50" y="5" width="42" height="22" fill="#3978c633" stroke="#3978c6">
+</rect>
+<rect x="8" y="27" width="42" height="22" fill="#3978c633" stroke="#3978c6">
+</rect>
+<rect x="50" y="27" width="42" height="22" fill="#3978c633" stroke="#3978c6">
+</rect>
+<rect x="8" y="49" width="42" height="22" fill="#16877933" stroke="#168779">
+</rect>
+<rect x="50" y="49" width="42" height="22" fill="#16877933" stroke="#168779">
+</rect>
+<rect x="8" y="71" width="42" height="22" fill="#16877933" stroke="#168779">
+</rect>
+<rect x="50" y="71" width="42" height="22" fill="#16877933" stroke="#168779">
+</rect>
+</svg>

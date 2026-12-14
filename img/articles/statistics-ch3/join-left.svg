@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 145" width="680" height="290" font-family="system-ui,sans-serif">
+<title>merge left 连接的集合示意</title>
+<style>:root{color:#262c38}@media(prefers-color-scheme:dark){:root{color:#ebeef6}}</style>
+<defs>
+<clipPath id="joinleft">
+<circle cx="125" cy="69" r="59">
+</circle>
+</clipPath>
+<clipPath id="joinright">
+<circle cx="215" cy="69" r="59">
+</circle>
+</clipPath>
+</defs>
+<circle cx="125" cy="69" r="59" fill="#3978c655" stroke="#3978c6" stroke-width="1.5">
+</circle>
+<circle cx="215" cy="69" r="59" fill="#88888808" stroke="#168779" stroke-width="1.5">
+</circle>
+<circle cx="215" cy="69" r="59" clip-path="url(#joinleft)" fill="#3978c680">
+</circle>
+<text x="99" y="74" text-anchor="middle" fill="currentColor" font-size="15">S1</text>
+<text x="170" y="60" text-anchor="middle" fill="currentColor" font-size="13">S2</text>
+<text x="170" y="80" text-anchor="middle" fill="currentColor" font-size="13">S3</text>
+<text x="242" y="74" text-anchor="middle" fill="currentColor" font-size="15">S4</text>
+<text x="110" y="141" font-size="11" text-anchor="middle" fill="#3978c6">左表 A</text>
+<text x="230" y="141" font-size="11" text-anchor="middle" fill="#168779">右表 B</text>
+</svg>

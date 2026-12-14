@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 115" width="300" height="230" font-family="system-ui,sans-serif">
+<title>样本量 20 的直方图示意</title>
+<style>:root{color:#262c38}@media(prefers-color-scheme:dark){:root{color:#ebeef6}}</style>
+<path d="M18 5 V94 H145" fill="none" stroke="currentColor" stroke-opacity=".5">
+</path>
+<rect x="19" y="84" width="17.714285714285715" height="10" fill="#5488c8" fill-opacity=".25" stroke="#5488c8" stroke-width=".8">
+</rect>
+<rect x="36.714285714285715" y="74" width="17.714285714285715" height="20" fill="#5488c8" fill-opacity=".25" stroke="#5488c8" stroke-width=".8">
+</rect>
+<rect x="54.42857142857143" y="14" width="17.714285714285715" height="80" fill="#5488c8" fill-opacity=".25" stroke="#5488c8" stroke-width=".8">
+</rect>
+<rect x="72.14285714285714" y="44" width="17.714285714285715" height="50" fill="#5488c8" fill-opacity=".25" stroke="#5488c8" stroke-width=".8">
+</rect>
+<rect x="89.85714285714286" y="64" width="17.714285714285715" height="30" fill="#5488c8" fill-opacity=".25" stroke="#5488c8" stroke-width=".8">
+</rect>
+<rect x="107.57142857142857" y="94" width="17.714285714285715" height="0" fill="#5488c8" fill-opacity=".25" stroke="#5488c8" stroke-width=".8">
+</rect>
+<rect x="125.28571428571429" y="84" width="17.714285714285715" height="10" fill="#5488c8" fill-opacity=".25" stroke="#5488c8" stroke-width=".8">
+</rect>
+<text x="80" y="108" text-anchor="middle" font-size="10" fill="currentColor">样本取值</text>
+</svg>

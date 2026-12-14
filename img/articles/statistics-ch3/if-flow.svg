@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 220" width="680" height="440" font-family="system-ui,sans-serif">
+<title>if 对单个逻辑条件分支</title>
+<style>:root{color:#262c38}@media(prefers-color-scheme:dark){:root{color:#ebeef6}}</style>
+<rect x="116" y="5" width="108" height="30" rx="5" fill="#64748b15" stroke="#64748b">
+</rect>
+<text x="170" y="24" fill="currentColor" font-size="12" text-anchor="middle">输入 x</text>
+<path d="M170 35 V49" stroke="currentColor" stroke-opacity=".6">
+</path>
+<polygon points="170,49 238,83 170,117 102,83" fill="#d9770611" stroke="#d97706">
+</polygon>
+<text x="170" y="87" text-anchor="middle" font-size="13" fill="currentColor">x &lt; 0 ?</text>
+<path d="M102 83 H65 V132 M238 83 H275 V132" stroke="currentColor" fill="none" stroke-opacity=".6">
+</path>
+<text x="78" y="72" font-size="11" fill="#168779" text-anchor="middle">TRUE</text>
+<text x="265" y="72" font-size="11" fill="#d97706" text-anchor="middle">FALSE</text>
+<rect x="10" y="132" width="110" height="34" rx="5" fill="#16877915" stroke="#168779">
+</rect>
+<rect x="220" y="132" width="110" height="34" rx="5" fill="#5488c815" stroke="#5488c8">
+</rect>
+<text x="65" y="153" text-anchor="middle" font-size="13" fill="currentColor">x = -x</text>
+<text x="275" y="153" text-anchor="middle" font-size="13" fill="currentColor">x 不变</text>
+<path d="M65 166 V181 H275 V166 M170 181 V191" stroke="currentColor" fill="none" stroke-opacity=".6">
+</path>
+<rect x="116" y="191" width="108" height="26" rx="5" fill="#64748b15" stroke="#64748b">
+</rect>
+<text x="170" y="208" text-anchor="middle" font-size="12" fill="currentColor">输出绝对值</text>
+</svg>

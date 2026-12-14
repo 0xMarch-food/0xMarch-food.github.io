@@ -1,0 +1,38 @@
+<svg viewBox="0 0 360 342" width="720" xmlns="http://www.w3.org/2000/svg" height="684" font-family="system-ui, sans-serif">
+<title>Solidity 外部消息入口分派</title>
+<style>:root{color:#262c38}@media(prefers-color-scheme:dark){:root{color:#ebeff4}}</style>
+<rect x="75" y="4" width="210" height="34" rx="6" stroke="#7895B4" fill="#7895B4" fill-opacity=".13"/>
+<text x="180" y="26" text-anchor="middle" font-size="13" font-weight="bold" fill="currentColor">收到外部调用</text>
+<path d="M180 38 V52" stroke="currentColor"/>
+<path d="M180 52 L270 85 L180 118 L90 85 Z" stroke="#7895B4" fill="#7895B4" fill-opacity=".08"/>
+<text x="180" y="89" text-anchor="middle" font-size="12" fill="currentColor">calldata 为空？</text>
+<path d="M90 85 H65 V137 M270 85 H295 V137" stroke="currentColor" fill="none"/>
+<text x="49" y="113" font-size="11" fill="#539480">是</text>
+<text x="305" y="113" font-size="11" fill="currentColor">否</text>
+<path d="M65 137 L128 170 L65 203 L2 170 Z" stroke="#7895B4" fill="#7895B4" fill-opacity=".08"/>
+<text x="65" y="166" font-size="11" text-anchor="middle" fill="currentColor">存在</text>
+<text x="65" y="181" font-size="11" text-anchor="middle" fill="currentColor">receive？</text>
+<path d="M295 137 L358 170 L295 203 L232 170 Z" stroke="#7895B4" fill="#7895B4" fill-opacity=".08"/>
+<text x="295" y="166" font-size="11" text-anchor="middle" fill="currentColor">匹配到</text>
+<text x="295" y="181" font-size="11" text-anchor="middle" fill="currentColor">普通函数？</text>
+<path d="M65 203 V219 M295 203 V219" stroke="#539480" fill="none"/>
+<text x="74" y="215" font-size="10" fill="#539480">是</text>
+<text x="304" y="215" font-size="10" fill="#539480">是</text>
+<rect x="3" y="221" width="124" height="35" rx="5" stroke="#539480" fill="#539480" fill-opacity=".13"/>
+<text x="65" y="243" text-anchor="middle" font-size="12" font-weight="bold" fill="currentColor">receive()</text>
+<rect x="233" y="221" width="124" height="35" rx="5" stroke="#539480" fill="#539480" fill-opacity=".13"/>
+<text x="295" y="243" text-anchor="middle" font-size="12" fill="currentColor">执行普通函数</text>
+<path d="M128 170 H180 M232 170 H180 V209" stroke="currentColor" fill="none"/>
+<text x="141" y="161" font-size="10" fill="currentColor">否</text>
+<text x="210" y="161" font-size="10" fill="currentColor">否</text>
+<path d="M180 209 L228 242 L180 275 L132 242 Z" stroke="#B4894E" fill="#B4894E" fill-opacity=".12"/>
+<text x="180" y="238" text-anchor="middle" font-size="10" fill="currentColor">存在</text>
+<text x="180" y="250" text-anchor="middle" font-size="10" fill="currentColor">fallback？</text>
+<path d="M180 275 V284 H65 V300 M180 284 H295 V300" stroke="currentColor" fill="none"/>
+<text x="76" y="296" font-size="10" fill="#539480">是</text>
+<text x="307" y="296" font-size="10" fill="#C46B6B">否</text>
+<rect x="3" y="302" width="124" height="35" rx="5" stroke="#539480" fill="#539480" fill-opacity=".13"/>
+<text x="65" y="324" text-anchor="middle" font-size="12" font-weight="bold" fill="currentColor">fallback()</text>
+<rect x="233" y="302" width="124" height="35" rx="5" stroke="#C46B6B" fill="#C46B6B" fill-opacity=".12"/>
+<text x="295" y="324" text-anchor="middle" font-size="12" font-weight="bold" fill="currentColor">调用失败</text>
+</svg>

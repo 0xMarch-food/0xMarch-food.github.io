@@ -17,7 +17,7 @@
 
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha256-VHqXKFhhMxcpubYf9xiWdCiojEbY9NexQ4jh8AxbvcM=" crossorigin="anonymous">
 
-<script class="next-config" data-name="main" type="application/json">{"hostname":"0xmarch-food.github.io","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.24.0","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"default","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":false,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"},"path":"/search.json","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
+<script class="next-config" data-name="main" type="application/json">{"hostname":"0xmarch-food.github.io","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.24.0","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"atom-one-light","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":false,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"},"path":"/search.json","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
 
     <meta name="description" content="从判断数据的测度尺度开始，学习如何用 R 导入数据、处理缺失值，并用向量、因子和数据框组织观测记录。">
 <meta property="og:type" content="article">
@@ -33,10 +33,25 @@
 <meta property="og:image" content="https://0xmarch-food.github.io/img/download%2013.svg">
 <meta property="og:image" content="https://0xmarch-food.github.io/img/Pasted%20image%2020261201144333.png">
 <meta property="og:image" content="https://0xmarch-food.github.io/img/Pasted%20image%2020261201144549.png">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/Pasted%20image%2020261203133422.png">
 <meta property="og:image" content="https://0xmarch-food.github.io/img/Pasted%20image%2020261201153037.png">
 <meta property="og:image" content="https://0xmarch-food.github.io/img/Pasted%20image%2020261201153053.png">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/articles/statistics-ch3/normal.svg">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/articles/statistics-ch3/hist-20.svg">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/articles/statistics-ch3/hist-30.svg">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/articles/statistics-ch3/hist-50.svg">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/articles/statistics-ch3/hist-100.svg">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/articles/statistics-ch3/if-flow.svg">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/articles/statistics-ch3/row-column.svg">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/articles/statistics-ch3/income-scale.svg">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/articles/statistics-ch3/grade-scale.svg">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/articles/statistics-ch3/order-asc.svg">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/articles/statistics-ch3/merge-key.svg">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/articles/statistics-ch3/cbind-columns.svg">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/articles/statistics-ch3/rbind-rows.svg">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/articles/statistics-ch3/join-inner.svg">
 <meta property="article:published_time" content="2026-11-27T01:23:44.421Z">
-<meta property="article:modified_time" content="2026-12-01T12:22:57.023Z">
+<meta property="article:modified_time" content="2026-12-08T13:19:20.906Z">
 <meta property="article:author" content="March">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="https://0xmarch-food.github.io/img/download%2011.svg">
@@ -82,6 +97,14 @@
 <script src="/js/article-code.js" defer></script>
 
 
+
+
+<link rel="stylesheet" href="/css/statistics-lesson.css">
+<script src="/js/statistics-lesson.js" defer></script>
+
+
+
+<link rel="stylesheet" href="/css/lesson-panel.css">
 
 <style>
   .main-inner.post .post-body[itemprop="articleBody"] {
@@ -136,7 +159,7 @@
 
 
 <nav class="site-nav">
-  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首页</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>关于</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>标签<span class="badge">47</span></a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分类<span class="badge">5</span></a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>归档<span class="badge">30</span></a></li><li class="menu-item menu-item-友链"><a href="/link/" rel="section"><i class="fa fa-link fa-fw"></i>友链</a></li>
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首页</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>关于</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>标签<span class="badge">47</span></a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分类<span class="badge">5</span></a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>归档<span class="badge">31</span></a></li><li class="menu-item menu-item-友链"><a href="/link/" rel="section"><i class="fa fa-link fa-fw"></i>友链</a></li>
       <li class="menu-item menu-item-search">
         <a role="button" class="popup-trigger"><i class="fa fa-search fa-fw"></i>搜索
         </a>
@@ -187,7 +210,7 @@
       <div class="sidebar-panel-container">
         <!--noindex-->
         <div class="post-toc-wrap sidebar-panel">
-            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%AF%BC%E8%AE%BA"><span class="nav-number">1.</span> <span class="nav-text">导论</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%A6%82%E8%BF%B0%E5%8F%8A%E5%88%86%E6%9E%90%E8%BD%AF%E4%BB%B6"><span class="nav-number">1.1.</span> <span class="nav-text">概述及分析软件</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#R%E8%AF%AD%E8%A8%80"><span class="nav-number">1.2.</span> <span class="nav-text">R语言</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E6%95%B0%E6%8D%AE%E6%94%B6%E9%9B%86%E8%BF%87%E7%A8%8B"><span class="nav-number">2.</span> <span class="nav-text">数据收集过程</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E7%BB%9F%E8%AE%A1%E6%95%B0%E6%8D%AE"><span class="nav-number">2.1.</span> <span class="nav-text">统计数据</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%94%B6%E9%9B%86%E6%95%B0%E6%8D%AE"><span class="nav-number">2.2.</span> <span class="nav-text">收集数据</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%95%B0%E6%8D%AE%E7%AE%A1%E7%90%86"><span class="nav-number">2.3.</span> <span class="nav-text">数据管理</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#%E5%9C%A8R%E8%AF%AD%E8%A8%80%E4%B8%AD%E8%BE%93%E5%85%A5%E6%95%B0%E6%8D%AE"><span class="nav-number">2.3.1.</span> <span class="nav-text">在R语言中输入数据</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#R%E8%AF%AD%E8%A8%80%E7%9A%84%E6%95%B0%E6%8D%AE%E7%B1%BB%E5%9E%8B%E4%B8%8E%E6%95%B0%E6%8D%AE%E5%AF%B9%E8%B1%A1"><span class="nav-number">2.3.2.</span> <span class="nav-text">R语言的数据类型与数据对象</span></a><ol class="nav-child"><li class="nav-item nav-level-5"><a class="nav-link" href="#%E5%B8%B8%E8%A7%81%E7%9A%84%E6%95%B0%E6%8D%AE%E7%B1%BB%E5%9E%8B"><span class="nav-number">2.3.2.1.</span> <span class="nav-text">常见的数据类型</span></a></li><li class="nav-item nav-level-5"><a class="nav-link" href="#%E7%BC%BA%E5%A4%B1%E5%80%BC-NA"><span class="nav-number">2.3.2.2.</span> <span class="nav-text">缺失值 NA</span></a></li><li class="nav-item nav-level-5"><a class="nav-link" href="#%E5%9B%A0%E5%AD%90%E4%B8%8E%E5%AD%97%E7%AC%A6"><span class="nav-number">2.3.2.3.</span> <span class="nav-text">因子与字符</span></a></li></ol></li><li class="nav-item nav-level-4"><a class="nav-link" href="#R%E8%AF%AD%E8%A8%80%E7%9A%84%E6%95%B0%E6%8D%AE%E5%AF%B9%E8%B1%A1"><span class="nav-number">2.3.3.</span> <span class="nav-text">R语言的数据对象</span></a><ol class="nav-child"><li class="nav-item nav-level-5"><a class="nav-link" href="#%E5%90%91%E9%87%8F%E3%80%81%E7%9F%A9%E9%98%B5%E5%92%8C%E5%88%97%E8%A1%A8"><span class="nav-number">2.3.3.1.</span> <span class="nav-text">向量、矩阵和列表</span></a></li><li class="nav-item nav-level-5"><a class="nav-link" href="#%E6%95%B0%E6%8D%AE%E6%A1%86"><span class="nav-number">2.3.3.2.</span> <span class="nav-text">数据框</span></a></li></ol></li></ol></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E9%9A%8F%E5%A0%82%E8%87%AA%E6%B5%8B"><span class="nav-number">2.4.</span> <span class="nav-text">随堂自测</span></a></li></ol></li></ol></div>
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-2"><a class="nav-link" href="#%E5%AF%BC%E8%AE%BA"><span class="nav-number">1.</span> <span class="nav-text">导论</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%A6%82%E8%BF%B0%E5%8F%8A%E5%88%86%E6%9E%90%E8%BD%AF%E4%BB%B6"><span class="nav-number">1.1.</span> <span class="nav-text">概述及分析软件</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#R%E8%AF%AD%E8%A8%80"><span class="nav-number">1.2.</span> <span class="nav-text">R语言</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E6%95%B0%E6%8D%AE%E6%94%B6%E9%9B%86%E8%BF%87%E7%A8%8B"><span class="nav-number">2.</span> <span class="nav-text">数据收集过程</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E7%BB%9F%E8%AE%A1%E6%95%B0%E6%8D%AE"><span class="nav-number">2.1.</span> <span class="nav-text">统计数据</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%94%B6%E9%9B%86%E6%95%B0%E6%8D%AE"><span class="nav-number">2.2.</span> <span class="nav-text">收集数据</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%95%B0%E6%8D%AE%E7%AE%A1%E7%90%86"><span class="nav-number">2.3.</span> <span class="nav-text">数据管理</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#%E5%9C%A8R%E8%AF%AD%E8%A8%80%E4%B8%AD%E8%BE%93%E5%85%A5%E6%95%B0%E6%8D%AE"><span class="nav-number">2.3.1.</span> <span class="nav-text">在R语言中输入数据</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#R%E8%AF%AD%E8%A8%80%E7%9A%84%E6%95%B0%E6%8D%AE%E7%B1%BB%E5%9E%8B"><span class="nav-number">2.3.2.</span> <span class="nav-text">R语言的数据类型</span></a><ol class="nav-child"><li class="nav-item nav-level-5"><a class="nav-link" href="#%E6%95%B0%E6%8D%AE%E7%B1%BB%E5%9E%8B"><span class="nav-number">2.3.2.1.</span> <span class="nav-text">数据类型</span></a></li><li class="nav-item nav-level-5"><a class="nav-link" href="#%E7%BC%BA%E5%A4%B1%E5%80%BC-NA"><span class="nav-number">2.3.2.2.</span> <span class="nav-text">缺失值 NA</span></a></li><li class="nav-item nav-level-5"><a class="nav-link" href="#%E5%9B%A0%E5%AD%90%E4%B8%8E%E5%AD%97%E7%AC%A6"><span class="nav-number">2.3.2.3.</span> <span class="nav-text">因子与字符</span></a></li></ol></li><li class="nav-item nav-level-4"><a class="nav-link" href="#R%E8%AF%AD%E8%A8%80%E7%9A%84%E6%95%B0%E6%8D%AE%E5%AF%B9%E8%B1%A1"><span class="nav-number">2.3.3.</span> <span class="nav-text">R语言的数据对象</span></a><ol class="nav-child"><li class="nav-item nav-level-5"><a class="nav-link" href="#%E5%90%91%E9%87%8F%E3%80%81%E7%9F%A9%E9%98%B5%E5%92%8C%E5%88%97%E8%A1%A8"><span class="nav-number">2.3.3.1.</span> <span class="nav-text">向量、矩阵和列表</span></a></li><li class="nav-item nav-level-5"><a class="nav-link" href="#%E6%95%B0%E6%8D%AE%E6%A1%86"><span class="nav-number">2.3.3.2.</span> <span class="nav-text">数据框</span></a></li></ol></li></ol></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E7%AB%A0%E8%8A%82%E8%87%AA%E6%B5%8B"><span class="nav-number">2.4.</span> <span class="nav-text">章节自测</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#%E7%AC%AC%E4%B8%89%E7%AB%A0-%E6%95%B0%E6%8D%AE%E5%A4%84%E7%90%86%E6%AD%A5%E9%AA%A4"><span class="nav-number">3.</span> <span class="nav-text">第三章 数据处理步骤</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#3-1-%E5%9F%BA%E6%9C%AC%E6%96%B9%E6%B3%95"><span class="nav-number">3.1.</span> <span class="nav-text">3.1 基本方法</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#R-%E5%B8%AE%E5%8A%A9%E3%80%81%E5%B7%A5%E4%BD%9C%E7%9B%AE%E5%BD%95%E5%92%8C%E5%8C%85"><span class="nav-number">3.1.1.</span> <span class="nav-text">R 帮助、工作目录和包</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E8%87%AA%E5%AE%9A%E4%B9%89%E5%87%BD%E6%95%B0%E4%B8%8E%E8%BF%94%E5%9B%9E%E5%80%BC"><span class="nav-number">3.1.2.</span> <span class="nav-text">自定义函数与返回值</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E9%9A%8F%E6%9C%BA%E6%8A%BD%E6%A0%B7%E4%B8%8E-t-%E7%BB%9F%E8%AE%A1%E9%87%8F"><span class="nav-number">3.1.3.</span> <span class="nav-text">随机抽样与 t 统计量</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E5%88%97%E8%A1%A8%E8%BF%94%E5%9B%9E%E5%A4%9A%E4%B8%AA%E7%BB%9F%E8%AE%A1%E9%87%8F"><span class="nav-number">3.1.4.</span> <span class="nav-text">列表返回多个统计量</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E5%BE%AA%E7%8E%AF%E3%80%81%E5%88%86%E6%94%AF%E5%92%8C%E5%90%91%E9%87%8F%E5%8C%96"><span class="nav-number">3.1.5.</span> <span class="nav-text">循环、分支和向量化</span></a></li></ol></li><li class="nav-item nav-level-3"><a class="nav-link" href="#3-2-%E6%95%B0%E6%8D%AE%E9%80%89%E6%8B%A9"><span class="nav-number">3.2.</span> <span class="nav-text">3.2 数据选择</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#%E5%85%88%E6%9F%A5%E7%9C%8B%E7%BB%B4%E5%BA%A6%E5%92%8C%E5%A4%B4%E5%B0%BE"><span class="nav-number">3.2.1.</span> <span class="nav-text">先查看维度和头尾</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E4%B8%8B%E6%A0%87%E6%B3%95-%C2%B7-%E9%80%97%E5%8F%B7%E5%89%8D%E6%98%AF%E8%A1%8C%EF%BC%8C%E9%80%97%E5%8F%B7%E5%90%8E%E6%98%AF%E5%88%97"><span class="nav-number">3.2.2.</span> <span class="nav-text">下标法 · 逗号前是行，逗号后是列</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E6%9D%A1%E4%BB%B6%E6%B3%95-%C2%B7-%E4%BB%8E%E4%B8%A4%E4%B8%AA%E5%88%A4%E6%96%AD%E5%BE%97%E5%88%B0%E4%B8%80%E5%88%97-TRUE-FALSE"><span class="nav-number">3.2.3.</span> <span class="nav-text">条件法 · 从两个判断得到一列 TRUE&#x2F;FALSE</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#subset-%E5%90%8C%E6%97%B6%E5%8F%96%E8%A1%8C%E4%B8%8E%E5%88%97"><span class="nav-number">3.2.4.</span> <span class="nav-text">subset() 同时取行与列</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E8%AE%B0%E5%8F%B7%E6%B3%95%E3%80%81%E7%BB%91%E5%AE%9A%E6%B3%95%E4%B8%8E-with"><span class="nav-number">3.2.5.</span> <span class="nav-text">记号法、绑定法与 with()</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E4%B8%BA%E4%BB%80%E4%B9%88-d-2-%E5%92%8C-d-2-%E7%BB%93%E6%9E%9C%E4%B8%8D%E5%90%8C"><span class="nav-number">3.2.6.</span> <span class="nav-text">为什么 d[2] 和 d[, 2] 结果不同</span></a></li></ol></li><li class="nav-item nav-level-3"><a class="nav-link" href="#3-3-%E6%95%B0%E6%8D%AE%E8%BD%AC%E6%8D%A2"><span class="nav-number">3.3.</span> <span class="nav-text">3.3 数据转换</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#%E4%BF%AE%E6%94%B9%E5%88%97%E5%90%8D%E4%B8%8E%E5%88%9B%E5%BB%BA%E5%8F%98%E9%87%8F"><span class="nav-number">3.3.1.</span> <span class="nav-text">修改列名与创建变量</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#%E7%B1%BB%E5%9E%8B%E8%BD%AC%E6%8D%A2%E4%B8%8E%E6%97%A5%E6%9C%9F"><span class="nav-number">3.3.2.</span> <span class="nav-text">类型转换与日期</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#cut-%C2%B7-%E8%BF%9E%E7%BB%AD%E6%95%B0%E5%80%BC%E5%A6%82%E4%BD%95%E5%88%86%E6%AE%B5"><span class="nav-number">3.3.3.</span> <span class="nav-text">cut() · 连续数值如何分段</span></a></li></ol></li><li class="nav-item nav-level-3"><a class="nav-link" href="#3-4-%E6%95%B0%E6%8D%AE%E6%95%B4%E7%90%86"><span class="nav-number">3.4.</span> <span class="nav-text">3.4 数据整理</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#order-%E8%BF%94%E5%9B%9E%E4%B8%8B%E6%A0%87%EF%BC%8Csort-%E8%BF%94%E5%9B%9E%E5%80%BC"><span class="nav-number">3.4.1.</span> <span class="nav-text">order() 返回下标，sort() 返回值</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#merge%E3%80%81cbind%E3%80%81rbind-%E7%9A%84%E4%B8%89%E4%B8%AA%E9%97%AE%E9%A2%98"><span class="nav-number">3.4.2.</span> <span class="nav-text">merge、cbind、rbind 的三个问题</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#merge-%E7%9A%84%E5%86%85%E3%80%81%E5%B7%A6%E3%80%81%E5%8F%B3%E3%80%81%E5%85%A8%E8%BF%9E%E6%8E%A5"><span class="nav-number">3.4.3.</span> <span class="nav-text">merge 的内、左、右、全连接</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#NA-%C2%B7-%E5%85%88%E8%AF%86%E5%88%AB%EF%BC%8C%E5%86%8D%E5%86%B3%E5%AE%9A%E5%A6%82%E4%BD%95%E5%A4%84%E7%90%86"><span class="nav-number">3.4.4.</span> <span class="nav-text">NA · 先识别，再决定如何处理</span></a></li></ol></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E7%BB%BC%E5%90%88%E7%BC%96%E7%A8%8B%E7%BB%83%E4%B9%A0"><span class="nav-number">3.5.</span> <span class="nav-text">综合编程练习</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E7%AB%A0%E8%8A%82%E8%87%AA%E6%B5%8B-1"><span class="nav-number">3.6.</span> <span class="nav-text">章节自测</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%9C%AC%E7%AB%A0%E9%80%9F%E8%AE%B0"><span class="nav-number">3.7.</span> <span class="nav-text">本章速记</span></a></li></ol></li></ol></div>
         </div>
         <!--/noindex-->
 
@@ -202,7 +225,7 @@
   <nav class="site-state">
       <div class="site-state-item site-state-posts">
         <a href="/archives/">
-          <span class="site-state-item-count">30</span>
+          <span class="site-state-item-count">31</span>
           <span class="site-state-item-name">日志</span>
         </a>
       </div>
@@ -281,7 +304,7 @@
         <i class="far fa-calendar-check"></i>
       </span>
       <span class="post-meta-item-text">更新于</span>
-      <time title="修改时间：2026-12-01 20:22:57" itemprop="dateModified" datetime="2026-12-01T20:22:57+08:00">2026-12-01</time>
+      <time title="修改时间：2026-12-08 21:19:20" itemprop="dateModified" datetime="2026-12-08T21:19:20+08:00">2026-12-08</time>
     </span>
 
   
@@ -306,7 +329,7 @@
 <tbody><tr>
 <td>出发点</td>
 <td>已知概率模型</td>
-<td>已知样本数据</td>
+<td>已知<strong>样本数据</strong></td>
 </tr>
 <tr>
 <td>研究目标</td>
@@ -316,7 +339,7 @@
 <tr>
 <td>思维方向</td>
 <td>总体到样本</td>
-<td>样本到总体</td>
+<td><mark style="background: #FFB86CA6;">样本到总体</mark></td>
 </tr>
 <tr>
 <td>典型内容</td>
@@ -324,7 +347,7 @@
 <td>参数估计、假设检验</td>
 </tr>
 </tbody></table>
-<p><strong>数理统计分析的基本流程</strong><br>01 问题定义<br>02 数据收集<br>03 数据处理<br>04 统计分析  (探索性数据分析EDA-模型选择与假设检验-推断与估计-模型验证与诊断)<br>05结果解释与报告<br>06 决策与应用</p>
+<p><strong>数理统计分析的基本流程</strong><br>01 问题定义<br>02 数据收集<br>03 数据处理<br>04 统计分析  (探索性数据分析EDA-模型选择与假设检验-推断与估计-模型验证与诊断)<br>05 结果解释与报告<br>06 决策与应用</p>
 <p><strong>数据分析工具的分类</strong><br><img src="/img/Pasted%20image%2020261127093022.png"></p>
 <p><strong>主流统计分析软件比较</strong></p>
 <table>
@@ -395,22 +418,24 @@
 </tr>
 </tbody></table>
 <blockquote>
-<p>R与Python：两者都能够完成相同的统计任务。R语言的许多基础统计函数在默认环境中就能够直接使用。<br>R的优势并不是Python无法进行统计分析，而是<strong>R在统计学领域</strong>拥有高度专业化的工具体系。<br>统计建模、科学研究和统计可视化优先考虑R；机器学习、深度学习和工程化部署优先考虑Python。二者并不冲突。</p>
+<p>R与Python：两者都能够完成相同的统计任务。R语言的许多基础统计函数在默认环境中就能够直接使用。<br>R的优势并不是Python无法进行统计分析，而是<strong>R在统计学领域拥有高度专业化的工具体系</strong>。<br>统计建模、科学研究和统计可视化优先考虑R；机器学习、深度学习和工程化部署优先考虑Python。二者并不冲突。</p>
 </blockquote>
 <h3 id="R语言"><a href="#R语言" class="headerlink" title="R语言"></a>R语言</h3><p>R是一种用于<strong>数据操作、统计计算和图形绘制</strong>的编程语言及软件环境。<br><strong>特点</strong><br><img src="/img/Pasted%20image%2020261127093629.png"></p>
-<p><code>.R</code>和<code>.RData</code>的区别：前者保存代码，后者保存数据对象。<br>例如：</p>
+<p><strong><code>.R</code>和<code>.RData</code>的区别：前者保存代码，后者保存数据对象。</strong><br>例如：</p>
 <figure class="highlight plaintext" data-language="plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">x &lt;- c(1, 2, 3, 4, 5)</span><br><span class="line">result &lt;- mean(x)</span><br></pre></td></tr></table></figure>
 <p><code>.R</code>文件保存的是上面两行代码，而<code>.RData</code>可以保存运行之后得到的变量<code>x</code>和<code>result</code>。</p>
-<h2 id="数据收集过程"><a href="#数据收集过程" class="headerlink" title="数据收集过程"></a>数据收集过程</h2><h3 id="统计数据"><a href="#统计数据" class="headerlink" title="统计数据"></a>统计数据</h3><p>我们拿到一份数据后，不能直接开始计算，而应该先判断数据属于什么类型。因为<strong>数据的类型决定了可以使用哪些数学运算和统计分析方法。</strong><br>统计数据首先分为定性数据和定量数据，然后进一步划分为四种测度尺度。<br><img src="/img/download%2012.svg" alt="323"></p>
+<h2 id="数据收集过程"><a href="#数据收集过程" class="headerlink" title="数据收集过程"></a>数据收集过程</h2><h3 id="统计数据"><a href="#统计数据" class="headerlink" title="统计数据"></a>统计数据</h3><p>我们拿到一份数据后，不能直接开始计算，而应该<strong>先判断数据属于什么类型。</strong> 因为数据的类型决定了可以使用哪些数学运算和统计分析方法。</p>
+<p>统计数据首先分为定性数据和定量数据，然后进一步划分为四种测度尺度。<br><img src="/img/download%2012.svg" alt="323"></p>
 <div class="note warning"><p><strong>易混点 · 学号是定类数据</strong></p>
-<p>学号中的数字用来区分学生。判断测度尺度时，先看取值表达的含义，再看哪些比较有意义。</p>
+<p>学号中的数字用来区分学生。<br>判断测度尺度时，先看取值表达的含义，再看哪些比较有意义。</p>
 </div>
 
 <p><strong>定距数据</strong>属于定量数据，其数值之间的差值具有实际意义，但不存在绝对零点，原始数值之间的倍数关系没有意义。</p>
 <ul>
 <li>最典型的例子是<mark style="background: #BBFABBA6;">摄氏温度</mark>。20℃与10℃相差10℃，这个差值具有实际意义。但不能说20℃的温度是10℃的两倍。</li>
-<li><mark style="background: #BBFABBA6;">年份</mark>也是定距数据，例如2020年和2010年相差10年，但不能说2020年是1010年的两倍。<br><img src="/img/download%2013.svg"><br><strong>定比数据</strong>属于定量数据，具有绝对零点，不仅可以比较差值，还可以比较倍数。例如<mark style="background: #BBFABBA6;">身高、体重、收入、支出、物品数量</mark>。0kg表示质量为零，因此60kg与30kg的倍数关系具有实际意义，不会因为换成克作为单位而发生改变。</li>
+<li><mark style="background: #BBFABBA6;">年份</mark>也是定距数据，例如2020年和2010年相差10年，但不能说2020年是1010年的两倍。<br><img src="/img/download%2013.svg"></li>
 </ul>
+<p><strong>定比数据</strong>属于定量数据，具有绝对零点，不仅可以比较差值，还可以比较倍数。例如<mark style="background: #BBFABBA6;">身高、体重、收入、支出、物品数量</mark>。0kg表示质量为零，因此60kg与30kg的倍数关系具有实际意义，不会因为换成克作为单位而发生改变。</p>
 <h3 id="收集数据"><a href="#收集数据" class="headerlink" title="收集数据"></a>收集数据</h3><p>统计分析中最常见的数据格式是结构化数据（Structured Data），通常表现为由行和列构成的二维表格。<br>对于一个包含 (n) 个观测、(m) 个变量的数据集，可以用下面的数学形式表示：<br><img src="/img/Pasted%20image%2020261201144333.png"><br><strong>不同学科对结构化数据的称呼</strong>：</p>
 <table>
 <thead>
@@ -429,8 +454,8 @@
 </tr>
 <tr>
 <td>统计学</td>
-<td>Observation（观测）</td>
-<td>Variable（变量）</td>
+<td>Observation（<strong>观测</strong>）</td>
+<td>Variable（<strong>变量</strong>）</td>
 <td>数据集</td>
 </tr>
 <tr>
@@ -484,22 +509,22 @@
 <figure class="highlight r" data-language="r"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">X <span class="operator">&lt;-</span> <span class="built_in">c</span><span class="punctuation">(</span><span class="number">164</span><span class="punctuation">,</span> <span class="number">162</span><span class="punctuation">,</span> <span class="number">186</span><span class="punctuation">,</span> <span class="number">165</span><span class="punctuation">,</span> <span class="number">165</span><span class="punctuation">,</span> <span class="number">187</span><span class="punctuation">,</span> <span class="number">169</span><span class="punctuation">,</span> <span class="number">151</span><span class="punctuation">,</span> <span class="number">157</span><span class="punctuation">)</span></span><br><span class="line"></span><br><span class="line">X</span><br></pre></td></tr></table></figure>
 <p>输出：</p>
 <figure class="highlight r" data-language="r"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="punctuation">[</span><span class="number">1</span><span class="punctuation">]</span> <span class="number">164</span> <span class="number">162</span> <span class="number">186</span> <span class="number">165</span> <span class="number">165</span> <span class="number">187</span> <span class="number">169</span> <span class="number">151</span> <span class="number">157</span></span><br></pre></td></tr></table></figure>
-<p>语言也允许使用&#x3D;完成这种赋值，但<code>&lt;-</code>是R代码中常见的赋值写法。输出结果中的<code>[1]</code>表示当前这一行从向量的第1个元素开始显示，并不是向量的内容。</p>
+<p>R语言也允许使用&#x3D;完成这种赋值，但<code>&lt;-</code>是R代码中常见的赋值写法。<mark style="background: #FFB86CA6;">输出结果中的[1]表示当前这一行从向量的第1个元素开始显示，并不是向量的内容。</mark></p>
 <p><strong>方法二：从剪贴板读取数据</strong></p>
 <figure class="highlight r" data-language="R"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">UG <span class="operator">&lt;-</span> read.table<span class="punctuation">(</span><span class="string">&quot;clipboard&quot;</span><span class="punctuation">,</span> header <span class="operator">=</span> <span class="literal">TRUE</span><span class="punctuation">)</span></span><br><span class="line"></span><br><span class="line">UG</span><br></pre></td></tr></table></figure>
-<p>其中：<code>&quot;clipboard&quot;</code>指定读取的数据来源为系统剪贴板；<code>header = TRUE</code>表示第一行是变量名称，而不是一条普通的数据记录。</p>
+<p>其中：<code>&quot;clipboard&quot;</code>指定读取的数据来源为系统剪贴板；<mark style="background: #FFB86CA6;">header &#x3D; TRUE表示第一行是变量名称，而不是一条普通的数据记录。</mark></p>
 <p><strong>方法三：读取TXT文本文件</strong><br>假设<code>UGdata.txt</code>文件的内容如下：</p>
 <figure class="highlight plaintext" data-language="plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">sex height weight</span><br><span class="line">女 164 66</span><br><span class="line">男 162 65</span><br><span class="line">男 186 87</span><br></pre></td></tr></table></figure>
 <p>那么可以通过：</p>
 <figure class="highlight r" data-language="R"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">UG <span class="operator">&lt;-</span> read.table<span class="punctuation">(</span><span class="string">&quot;UGdata.txt&quot;</span><span class="punctuation">,</span> header <span class="operator">=</span> <span class="literal">TRUE</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-<p>R会按照文本中的分隔符将数据拆分成不同列，最终构建数据框。<code>read.table()</code>默认按照空白字符分隔数据，包括空格和制表符。</p>
+<p>R会按照文本中的分隔符将数据拆分成不同列，最终构建数据框。<mark style="background: #FFB86CA6;">read.table()默认按照空白字符分隔数据，包括空格和制表符。</mark></p>
 <p><strong>方法四：读取CSV文件</strong><br>CSV全称是：Comma-Separated Values（逗号分隔值）<br>例如<code>UGdata.csv</code>文件：</p>
 <figure class="highlight plaintext" data-language="plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">sex,height,weight</span><br><span class="line">女,164,66</span><br><span class="line">男,162,65</span><br><span class="line">男,186,87</span><br></pre></td></tr></table></figure>
 <p>读取代码：</p>
 <figure class="highlight r" data-language="R"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">UG <span class="operator">&lt;-</span> read.csv<span class="punctuation">(</span><span class="string">&quot;UGdata.csv&quot;</span><span class="punctuation">)</span></span><br><span class="line"></span><br><span class="line">UG</span><br></pre></td></tr></table></figure>
 <p>输出形式：</p>
 <figure class="highlight plaintext" data-language="plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">  sex height weight</span><br><span class="line">1  女    164     66</span><br><span class="line">2  男    162     65</span><br><span class="line">3  男    186     87</span><br></pre></td></tr></table></figure>
-<p><code>read.csv()</code>默认使用逗号分隔，并默认将第一行作为表头。实际上，<code>read.csv()</code>可以理解为针对CSV格式预先设置了相应参数的<code>read.table()</code>。</p>
+<p><mark style="background: #FFB86CA6;">read.csv默认使用逗号分隔，并默认将第一行作为表头</mark>。实际上，<code>read.csv()</code>可以理解为针对CSV格式预先设置了相应参数的<code>read.table()</code>。</p>
 <p><strong>方法五：从网络读取数据</strong><br><code>read.csv()</code>不仅可以读取本地文件，还可以直接读取网络上的CSV文件。</p>
 <figure class="highlight r" data-language="R"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">UG <span class="operator">&lt;-</span> read.csv<span class="punctuation">(</span><span class="string">&quot;https://example.com/data.csv&quot;</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
 
@@ -533,9 +558,9 @@
 </tbody></table>
 <p>使用这些函数之前需要准备相应的扩展包：</p>
 <figure class="highlight r" data-language="r"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">install.packages<span class="punctuation">(</span><span class="string">&quot;readr&quot;</span><span class="punctuation">)</span></span><br><span class="line">library<span class="punctuation">(</span>readr<span class="punctuation">)</span></span><br><span class="line"></span><br><span class="line">UG <span class="operator">&lt;-</span> read_csv<span class="punctuation">(</span><span class="string">&quot;UGdata.csv&quot;</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
-<blockquote>
-<p>注意区分：<code>read.csv()</code>是R自带的函数，而<code>read_csv()</code>属于<code>readr</code>扩展包。</p>
-</blockquote>
+<div class="note warning"><p><strong>易混点</strong><br><code>read.csv()</code>是R自带的函数，而<code>read_csv()</code>属于<code>readr</code>扩展包。</p>
+</div>
+
 <ol start="2">
 <li><code>foreign</code>包，用来读取其他统计软件的数据。</li>
 </ol>
@@ -596,7 +621,7 @@
 <td>readxl</td>
 </tr>
 </tbody></table>
-<h4 id="R语言的数据类型与数据对象"><a href="#R语言的数据类型与数据对象" class="headerlink" title="R语言的数据类型与数据对象"></a>R语言的数据类型与数据对象</h4><p>以 <code>height &lt;- c(164, 162, 186)</code> 为例，同一组身高可以从三个层面来理解。</p>
+<h4 id="R语言的数据类型"><a href="#R语言的数据类型" class="headerlink" title="R语言的数据类型"></a>R语言的数据类型</h4><p>以 <code>height &lt;- c(164, 162, 186)</code> 为例，同一组身高可以从三个层面来理解。</p>
 <table>
 <thead>
 <tr>
@@ -621,8 +646,7 @@
 <td>三个身高组成一个向量</td>
 </tr>
 </tbody></table>
-<p>同样存成数字的学号和身高，统计意义可以完全不同。学号是定类数据，如果编号包含前导零，导入时可以把这一列保留为字符型。</p>
-<h5 id="常见的数据类型"><a href="#常见的数据类型" class="headerlink" title="常见的数据类型"></a>常见的数据类型</h5><table>
+<h5 id="数据类型"><a href="#数据类型" class="headerlink" title="数据类型"></a>数据类型</h5><table>
 <thead>
 <tr>
 <th>数据形式</th>
@@ -651,36 +675,13 @@
 <td><code>as.Date(&quot;2026-11-09&quot;)</code></td>
 </tr>
 </tbody></table>
-<p><code>class()</code> 用来查看对象的类，<code>typeof()</code> 用来查看底层类型。例如 <code>class(100)</code> 是 <code>&quot;numeric&quot;</code>，<code>typeof(100)</code> 是 <code>&quot;double&quot;</code>。加引号的 <code>&quot;100&quot;</code> 是文本，确认它确实表示数量后再用 <code>as.numeric()</code> 转换。日期字符串可以用 <code>as.Date()</code> 转换成日期对象。</p>
+<p><strong><code>class()</code> 用来查看对象的类，<code>typeof()</code> 用来查看底层类型。</strong><br>例如 <code>class(100)</code> 是 <code>&quot;numeric&quot;</code>，而<code>typeof(100)</code> 是 <code>&quot;double&quot;</code>。<br>加引号的 <code>&quot;100&quot;</code> 是文本，确认它表示数量后再用 <code>as.numeric()</code> 转换。日期字符串可以用 <code>as.Date()</code> 转换成日期对象。</p>
 <figure class="highlight r" data-language="r"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">as.numeric</span><span class="punctuation">(</span><span class="string">&quot;100&quot;</span><span class="punctuation">)</span> <span class="operator">+</span> <span class="number">1</span>                         <span class="comment"># [1] 101</span></span><br><span class="line">as.Date<span class="punctuation">(</span><span class="string">&quot;2026-11-19&quot;</span><span class="punctuation">)</span> <span class="operator">-</span> as.Date<span class="punctuation">(</span><span class="string">&quot;2026-11-09&quot;</span><span class="punctuation">)</span>   <span class="comment"># Time difference of 10 days</span></span><br><span class="line"></span><br><span class="line">height <span class="operator">&lt;-</span> <span class="built_in">c</span><span class="punctuation">(</span><span class="number">164</span><span class="punctuation">,</span> <span class="number">162</span><span class="punctuation">,</span> <span class="number">186</span><span class="punctuation">)</span></span><br><span class="line">height <span class="operator">&gt;</span> <span class="number">170</span>           <span class="comment"># [1] FALSE FALSE  TRUE</span></span><br><span class="line">height<span class="punctuation">[</span>height <span class="operator">&gt;</span> <span class="number">170</span><span class="punctuation">]</span>   <span class="comment"># [1] 186</span></span><br></pre></td></tr></table></figure>
 <p>最后一行用判断结果来筛选元素。条件为 <code>TRUE</code> 的位置会被选中，这种写法叫<strong>逻辑索引</strong>。</p>
 <h5 id="缺失值-NA"><a href="#缺失值-NA" class="headerlink" title="缺失值 NA"></a>缺失值 <code>NA</code></h5><p>学生成绩表中的 <code>NA</code> 表示这一条成绩未知。计算平均分时，我先检查缺失了几条，再决定如何处理。</p>
-<div class="tabs" id="stats-na-example"><ul class="nav-tabs"><li class="tab active"><a href="#stats-na-example-1">R 代码</a></li><li class="tab"><a href="#stats-na-example-2">运行结果</a></li></ul><div class="tab-content"><div class="tab-pane active" id="stats-na-example-1"><figure class="highlight r" data-language="r"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line">score <span class="operator">&lt;-</span> <span class="built_in">c</span><span class="punctuation">(</span><span class="number">80</span><span class="punctuation">,</span> <span class="number">90</span><span class="punctuation">,</span> <span class="literal">NA</span><span class="punctuation">,</span> <span class="number">60</span><span class="punctuation">,</span> <span class="number">70</span><span class="punctuation">)</span></span><br><span class="line"></span><br><span class="line"><span class="built_in">is.na</span><span class="punctuation">(</span>score<span class="punctuation">)</span></span><br><span class="line"><span class="built_in">sum</span><span class="punctuation">(</span><span class="built_in">is.na</span><span class="punctuation">(</span>score<span class="punctuation">)</span><span class="punctuation">)</span></span><br><span class="line">mean<span class="punctuation">(</span>score<span class="punctuation">)</span></span><br><span class="line">mean<span class="punctuation">(</span>score<span class="punctuation">,</span> na.rm <span class="operator">=</span> <span class="literal">TRUE</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure></div><div class="tab-pane" id="stats-na-example-2"><table>
-<thead>
-<tr>
-<th>表达式</th>
-<th>结果</th>
-</tr>
-</thead>
-<tbody><tr>
-<td><code>is.na(score)</code></td>
-<td><code>FALSE FALSE TRUE FALSE FALSE</code></td>
-</tr>
-<tr>
-<td><code>sum(is.na(score))</code></td>
-<td><code>1</code>，有一条缺失记录</td>
-</tr>
-<tr>
-<td><code>mean(score)</code></td>
-<td><code>NA</code></td>
-</tr>
-<tr>
-<td><code>mean(score, na.rm = TRUE)</code></td>
-<td><code>75</code>，按四条有效记录计算</td>
-</tr>
-</tbody></table></div></div></div>
+<div class="tabs" id="stats-na-example"><ul class="nav-tabs"><li class="tab active"><a href="#stats-na-example-1">R 代码</a></li><li class="tab"><a href="#stats-na-example-2">运行结果</a></li></ul><div class="tab-content"><div class="tab-pane active" id="stats-na-example-1"><figure class="highlight r" data-language="r"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line">score <span class="operator">&lt;-</span> <span class="built_in">c</span><span class="punctuation">(</span><span class="number">80</span><span class="punctuation">,</span> <span class="number">90</span><span class="punctuation">,</span> <span class="literal">NA</span><span class="punctuation">,</span> <span class="number">60</span><span class="punctuation">,</span> <span class="number">70</span><span class="punctuation">)</span></span><br><span class="line"></span><br><span class="line"><span class="built_in">is.na</span><span class="punctuation">(</span>score<span class="punctuation">)</span></span><br><span class="line"><span class="built_in">sum</span><span class="punctuation">(</span><span class="built_in">is.na</span><span class="punctuation">(</span>score<span class="punctuation">)</span><span class="punctuation">)</span></span><br><span class="line">mean<span class="punctuation">(</span>score<span class="punctuation">)</span></span><br><span class="line">mean<span class="punctuation">(</span>score<span class="punctuation">,</span> na.rm <span class="operator">=</span> <span class="literal">TRUE</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure></div><div class="tab-pane" id="stats-na-example-2"><p><img src="/img/Pasted%20image%2020261203133422.png"></p></div></div></div>
 
-<p><code>na.rm = TRUE</code> 只在当次计算中跳过缺失值，原来的 <code>score</code> 仍然保留 <code>NA</code>。如果缺失与成绩有关，75分只能直接描述有记录的四名学生。判断缺失用 <code>is.na()</code>，因为 <code>score == NA</code> 的比较结果仍是 <code>NA</code>。</p>
+<p>判断缺失用 <code>is.na()</code>。<br><code>na.rm = TRUE</code> 在当次计算中跳过缺失值，原来的 <code>score</code> 仍然保留 <code>NA</code>。<br>这里的75分只能直接描述有记录的四名学生的平均成绩。</p>
 <table>
 <thead>
 <tr>
@@ -720,7 +721,7 @@
 <td>筛选条件不成立</td>
 </tr>
 </tbody></table>
-<p><code>is.na(NaN)</code> 也返回 <code>TRUE</code>。如果要单独查找 <code>NaN</code>，用 <code>is.nan()</code>。</p>
+<p><strong><code>is.na(NaN)</code> 也返回 <code>TRUE</code>。如果要单独查找 <code>NaN</code>，用 <code>is.nan()</code>。</strong></p>
 <h5 id="因子与字符"><a href="#因子与字符" class="headerlink" title="因子与字符"></a>因子与字符</h5><p><code>character</code> 直接保存文本。因子（factor）适合保存分类变量，每个观测用整数编码指向一个类别，类别标签由 <code>levels()</code> 查看。性别可以设为无序因子，满意度可以按从低到高设为有序因子。</p>
 <figure class="highlight r" data-language="r"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br></pre></td><td class="code"><pre><span class="line">sex <span class="operator">&lt;-</span> <span class="built_in">c</span><span class="punctuation">(</span><span class="string">&quot;男&quot;</span><span class="punctuation">,</span> <span class="string">&quot;女&quot;</span><span class="punctuation">,</span> <span class="string">&quot;男&quot;</span><span class="punctuation">)</span></span><br><span class="line">sex_factor <span class="operator">&lt;-</span> factor<span class="punctuation">(</span>sex<span class="punctuation">,</span> levels <span class="operator">=</span> <span class="built_in">c</span><span class="punctuation">(</span><span class="string">&quot;女&quot;</span><span class="punctuation">,</span> <span class="string">&quot;男&quot;</span><span class="punctuation">)</span><span class="punctuation">)</span></span><br><span class="line">levels<span class="punctuation">(</span>sex_factor<span class="punctuation">)</span>       <span class="comment"># &quot;女&quot; &quot;男&quot;</span></span><br><span class="line"><span class="built_in">as.integer</span><span class="punctuation">(</span>sex_factor<span class="punctuation">)</span>   <span class="comment"># 2 1 2</span></span><br><span class="line"></span><br><span class="line">satisfaction <span class="operator">&lt;-</span> factor<span class="punctuation">(</span></span><br><span class="line">    <span class="built_in">c</span><span class="punctuation">(</span><span class="string">&quot;满意&quot;</span><span class="punctuation">,</span> <span class="string">&quot;一般&quot;</span><span class="punctuation">,</span> <span class="string">&quot;不满意&quot;</span><span class="punctuation">)</span><span class="punctuation">,</span></span><br><span class="line">    levels <span class="operator">=</span> <span class="built_in">c</span><span class="punctuation">(</span><span class="string">&quot;不满意&quot;</span><span class="punctuation">,</span> <span class="string">&quot;一般&quot;</span><span class="punctuation">,</span> <span class="string">&quot;满意&quot;</span><span class="punctuation">)</span><span class="punctuation">,</span></span><br><span class="line">    ordered <span class="operator">=</span> <span class="literal">TRUE</span></span><br><span class="line"><span class="punctuation">)</span></span><br><span class="line">satisfaction<span class="punctuation">[</span><span class="number">1</span><span class="punctuation">]</span> <span class="operator">&gt;</span> satisfaction<span class="punctuation">[</span><span class="number">2</span><span class="punctuation">]</span>  <span class="comment"># TRUE</span></span><br></pre></td></tr></table></figure>
 
@@ -784,7 +785,7 @@
 <p><code>head()</code> 用来核对表头和前几行，<code>str()</code> 用来确认各列类型。如果表头被读成了第一条记录，或者身高被读成了字符型，就回头检查 <code>header</code>、分隔符和原始值。</p>
 </div>
 
-<h3 id="随堂自测"><a href="#随堂自测" class="headerlink" title="随堂自测"></a>随堂自测</h3><details class="note default"><summary><p>班级编号和班级数量各是什么测度尺度？</p>
+<h3 id="章节自测"><a href="#章节自测" class="headerlink" title="章节自测"></a>章节自测</h3><details class="note default"><summary><p>班级编号和班级数量各是什么测度尺度？</p>
 </summary>
 <p>班级编号用于区分班级，属于<strong>定类数据</strong>。班级数量有实际的零点，也能比较倍数，属于<strong>定比数据</strong>。</p>
 
@@ -802,6 +803,481 @@
 
 </details>
 
+<h2 id="第三章-数据处理步骤"><a href="#第三章-数据处理步骤" class="headerlink" title="第三章 数据处理步骤"></a>第三章 数据处理步骤</h2><p>读入数据后，先明确<strong>分析要用哪些观测、哪些变量</strong>，再核对列名和类型，按需要增加变量、排序、合并并处理缺失。小例子使用 <code>UG</code>（48 行 × 9 列）或它的六行 <code>UG_demo</code>。数据集较小时，可先手算几行再和 R 的输出对照。</p>
+<ol class="stats-flow" role="list">
+<li><strong>原始数据</strong><span>Raw Data · 类型、编码、缺失值</span></li>
+<li><strong>选择</strong><span>取出分析需要的行列</span></li>
+<li><strong>转换</strong><span>重命名、创建变量、分段</span></li>
+<li><strong>整理</strong><span>排序、合并、处理缺失值</span></li>
+<li><strong>分析数据</strong><span>Clean Data · 用于统计分析</span></li>
+</ol>
+
+<h3 id="3-1-基本方法"><a href="#3-1-基本方法" class="headerlink" title="3.1 基本方法"></a>3.1 基本方法</h3><h4 id="R-帮助、工作目录和包"><a href="#R-帮助、工作目录和包" class="headerlink" title="R 帮助、工作目录和包"></a>R 帮助、工作目录和包</h4><table>
+<thead>
+<tr>
+<th>想做什么</th>
+<th>R 写法</th>
+<th>看什么</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>已知函数名</td>
+<td><code>?mean</code> 或 <code>help(mean)</code></td>
+<td>参数、返回值、示例</td>
+</tr>
+<tr>
+<td>只知道关键词</td>
+<td><code>??mean</code> 或 <code>help.search(&quot;mean&quot;)</code></td>
+<td>相关函数和帮助主题</td>
+</tr>
+<tr>
+<td>快速核对参数</td>
+<td><code>args(mean)</code></td>
+<td>形参和默认值</td>
+</tr>
+<tr>
+<td>运行文档示例</td>
+<td><code>example(mean)</code></td>
+<td>可运行的用法</td>
+</tr>
+</tbody></table>
+<p><code>getwd()</code> 查看当前工作目录，<code>setwd()</code> 切换到已存在的目录。相对路径 <code>&quot;UGdata.csv&quot;</code> 由当前目录解析。遇到「文件不存在」先检查 <code>getwd()</code>、文件名和后缀。RStudio 项目中也可以从项目根目录使用相对路径。</p>
+<ol class="stats-flow" role="list">
+<li><strong>工作目录</strong><span><code>E:/DataStatR</code></span></li>
+<li><strong>相对路径</strong><span><code>read.csv("UGdata.csv")</code></span></li>
+<li><strong>内存对象</strong><span><code>UG</code> 数据框</span></li>
+</ol>
+
+<figure class="highlight r" data-language="r"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">getwd<span class="punctuation">(</span><span class="punctuation">)</span></span><br><span class="line"><span class="comment"># 路径按本机实际目录填写</span></span><br><span class="line">setwd<span class="punctuation">(</span><span class="string">&quot;E:/DataStatR&quot;</span><span class="punctuation">)</span></span><br><span class="line">UG <span class="operator">&lt;-</span> read.csv<span class="punctuation">(</span><span class="string">&quot;UGdata.csv&quot;</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+
+<ol class="stats-flow" role="list">
+<li><strong>CRAN 仓库</strong><span><code>install.packages()</code></span></li>
+<li><strong>本地包库</strong><span>包已安装</span></li>
+<li><strong>当前 R 会话</strong><span><code>library()</code> 加载可用</span></li>
+</ol>
+
+<p><code>install.packages(&quot;dstatR&quot;)</code> 将包装到本机，通常只在未安装或要更新时运行。<code>library(dstatR)</code> 在当前会话加载已安装的包。<code>require()</code> 也能加载包，失败时通常返回 <code>FALSE</code> 并给出警告。需要在表达式里明确指定来源时，可写 <code>包名::函数名()</code>。</p>
+<h4 id="自定义函数与返回值"><a href="#自定义函数与返回值" class="headerlink" title="自定义函数与返回值"></a>自定义函数与返回值</h4><p><code>name &lt;- function(参数) &#123; 表达式 &#125;</code> 定义函数，<code>name(实参)</code> 才执行。调用时可按位置传参，也可写参数名。设置默认值后，省略对应实参时就使用默认值。<code>return(x)</code> 可提前返回，函数正常跑到末尾时会返回最后求值的表达式。</p>
+<figure class="highlight r" data-language="r"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line">add <span class="operator">&lt;-</span> <span class="keyword">function</span><span class="punctuation">(</span>a<span class="punctuation">,</span> b<span class="punctuation">)</span> <span class="punctuation">&#123;</span></span><br><span class="line">    result <span class="operator">&lt;-</span> a <span class="operator">+</span> b</span><br><span class="line">    <span class="built_in">return</span><span class="punctuation">(</span>result<span class="punctuation">)</span></span><br><span class="line"><span class="punctuation">&#125;</span></span><br><span class="line">add<span class="punctuation">(</span><span class="number">5</span><span class="punctuation">,</span> <span class="number">3</span><span class="punctuation">)</span> <span class="comment"># 8</span></span><br><span class="line"></span><br><span class="line">welcome <span class="operator">&lt;-</span> <span class="keyword">function</span><span class="punctuation">(</span>name <span class="operator">=</span> <span class="string">&quot;Tom&quot;</span><span class="punctuation">)</span> paste<span class="punctuation">(</span><span class="string">&quot;Welcome&quot;</span><span class="punctuation">,</span> name<span class="punctuation">)</span></span><br><span class="line">welcome<span class="punctuation">(</span><span class="punctuation">)</span>       <span class="comment"># &quot;Welcome Tom&quot;</span></span><br><span class="line">welcome<span class="punctuation">(</span><span class="string">&quot;Jack&quot;</span><span class="punctuation">)</span> <span class="comment"># &quot;Welcome Jack&quot;</span></span><br></pre></td></tr></table></figure>
+
+<section class="stats-card" data-statistics="add" aria-label="自定义函数运行演示">
+<header class="stats-header"><strong>自定义函数运行演示</strong></header>
+<div class="stats-grid"><label class="stats-control"><span>参数 a<output data-s="a-out">5</output></span><input type="range" data-field="a" min="0" max="20" step="1" value="5"></label><label class="stats-control"><span>参数 b<output data-s="b-out">3</output></span><input type="range" data-field="b" min="0" max="20" step="1" value="3"></label></div>
+<div class="stats-code"><code data-s="call">add(5, 3)</code></div>
+<div class="stats-result" role="status"><small>返回值 return(result)</small><strong data-s="sum">8</strong></div>
+</section>
+
+<p>无参数函数可以省略形参，例如 <code>function() &quot;Welcome&quot;</code>。多结果用一个对象承载，列表便于保留名称和不同类型的结果。</p>
+<h4 id="随机抽样与-t-统计量"><a href="#随机抽样与-t-统计量" class="headerlink" title="随机抽样与 t 统计量"></a>随机抽样与 t 统计量</h4><p>设独立样本来自均值为 5、标准差为 2 的正态总体，记为 N(5, 2²)。抽取 n 个值后，用样本标准差 s 除以 √n 得到样本均值的标准误估计。样本均值同总体均值 μ 的差，除以这个尺度，就得到 t 统计量。</p>
+<div class="stats-equation"><math display="block" aria-label="t 等于样本均值减总体均值，再除以样本标准差除以根号 n"><mrow><mi>t</mi><mo>=</mo><mfrac><mrow><mover><mi>x</mi><mo>¯</mo></mover><mo>−</mo><mi>μ</mi></mrow><mrow><mi>s</mi><mo>/</mo><msqrt><mi>n</mi></msqrt></mrow></mfrac></mrow></math></div>
+
+<figure class="highlight r" data-language="r"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br></pre></td><td class="code"><pre><span class="line">sim.t <span class="operator">&lt;-</span> <span class="keyword">function</span><span class="punctuation">(</span>n<span class="punctuation">)</span> <span class="punctuation">&#123;</span></span><br><span class="line">    stopifnot<span class="punctuation">(</span>n <span class="operator">&gt;=</span> <span class="number">2</span><span class="punctuation">)</span></span><br><span class="line">    mu <span class="operator">&lt;-</span> 5</span><br><span class="line">    x <span class="operator">&lt;-</span> rnorm<span class="punctuation">(</span>n<span class="punctuation">,</span> mean <span class="operator">=</span> mu<span class="punctuation">,</span> sd <span class="operator">=</span> <span class="number">2</span><span class="punctuation">)</span></span><br><span class="line">    <span class="punctuation">(</span>mean<span class="punctuation">(</span>x<span class="punctuation">)</span> <span class="operator">-</span> mu<span class="punctuation">)</span> <span class="operator">/</span> <span class="punctuation">(</span>sd<span class="punctuation">(</span>x<span class="punctuation">)</span> <span class="operator">/</span> <span class="built_in">sqrt</span><span class="punctuation">(</span>n<span class="punctuation">)</span><span class="punctuation">)</span></span><br><span class="line"><span class="punctuation">&#125;</span></span><br><span class="line">set.seed<span class="punctuation">(</span><span class="number">42</span><span class="punctuation">)</span></span><br><span class="line">sim.t<span class="punctuation">(</span><span class="number">10</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+<p><code>rnorm()</code> 的第三个参数是<strong>标准差</strong>，<code>sd()</code> 使用分母 n − 1 计算样本方差，再开平方。总体具有正态性且抽样独立时，上式服从自由度 n − 1 的 t 分布。同一段代码反复抽样会得到不同的样本和 t 值，固定随机种子可复现一次实验。</p>
+<section class="stats-card lesson-panel" data-statistics="sample" aria-label="正态总体随机抽样实验">
+<header class="lesson-panel-heading"><strong class="lesson-panel-title"><svg class="lesson-icon" aria-hidden="true" focusable="false"><use href="/img/site/lesson-lucide.svg#chart-no-axes-combined"></use></svg>正态总体随机抽样实验</strong></header>
+<div class="stats-chart"><img class="inline-img" src="/img/articles/statistics-ch3/normal.svg" alt="蓝色总体正态曲线，橙色圆点表示样本，橙色竖线表示样本均值" width="340" height="157" loading="lazy"><svg data-s="overlay" viewBox="0 0 340 157" aria-hidden="true"></svg></div>
+<small class="stats-note">蓝色曲线是总体密度，橙色圆点是样本，橙色竖线是样本均值。</small>
+<div class="stats-segments lesson-actions" role="group" aria-label="样本量 n"><span>样本量 n</span><button type="button" data-mode="10" aria-pressed="true">10</button><button type="button" data-mode="30" aria-pressed="false">30</button><button type="button" data-mode="100" aria-pressed="false">100</button></div>
+<div class="lesson-results"><div class="lesson-result" role="status"><small>样本均值</small><strong data-s="mean">—</strong></div><div class="lesson-result" role="status"><small>样本标准差</small><strong data-s="sd">—</strong></div><div class="lesson-result" role="status"><small>t 统计量</small><strong data-s="t">—</strong></div></div>
+<div class="lesson-actions"><button type="button" data-act="resample" class="lesson-primary"><svg class="lesson-icon" aria-hidden="true" focusable="false"><use href="/img/site/lesson-lucide.svg#shuffle"></use></svg>重新抽样</button></div>
+<small class="stats-note">浏览器生成模拟样本。示例中的 R 代码可在 RStudio 中运行。</small>
+</section>
+
+<h4 id="列表返回多个统计量"><a href="#列表返回多个统计量" class="headerlink" title="列表返回多个统计量"></a>列表返回多个统计量</h4><p>向量 <code>x &lt;- c(1, 2, 3)</code> 的均值为 2。每项平方得到 1、4、9，所以平方和是 14，平方积是 36。离差为 −1、0、1，平方和为 2，除以 n − 1 后样本方差为 1。</p>
+<figure class="highlight r" data-language="r"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line">Square <span class="operator">&lt;-</span> <span class="keyword">function</span><span class="punctuation">(</span>x<span class="punctuation">)</span> <span class="punctuation">&#123;</span></span><br><span class="line">    <span class="built_in">list</span><span class="punctuation">(</span></span><br><span class="line">        sum2 <span class="operator">=</span> <span class="built_in">sum</span><span class="punctuation">(</span>x<span class="operator">^</span><span class="number">2</span><span class="punctuation">)</span><span class="punctuation">,</span></span><br><span class="line">        prod2 <span class="operator">=</span> <span class="built_in">prod</span><span class="punctuation">(</span>x<span class="operator">^</span><span class="number">2</span><span class="punctuation">)</span><span class="punctuation">,</span></span><br><span class="line">        lxx <span class="operator">=</span> <span class="built_in">sum</span><span class="punctuation">(</span><span class="punctuation">(</span>x <span class="operator">-</span> mean<span class="punctuation">(</span>x<span class="punctuation">)</span><span class="punctuation">)</span><span class="operator">^</span><span class="number">2</span><span class="punctuation">)</span></span><br><span class="line">    <span class="punctuation">)</span></span><br><span class="line"><span class="punctuation">&#125;</span></span><br><span class="line">S <span class="operator">&lt;-</span> Square<span class="punctuation">(</span><span class="built_in">c</span><span class="punctuation">(</span><span class="number">1</span><span class="punctuation">,</span> <span class="number">2</span><span class="punctuation">,</span> <span class="number">3</span><span class="punctuation">)</span><span class="punctuation">)</span></span><br><span class="line">S<span class="operator">$</span>lxx <span class="comment"># 2</span></span><br></pre></td></tr></table></figure>
+
+<div class="stats-static"><ol class="stats-flow" role="list">
+<li><strong>输入向量</strong><span><code>c(1, 2, 3)</code></span></li>
+<li><strong>在函数中计算</strong><span><code>list(sum2, prod2, lxx)</code></span></li>
+<li><strong>用名称读取</strong><span><code>S$sum2</code>、<code>S$prod2</code>、<code>S$lxx</code></span></li>
+</ol><div class="stats-grid stats-static">
+<div class="stats-tile"><strong>14</strong><div>平方和 sum2</div></div>
+<div class="stats-tile"><strong>36</strong><div>平方积 prod2</div></div>
+<div class="stats-tile"><strong>2</strong><div>离均差平方和 lxx</div></div>
+</div></div>
+
+<h4 id="循环、分支和向量化"><a href="#循环、分支和向量化" class="headerlink" title="循环、分支和向量化"></a>循环、分支和向量化</h4><p><code>for (i in seq_along(x))</code> 依次访问每个下标，<code>seq_along(numeric(0))</code> 给出空下标，因此空向量时循环执行零次。用 <code>1:length(x)</code> 遇到空向量会生成 <code>c(1, 0)</code>。实际求和可以直接用 <code>sum(x)</code>，下面保留手写版以便跟踪累加器。</p>
+<figure class="highlight r" data-language="r"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line">x.sum <span class="operator">&lt;-</span> <span class="keyword">function</span><span class="punctuation">(</span>x<span class="punctuation">)</span> <span class="punctuation">&#123;</span></span><br><span class="line">    s <span class="operator">&lt;-</span> 0</span><br><span class="line">    <span class="keyword">for</span> <span class="punctuation">(</span>i <span class="keyword">in</span> <span class="built_in">seq_along</span><span class="punctuation">(</span>x<span class="punctuation">)</span><span class="punctuation">)</span> s <span class="operator">&lt;-</span> s <span class="operator">+</span> x<span class="punctuation">[</span>i<span class="punctuation">]</span></span><br><span class="line">    s</span><br><span class="line"><span class="punctuation">&#125;</span></span><br><span class="line">x.sum<span class="punctuation">(</span><span class="number">1</span><span class="operator">:</span><span class="number">5</span><span class="punctuation">)</span> <span class="comment"># 15</span></span><br></pre></td></tr></table></figure>
+
+<section class="stats-card" data-statistics="loop" aria-label="for 循环执行过程">
+<header class="stats-header"><strong>for 循环执行过程</strong></header>
+<div data-s="sequence" class="stats-sequence"></div>
+<div class="stats-grid"><div class="stats-result" role="status"><small>循环变量 i</small><strong data-s="index">—</strong></div><div class="stats-result" role="status"><small>执行语句</small><strong data-s="calculation">s = 0</strong></div><div class="stats-result" role="status"><small>累加器 s</small><strong data-s="sum">0</strong></div></div>
+<div class="stats-actions"><button type="button" data-act="reset">重置</button><button type="button" data-act="back">上一步</button><button type="button" data-act="next" class="stats-primary">下一步</button></div>
+</section>
+
+<p>循环也可以对多个样本量重复绘图。下四图沿用讲解中的形态示意，各图按自身的最大频数缩放。样本量增大后，经验分布通常更稳定，单次抽样的直方图仍可能不对称。</p>
+<figure class="highlight r" data-language="r"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">old <span class="operator">&lt;-</span> par<span class="punctuation">(</span>mfrow <span class="operator">=</span> <span class="built_in">c</span><span class="punctuation">(</span><span class="number">2</span><span class="punctuation">,</span> <span class="number">2</span><span class="punctuation">)</span><span class="punctuation">)</span></span><br><span class="line"><span class="keyword">for</span> <span class="punctuation">(</span>n <span class="keyword">in</span> <span class="built_in">c</span><span class="punctuation">(</span><span class="number">20</span><span class="punctuation">,</span> <span class="number">30</span><span class="punctuation">,</span> <span class="number">50</span><span class="punctuation">,</span> <span class="number">100</span><span class="punctuation">)</span><span class="punctuation">)</span> <span class="punctuation">&#123;</span></span><br><span class="line">    hist<span class="punctuation">(</span>rnorm<span class="punctuation">(</span>n<span class="punctuation">)</span><span class="punctuation">,</span> main <span class="operator">=</span> paste<span class="punctuation">(</span><span class="string">&quot;n =&quot;</span><span class="punctuation">,</span> n<span class="punctuation">)</span><span class="punctuation">)</span></span><br><span class="line"><span class="punctuation">&#125;</span></span><br><span class="line">par<span class="punctuation">(</span>old<span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+
+<div class="stats-grid stats-hist stats-static">
+<figure class="stats-tile"><figcaption>n = 20</figcaption><img class="inline-img" src="/img/articles/statistics-ch3/hist-20.svg" alt="样本量 20 的直方图示意" width="150" height="115" loading="lazy"></figure>
+<figure class="stats-tile"><figcaption>n = 30</figcaption><img class="inline-img" src="/img/articles/statistics-ch3/hist-30.svg" alt="样本量 30 的直方图示意" width="150" height="115" loading="lazy"></figure>
+<figure class="stats-tile"><figcaption>n = 50</figcaption><img class="inline-img" src="/img/articles/statistics-ch3/hist-50.svg" alt="样本量 50 的直方图示意" width="150" height="115" loading="lazy"></figure>
+<figure class="stats-tile"><figcaption>n = 100</figcaption><img class="inline-img" src="/img/articles/statistics-ch3/hist-100.svg" alt="样本量 100 的直方图示意" width="150" height="115" loading="lazy"></figure>
+</div>
+
+<p><code>if/else</code> 需要一个确定的逻辑值，用来选择一段程序。单个数求绝对值时，先判断 <code>x &lt; 0</code>，为真就取 <code>-x</code>，为假就保留原值。<br><img src="/img/articles/statistics-ch3/if-flow.svg" alt="if&#x2F;else 判断单一条件并输出绝对值"></p>
+<p><code>ifelse(test, yes, no)</code> 按逻辑向量的各位置选择对应结果，<code>test</code> 中的 <code>NA</code> 会给出缺失结果。带有多个元素的向量若要传给 <code>if</code>，可先用 <code>any()</code> 或 <code>all()</code> 汇总成一个条件，再决定如何处理缺失。</p>
+<figure class="highlight r" data-language="r"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">x <span class="operator">&lt;-</span> <span class="built_in">c</span><span class="punctuation">(</span><span class="operator">-</span><span class="number">3</span><span class="punctuation">,</span> <span class="operator">-</span><span class="number">1</span><span class="punctuation">,</span> <span class="number">0</span><span class="punctuation">,</span> <span class="number">2</span><span class="punctuation">,</span> <span class="number">5</span><span class="punctuation">)</span></span><br><span class="line">ifelse<span class="punctuation">(</span>x <span class="operator">&lt;</span> <span class="number">0</span><span class="punctuation">,</span> <span class="operator">-</span>x<span class="punctuation">,</span> x<span class="punctuation">)</span>             <span class="comment"># 3 1 0 2 5</span></span><br><span class="line"><span class="keyword">if</span> <span class="punctuation">(</span><span class="built_in">any</span><span class="punctuation">(</span>x <span class="operator">&lt;</span> <span class="number">0</span><span class="punctuation">,</span> na.rm <span class="operator">=</span> <span class="literal">TRUE</span><span class="punctuation">)</span><span class="punctuation">)</span> <span class="punctuation">&#123;</span>  <span class="comment"># 至少有一个已观测元素为负</span></span><br><span class="line">    message<span class="punctuation">(</span><span class="string">&quot;有负数&quot;</span><span class="punctuation">)</span></span><br><span class="line"><span class="punctuation">&#125;</span></span><br></pre></td></tr></table></figure>
+
+<section class="stats-card" data-statistics="vector" aria-label="向量化条件判断">
+<header class="stats-header"><strong>向量化条件判断</strong></header>
+<div class="stats-segments" role="group" aria-label="选择向量运算"><button type="button" data-mode="abs" aria-pressed="true">计算绝对值</button><button type="button" data-mode="pass" aria-pressed="false">判断成绩及格</button></div>
+<div class="stats-code"><code data-s="code">ifelse(x &lt; 0, -x, x)</code></div>
+<div data-s="table"></div>
+<small class="stats-note">每个位置使用自己的逻辑值选择结果。</small>
+</section>
+
+<h3 id="3-2-数据选择"><a href="#3-2-数据选择" class="headerlink" title="3.2 数据选择"></a>3.2 数据选择</h3><h4 id="先查看维度和头尾"><a href="#先查看维度和头尾" class="headerlink" title="先查看维度和头尾"></a>先查看维度和头尾</h4><p><code>dim(UG)</code> 返回行数和列数，<code>nrow()</code>、<code>ncol()</code> 分别取其中一项，<code>names()</code> 列出变量名。<code>head(UG)</code> 和 <code>tail(UG)</code> 默认各取 6 行。正数是取几行；负数是去掉另一端的几行。因此 <code>head(UG, -3)</code> 保留除最后 3 行以外的观测，<code>tail(UG, -3)</code> 保留除最前 3 行以外的观测。</p>
+<section class="stats-card" data-statistics="head" aria-label="head 与 tail 的工作原理">
+<header class="stats-header"><strong>head 与 tail 的工作原理</strong></header>
+<div class="stats-segments" role="group" aria-label="选择头尾"><button type="button" data-mode="head" aria-pressed="true">head()</button><button type="button" data-mode="tail" aria-pressed="false">tail()</button></div>
+<label class="stats-control"><span>参数 n<output data-s="n-out">3</output></span><input type="range" data-field="n" min="1" max="7" step="1" value="3"></label>
+<label class="stats-check"><input type="checkbox" data-field="minus"> 使用负数参数</label>
+<div class="stats-code"><code data-s="code">head(UG, 3)</code></div>
+<div data-s="rows" class="stats-sequence"></div>
+<small class="stats-note">这里用 8 行数据演示，蓝色标出返回的行。</small>
+</section>
+
+<h4 id="下标法-·-逗号前是行，逗号后是列"><a href="#下标法-·-逗号前是行，逗号后是列" class="headerlink" title="下标法 · 逗号前是行，逗号后是列"></a>下标法 · 逗号前是行，逗号后是列</h4><p><img src="/img/articles/statistics-ch3/row-column.svg" alt="UG 行列方括号与选观测、选变量的对应关系"></p>
+<p><code>UG[行, 列]</code> 的两个维度可独立指定。正下标保留对应项，负下标剔除，留空等于保留该维度的全部。列还能用名字指定。同一个维度里，除 <code>0</code> 外不能混用正负下标。</p>
+<table>
+<thead>
+<tr>
+<th>写法</th>
+<th>得到什么</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>UG[1:6, ]</code></td>
+<td>前 6 条观测，保留全部列</td>
+</tr>
+<tr>
+<td><code>UG[c(1, 6, 20), ]</code></td>
+<td>指定的第 1、6、20 行</td>
+</tr>
+<tr>
+<td><code>UG[, 7:8]</code></td>
+<td>两列，保留所有行</td>
+</tr>
+<tr>
+<td><code>UG[1:3, c(&quot;height&quot;, &quot;weight&quot;)]</code></td>
+<td>前三人的身高与体重</td>
+</tr>
+<tr>
+<td><code>UG[-1, -1]</code></td>
+<td>同时剔除第 1 行和第 1 列</td>
+</tr>
+<tr>
+<td><code>UG[, &quot;height&quot;, drop = FALSE]</code></td>
+<td>只取身高列，返回数据框</td>
+</tr>
+</tbody></table>
+<section class="stats-card" data-statistics="index" aria-label="数据框下标操作模拟器">
+<header class="stats-header"><strong>数据框下标操作模拟器</strong></header>
+<div class="stats-segments" role="group" aria-label="下标模式"><button type="button" data-mode="include" aria-pressed="true">正下标 · 保留</button><button type="button" data-mode="exclude" aria-pressed="false">负下标 · 剔除</button></div>
+<small class="stats-note">点击左侧行号或顶部列名。</small>
+<div data-s="source"></div>
+<div class="stats-code"><code data-s="code">UG_demo[c(1,2,3), c(2,3), drop = FALSE]</code></div>
+<div class="stats-result" role="status"><small>返回结果</small><strong data-s="count">3 行 × 2 列</strong></div>
+<div data-s="target"></div>
+<div class="stats-actions"><button type="button" data-act="reset">恢复初始选择</button></div>
+</section>
+
+<h4 id="条件法-·-从两个判断得到一列-TRUE-FALSE"><a href="#条件法-·-从两个判断得到一列-TRUE-FALSE" class="headerlink" title="条件法 · 从两个判断得到一列 TRUE&#x2F;FALSE"></a>条件法 · 从两个判断得到一列 TRUE&#x2F;FALSE</h4><p>以「性别为男且体重超过 80」为例，先对 <code>sex</code> 和 <code>weight</code> 分别比较，再用 <code>&amp;</code> 对同一行的两项结果做逻辑与，最后把逻辑向量放入逗号前。</p>
+<figure class="highlight r" data-language="r"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">male <span class="operator">&lt;-</span> UG<span class="operator">$</span>sex <span class="operator">==</span> <span class="string">&quot;男&quot;</span></span><br><span class="line">heavy <span class="operator">&lt;-</span> UG<span class="operator">$</span>weight <span class="operator">&gt;</span> <span class="number">80</span></span><br><span class="line">keep <span class="operator">&lt;-</span> male <span class="operator">&amp;</span> heavy</span><br><span class="line">UG<span class="punctuation">[</span><span class="operator">!</span><span class="built_in">is.na</span><span class="punctuation">(</span>keep<span class="punctuation">)</span> <span class="operator">&amp;</span> keep<span class="punctuation">,</span> <span class="punctuation">]</span></span><br></pre></td></tr></table></figure>
+<p><code>==</code> 是比较相等，<code>&lt;-</code> 是赋值。<code>&amp;</code>、<code>|</code> 按位置执行与、或，<code>!</code> 取反。<code>&amp;&amp;</code>、<code>||</code> 用于单个条件的短路判断。比如已知 <code>FALSE &amp; NA</code> 为 <code>FALSE</code>，而 <code>TRUE &amp; NA</code> 的结果仍是 <code>NA</code>，直接用含有 <code>NA</code> 的逻辑向量索引，可能出现未知行。</p>
+<section class="stats-card" data-statistics="filter" aria-label="逻辑筛选器">
+<header class="stats-header"><strong>逻辑筛选器</strong></header>
+<div class="stats-segments" role="group" aria-label="性别条件"><button type="button" data-mode="男" aria-pressed="true">男</button><button type="button" data-mode="女" aria-pressed="false">女</button></div>
+<label class="stats-control"><span>体重阈值 / kg<output data-s="weight-out">80</output></span><input type="range" data-field="weight" min="60" max="95" step="1" value="80"></label>
+<div class="stats-segments" role="group" aria-label="逻辑运算"><button type="button" data-mode="&amp;" aria-pressed="true">&amp; 并且</button><button type="button" data-mode="|" aria-pressed="false">| 或者</button></div>
+<div class="stats-code"><code data-s="code">UG[UG$sex == &quot;男&quot; &amp; UG$weight &gt; 80, ]</code></div>
+<div data-s="truth"></div>
+<div class="stats-result" role="status"><small>筛选结果</small><strong data-s="count">—</strong></div>
+<div data-s="result"></div>
+</section>
+
+<h4 id="subset-同时取行与列"><a href="#subset-同时取行与列" class="headerlink" title="subset() 同时取行与列"></a>subset() 同时取行与列</h4><figure class="highlight r" data-language="r"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">subset<span class="punctuation">(</span>UG<span class="punctuation">,</span> sex <span class="operator">==</span> <span class="string">&quot;男&quot;</span> <span class="operator">&amp;</span> weight <span class="operator">&gt;</span> <span class="number">80</span><span class="punctuation">,</span></span><br><span class="line">       select <span class="operator">=</span> <span class="built_in">c</span><span class="punctuation">(</span>sex<span class="punctuation">,</span> height<span class="punctuation">,</span> weight<span class="punctuation">)</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+
+<div class="stats-grid stats-static">
+<div class="stats-tile"><small>来源</small><strong>第一个参数</strong><div>指定数据框 <code>UG</code>。</div></div>
+<div class="stats-tile"><small>筛行</small><strong>行条件</strong><div>留下符合条件的观测。</div></div>
+<div class="stats-tile"><small>选列</small><strong>select</strong><div>只保留需要的列。</div></div>
+</div>
+
+<p>筛选条件在数据框的语境中求值，常常不用重复写 <code>UG$</code>。<code>subset()</code> 会把条件结果中的缺失值当作不符合条件。它适合在交互分析中书写清晰的表达式，编程时也可以显式构造布尔向量并使用 <code>[行, 列]</code>。用 SQL 类比时，行条件相当于 <code>WHERE</code>，<code>select</code> 相当于查询列。</p>
+<h4 id="记号法、绑定法与-with"><a href="#记号法、绑定法与-with" class="headerlink" title="记号法、绑定法与 with()"></a>记号法、绑定法与 with()</h4><p><code>UG$height</code> 直接得到列对象。<code>attach(UG)</code> 可让后续命令仅用 <code>height</code> 就查找变量，<code>detach(UG)</code> 用来解除绑定。搜索路径可能出现同名对象，而且原表更新后应核对已绑定的数据。<code>with(UG, mean(height, na.rm = TRUE))</code> 将语境限在当次表达式，适合临时计算。</p>
+<div class="stats-grid stats-static">
+<div class="stats-tile"><small>搜索路径</small><strong>attach(UG)</strong><div>把数据加入后续可查找的搜索路径，用完 <code>detach(UG)</code>。</div></div>
+<div class="stats-tile"><small>临时求值</small><strong>with(UG, …)</strong><div>在本次表达式的临时环境中使用列名。</div></div>
+</div>
+
+<h4 id="为什么-d-2-和-d-2-结果不同"><a href="#为什么-d-2-和-d-2-结果不同" class="headerlink" title="为什么 d[2] 和 d[, 2] 结果不同"></a>为什么 d[2] 和 d[, 2] 结果不同</h4><p>数据框也是一个按列组织的列表。<code>d[2]</code> 取出一个列容器，返回单列数据框；<code>d[[2]]</code> 取出容器内部的列对象。<code>d[, 2]</code> 按行列取子集，只剩一列时默认降维。<code>d$sex</code> 直接按名称取列。保留单列数据框可以写 <code>d[2]</code> 或 <code>d[, 2, drop = FALSE]</code>，一整行 <code>d[2, ]</code> 通常仍是数据框。 <a target="_blank" rel="noopener" href="https://stat.ethz.ch/R-manual/R-devel/library/base/html/Extract.data.frame.html">R 数据框索引文档</a></p>
+<section class="stats-card" data-statistics="brackets" aria-label="下标语法与返回类型辨析">
+<header class="stats-header"><strong>下标语法与返回类型辨析</strong></header>
+<div class="stats-segments" role="group" aria-label="选择下标写法"><button type="button" data-mode="row" aria-pressed="false">d[2, ]</button><button type="button" data-mode="colvec" aria-pressed="true">d[, 2]</button><button type="button" data-mode="one" aria-pressed="false">d[2]</button><button type="button" data-mode="double" aria-pressed="false">d[[2]]</button><button type="button" data-mode="dollar" aria-pressed="false">d$sex</button><button type="button" data-mode="nodrop" aria-pressed="false">d[, 2, drop = FALSE]</button></div>
+<div class="stats-result" role="status"><small>返回对象类型</small><strong data-s="type">向量</strong></div>
+<div data-s="result"></div>
+<small class="stats-note"><code>d</code> 的第二列是 <code>sex</code>。</small>
+</section>
+
+<h3 id="3-3-数据转换"><a href="#3-3-数据转换" class="headerlink" title="3.3 数据转换"></a>3.3 数据转换</h3><h4 id="修改列名与创建变量"><a href="#修改列名与创建变量" class="headerlink" title="修改列名与创建变量"></a>修改列名与创建变量</h4><p><code>names(UG)</code> 取出列名。替换某个位置，例如 <code>names(UG)[3] &lt;- &quot;gender&quot;</code>，只改变名字。给整组列命名时，先确认新名字的数量与列数一致。</p>
+<figure class="highlight r" data-language="r"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">old_names <span class="operator">&lt;-</span> <span class="built_in">names</span><span class="punctuation">(</span>UG<span class="punctuation">)</span></span><br><span class="line"><span class="built_in">names</span><span class="punctuation">(</span>UG<span class="punctuation">)</span> <span class="operator">&lt;-</span> paste0<span class="punctuation">(</span><span class="string">&quot;x&quot;</span><span class="punctuation">,</span> <span class="built_in">seq_along</span><span class="punctuation">(</span>UG<span class="punctuation">)</span><span class="punctuation">)</span></span><br><span class="line"><span class="built_in">names</span><span class="punctuation">(</span>UG<span class="punctuation">)</span> <span class="operator">&lt;-</span> old_names</span><br></pre></td></tr></table></figure>
+<p>用示例公式 GPA &#x3D; score &#x2F; 10 − 5 计算一个新变量。<code>GPA &lt;- UG$score / 10 - 5</code> 创建独立向量，<code>UG$GPA &lt;- …</code> 给原表新增一列。<code>transform()</code> 返回一张新表，写成 <code>UG &lt;- transform(UG, GPA = score / 10 - 5)</code> 才将结果保存回 <code>UG</code>。这种公式仅用于练习变量创建。</p>
+<section class="stats-card" data-statistics="create" aria-label="创建变量的三种写法">
+<header class="stats-header"><strong>创建变量的三种写法</strong></header>
+<div class="stats-segments" role="group" aria-label="创建方式"><button type="button" data-mode="independent" aria-pressed="true">独立对象</button><button type="button" data-mode="dollar" aria-pressed="false">用 $ 增加列</button><button type="button" data-mode="transform" aria-pressed="false">transform()</button></div>
+<div class="stats-code"><code data-s="code">GPA &lt;- UG$score / 10 - 5</code></div>
+<div data-s="result"></div>
+<div class="stats-result" role="status"><small>对象变化</small><strong data-s="summary">—</strong></div>
+</section>
+
+<h4 id="类型转换与日期"><a href="#类型转换与日期" class="headerlink" title="类型转换与日期"></a>类型转换与日期</h4><table>
+<thead>
+<tr>
+<th>函数</th>
+<th>例子</th>
+<th>结果与注意点</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>as.numeric()</code></td>
+<td><code>as.numeric(&quot;85.9&quot;)</code></td>
+<td>数值 85.9，不能解释为数值的字符串通常得到 <code>NA</code> 并有警告</td>
+</tr>
+<tr>
+<td><code>as.integer()</code></td>
+<td><code>as.integer(-85.9)</code></td>
+<td>−85，朝 0 截断</td>
+</tr>
+<tr>
+<td><code>as.character()</code></td>
+<td><code>as.character(85)</code></td>
+<td>字符串 <code>&quot;85&quot;</code></td>
+</tr>
+<tr>
+<td><code>as.logical()</code></td>
+<td><code>as.logical(1)</code>、<code>as.logical(&quot;1&quot;)</code></td>
+<td>前者 <code>TRUE</code>，后者 <code>NA</code></td>
+</tr>
+<tr>
+<td><code>as.Date()</code></td>
+<td><code>as.Date(&quot;2012-09-01&quot;)</code></td>
+<td>日期对象，解析格式不同时可指定 <code>format</code></td>
+</tr>
+<tr>
+<td><code>as.factor()</code></td>
+<td><code>as.factor(c(&quot;低&quot;, &quot;高&quot;))</code></td>
+<td>带水平的分类变量</td>
+</tr>
+</tbody></table>
+<p>因子的底层存储是水平编号。若水平是数字字符串，想恢复显示值，可写 <code>as.numeric(as.character(f))</code>，直接 <code>as.numeric(f)</code> 得到的是编号。</p>
+<section class="stats-card" data-statistics="convert" aria-label="类型转换模拟器">
+<header class="stats-header"><strong>类型转换模拟器</strong></header>
+<div class="stats-grid"><label class="stats-control"><span>输入字符型数据</span><input type="text" data-field="raw" value="85.9"></label><label class="stats-control"><span>转换函数</span><select data-field="type"><option value="numeric">as.numeric() 数值</option><option value="integer">as.integer() 整数</option><option value="character">as.character() 字符</option><option value="logical">as.logical() 逻辑</option></select></label></div>
+<div class="stats-code"><code data-s="code">as.numeric(&quot;85.9&quot;)</code></div>
+<div class="stats-result" role="status"><small>转换结果</small><strong data-s="result">85.9</strong></div>
+<small class="stats-note">此处模拟常见字符串。R 的特殊数值和编码细节可通过实际运行核对。</small>
+</section>
+
+<p>出生日期转为 <code>Date</code> 后，相减得到时间差。将天数除以 365 后取整，只适合估算年龄。精确周岁要先减年份，再看参考日的月日是否早于当年生日。入学日为 2012-09-01 时，还没过当年生日的学生需要减一岁。</p>
+<figure class="highlight r" data-language="r"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">birth <span class="operator">&lt;-</span> as.Date<span class="punctuation">(</span>UG<span class="operator">$</span>birth<span class="punctuation">)</span></span><br><span class="line">entry <span class="operator">&lt;-</span> as.Date<span class="punctuation">(</span><span class="string">&quot;2012-09-01&quot;</span><span class="punctuation">)</span></span><br><span class="line">years <span class="operator">&lt;-</span> <span class="built_in">as.integer</span><span class="punctuation">(</span>format<span class="punctuation">(</span>entry<span class="punctuation">,</span> <span class="string">&quot;%Y&quot;</span><span class="punctuation">)</span><span class="punctuation">)</span> <span class="operator">-</span> <span class="built_in">as.integer</span><span class="punctuation">(</span>format<span class="punctuation">(</span>birth<span class="punctuation">,</span> <span class="string">&quot;%Y&quot;</span><span class="punctuation">)</span><span class="punctuation">)</span></span><br><span class="line">UG<span class="operator">$</span>age <span class="operator">&lt;-</span> years <span class="operator">-</span> <span class="built_in">as.integer</span><span class="punctuation">(</span>format<span class="punctuation">(</span>entry<span class="punctuation">,</span> <span class="string">&quot;%m-%d&quot;</span><span class="punctuation">)</span> <span class="operator">&lt;</span> format<span class="punctuation">(</span>birth<span class="punctuation">,</span> <span class="string">&quot;%m-%d&quot;</span><span class="punctuation">)</span><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+<h4 id="cut-·-连续数值如何分段"><a href="#cut-·-连续数值如何分段" class="headerlink" title="cut() · 连续数值如何分段"></a>cut() · 连续数值如何分段</h4><p>家庭收入若按 x ≤ 5、5 &lt; x ≤ 50、x &gt; 50 分成低、中、高三组，可以手工写三个互斥条件，也可以把分界和标签交给 <code>cut()</code>。默认 <code>right = TRUE</code> 按左开右闭分组，因此 5 在低档、50 在中档。</p>
+<figure class="highlight r" data-language="r"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">UG<span class="operator">$</span>income_c <span class="operator">&lt;-</span> cut<span class="punctuation">(</span></span><br><span class="line">    UG<span class="operator">$</span>income<span class="punctuation">,</span> breaks <span class="operator">=</span> <span class="built_in">c</span><span class="punctuation">(</span><span class="operator">-</span><span class="literal">Inf</span><span class="punctuation">,</span> <span class="number">5</span><span class="punctuation">,</span> <span class="number">50</span><span class="punctuation">,</span> <span class="literal">Inf</span><span class="punctuation">)</span><span class="punctuation">,</span></span><br><span class="line">    labels <span class="operator">=</span> <span class="built_in">c</span><span class="punctuation">(</span><span class="string">&quot;低收入&quot;</span><span class="punctuation">,</span> <span class="string">&quot;中等收入&quot;</span><span class="punctuation">,</span> <span class="string">&quot;高收入&quot;</span><span class="punctuation">)</span><span class="punctuation">,</span></span><br><span class="line">    right <span class="operator">=</span> <span class="literal">TRUE</span><span class="punctuation">,</span> ordered_result <span class="operator">=</span> <span class="literal">TRUE</span></span><br><span class="line"><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+<p>手工赋值时可先建一个字符型缺失列，再据 <code>which(UG$income &lt;= 5)</code> 等条件替换，缺失的输入维持缺失。<code>breaks</code> 为分界点，<code>labels</code> 的长度应该比显式分界点少 1，超出边界的值记为 <code>NA</code>。用有限下界 0 时，若想让 0 进入右闭区间，要设置 <code>include.lowest = TRUE</code>。</p>
+<section class="stats-card" data-statistics="income" aria-label="cut() 连续变量离散化">
+<header class="stats-header"><strong>cut() 连续变量离散化</strong></header>
+<label class="stats-control"><span>家庭收入<output data-s="amount-out">16.6</output></span><input type="range" data-field="amount" min="0" max="100" step="0.1" value="16.6"></label>
+<div class="stats-chart"><img class="inline-img" src="/img/articles/statistics-ch3/income-scale.svg" alt="低、中、高收入的分界线" width="340" height="122" loading="lazy"><svg data-s="overlay" viewBox="0 0 340 122" aria-hidden="true"></svg></div>
+<div class="stats-result" role="status"><small>分组结果</small><strong data-s="result">中等收入</strong></div>
+<div class="stats-actions"><button type="button" data-act="5">5</button><button type="button" data-act="5.1">5.1</button><button type="button" data-act="50">50</button><button type="button" data-act="50.1">50.1</button></div>
+</section>
+
+<p><strong>边界题。</strong> 按常见规则，60 分进入及格组，90 分进入优秀组，用 <code>right = FALSE</code> 形成左闭右开的区间。<code>include.lowest = TRUE</code> 在左闭模式下同时纳入最右端的 100。若改成默认右闭，60 落在前一个区间，90 也落在前一个区间。多写一个 59 会增加一个窄区间。</p>
+<figure class="highlight r" data-language="r"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">UG<span class="operator">$</span>score_c <span class="operator">&lt;-</span> cut<span class="punctuation">(</span></span><br><span class="line">    UG<span class="operator">$</span>score<span class="punctuation">,</span> breaks <span class="operator">=</span> <span class="built_in">c</span><span class="punctuation">(</span><span class="number">0</span><span class="punctuation">,</span> <span class="number">60</span><span class="punctuation">,</span> <span class="number">70</span><span class="punctuation">,</span> <span class="number">80</span><span class="punctuation">,</span> <span class="number">90</span><span class="punctuation">,</span> <span class="number">100</span><span class="punctuation">)</span><span class="punctuation">,</span></span><br><span class="line">    labels <span class="operator">=</span> <span class="built_in">c</span><span class="punctuation">(</span><span class="string">&quot;不及格&quot;</span><span class="punctuation">,</span> <span class="string">&quot;及格&quot;</span><span class="punctuation">,</span> <span class="string">&quot;中等&quot;</span><span class="punctuation">,</span> <span class="string">&quot;良好&quot;</span><span class="punctuation">,</span> <span class="string">&quot;优秀&quot;</span><span class="punctuation">)</span><span class="punctuation">,</span></span><br><span class="line">    right <span class="operator">=</span> <span class="literal">FALSE</span><span class="punctuation">,</span> include.lowest <span class="operator">=</span> <span class="literal">TRUE</span></span><br><span class="line"><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+<p>分段便于计算组内频数和比例。保留原来的数值列，之后仍能计算原始均值和分位数。 <a target="_blank" rel="noopener" href="https://stat.ethz.ch/R-manual/R-devel/library/base/html/cut.html">R cut 文档</a></p>
+<section class="stats-card" data-statistics="grade" aria-label="区间开闭对分组的影响">
+<header class="stats-header"><strong>区间开闭对分组的影响</strong></header>
+<div class="stats-segments" role="group" aria-label="区间开闭"><button type="button" data-mode="left" aria-pressed="true">左闭 [a,b)</button><button type="button" data-mode="right" aria-pressed="false">右闭 (a,b]</button></div>
+<label class="stats-control"><span>考试成绩<output data-s="score-out">60</output></span><input type="range" data-field="score" min="0" max="100" step="1" value="60"></label>
+<div class="stats-chart"><img class="inline-img" src="/img/articles/statistics-ch3/grade-scale.svg" alt="分数分界线 0、60、70、80、90、100" width="340" height="115" loading="lazy"><svg data-s="overlay" viewBox="0 0 340 115" aria-hidden="true"></svg></div>
+<div class="stats-code"><code data-s="code">cut(score, breaks = c(0,60,70,80,90,100), right = FALSE, include.lowest = TRUE)</code></div>
+<div class="stats-result" role="status"><small>所属区间</small><strong data-s="result">[60, 70) · 及格</strong></div>
+</section>
+
+<h3 id="3-4-数据整理"><a href="#3-4-数据整理" class="headerlink" title="3.4 数据整理"></a>3.4 数据整理</h3><h4 id="order-返回下标，sort-返回值"><a href="#order-返回下标，sort-返回值" class="headerlink" title="order() 返回下标，sort() 返回值"></a>order() 返回下标，sort() 返回值</h4><p>对 <code>x &lt;- c(80, 60, 95, 70)</code>，<code>sort(x)</code> 得到 <code>60, 70, 80, 95</code>，<code>order(x)</code> 得到 <code>2, 4, 1, 3</code>。把排序下标放到数据框的行位置，同一条记录的其他列会随整行一起移动。</p>
+<figure class="highlight r" data-language="r"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">UG<span class="punctuation">[</span>order<span class="punctuation">(</span>UG<span class="operator">$</span>income<span class="punctuation">)</span><span class="punctuation">,</span> <span class="punctuation">]</span></span><br><span class="line">UG<span class="punctuation">[</span>order<span class="punctuation">(</span>UG<span class="operator">$</span>income<span class="punctuation">,</span> decreasing <span class="operator">=</span> <span class="literal">TRUE</span><span class="punctuation">)</span><span class="punctuation">,</span> <span class="punctuation">]</span></span><br><span class="line">UG<span class="punctuation">[</span>order<span class="punctuation">(</span>UG<span class="operator">$</span>sex<span class="punctuation">,</span> <span class="operator">-</span>UG<span class="operator">$</span>income<span class="punctuation">)</span><span class="punctuation">,</span> <span class="punctuation">]</span></span><br></pre></td></tr></table></figure>
+<p>最后一行先按性别排序，在性别相同时按收入降序。排序默认把缺失值放到最后，可用 <code>na.last</code> 控制。<code>order()</code> 返回排列，若要保存排序后的数据框需要显式赋值。</p>
+<section class="stats-card" data-statistics="order" aria-label="order() 排序过程">
+<header class="stats-header"><strong>order() 排序过程</strong></header>
+<div class="stats-segments" role="group" aria-label="排序方向"><button type="button" data-mode="asc" aria-pressed="true">升序</button><button type="button" data-mode="desc" aria-pressed="false">降序</button></div>
+<small class="stats-note">原始向量 x</small>
+<div data-s="original" class="stats-sequence"></div>
+<div class="stats-chart"><img class="inline-img" data-s="image" src="/img/articles/statistics-ch3/order-asc.svg" alt="原位置与新位置之间的连线" width="340" height="72" loading="lazy"></div>
+<div data-s="sorted" class="stats-sequence"></div>
+<div class="stats-code"><code data-s="code">x[c(2, 4, 1, 3)]</code></div>
+<div data-s="table"></div>
+</section>
+
+<h4 id="merge、cbind、rbind-的三个问题"><a href="#merge、cbind、rbind-的三个问题" class="headerlink" title="merge、cbind、rbind 的三个问题"></a>merge、cbind、rbind 的三个问题</h4><div class="stats-grid stats-static">
+<div class="stats-tile"><strong>merge()</strong><div><img class="inline-img" src="/img/articles/statistics-ch3/merge-key.svg" alt="按键连接" width="100" height="100" loading="lazy">按共同键匹配。</div></div>
+<div class="stats-tile"><strong>cbind()</strong><div><img class="inline-img" src="/img/articles/statistics-ch3/cbind-columns.svg" alt="并排列" width="100" height="100" loading="lazy">按行的位置接列。</div></div>
+<div class="stats-tile"><strong>rbind()</strong><div><img class="inline-img" src="/img/articles/statistics-ch3/rbind-rows.svg" alt="上下叠行" width="100" height="100" loading="lazy">按列结构接行。</div></div>
+</div>
+
+<table>
+<thead>
+<tr>
+<th>想做什么</th>
+<th>函数</th>
+<th>要先核对</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>给同一个学生匹配另一张表的成绩</td>
+<td><code>merge(A, B, by = &quot;id&quot;)</code></td>
+<td>键名、类型、重复值、连接方向</td>
+</tr>
+<tr>
+<td>给已经对齐的记录增加新列</td>
+<td><code>cbind(A, B)</code></td>
+<td>两张表的每一行是否对应同一个对象</td>
+</tr>
+<tr>
+<td>把两个班的记录上下叠起来</td>
+<td><code>rbind(A, B)</code></td>
+<td>列名与列类型是否兼容</td>
+</tr>
+</tbody></table>
+<p><code>merge()</code> 根据键重新匹配，所以 B 的顺序打乱后仍会找到对应学生。<code>cbind()</code> 直接按行位置拼接，即使两张表行数相同，顺序错了也会把成绩贴给别人。<code>rbind()</code> 对普通数据框按列名匹配，列的书写顺序可以不同，字段含义和类型仍需兼容。</p>
+<section class="stats-card" data-statistics="merge" aria-label="数据合并实验室">
+<header class="stats-header"><strong>数据合并实验室</strong></header>
+<div class="stats-segments" role="group" aria-label="合并方式"><button type="button" data-mode="merge" aria-pressed="true">merge()</button><button type="button" data-mode="cbind" aria-pressed="false">cbind()</button><button type="button" data-mode="rbind" aria-pressed="false">rbind()</button></div>
+<label class="stats-check"><input type="checkbox" data-field="shuffle" checked> 打乱第二张表</label>
+<div class="stats-grid"><div><strong>表 A</strong><div data-s="left"></div></div><div><strong>表 B</strong><div data-s="right"></div></div></div>
+<svg class="stats-matches" data-s="lines" viewBox="0 0 340 95" aria-hidden="true"></svg>
+<div class="stats-code"><code data-s="code">merge(A, B, by = &quot;id&quot;)</code></div>
+<div data-s="result"></div>
+<small class="stats-note"><span data-s="note"></span></small>
+</section>
+
+<h4 id="merge-的内、左、右、全连接"><a href="#merge-的内、左、右、全连接" class="headerlink" title="merge 的内、左、右、全连接"></a>merge 的内、左、右、全连接</h4><p>默认只保留两表都匹配的键。<code>all.x = TRUE</code> 保留左表所有键，<code>all.y = TRUE</code> 保留右表所有键，<code>all = TRUE</code> 保留两边键的并集。找不到另一侧记录时，对应字段填 <code>NA</code>。默认结果按连接键排序；若键重复，每一对匹配都可能产生一行。实际合并后要核对行数和重复键。 <a target="_blank" rel="noopener" href="https://stat.ethz.ch/R-manual/R-devel/library/base/html/merge.html">R merge 文档</a></p>
+<section class="stats-card" data-statistics="join" aria-label="merge() 的四种连接方式">
+<header class="stats-header"><strong>merge() 的四种连接方式</strong></header>
+<div class="stats-segments" role="group" aria-label="连接方式"><button type="button" data-mode="inner" aria-pressed="true">内连接</button><button type="button" data-mode="left" aria-pressed="false">左连接</button><button type="button" data-mode="right" aria-pressed="false">右连接</button><button type="button" data-mode="full" aria-pressed="false">全连接</button></div>
+<div class="stats-chart"><img class="inline-img" data-s="image" src="/img/articles/statistics-ch3/join-inner.svg" alt="内连接保留重叠键" width="340" height="145" loading="lazy"></div>
+<div class="stats-code"><code data-s="code">merge(A, B, by = &quot;id&quot;)</code></div>
+<div data-s="result"></div>
+<small class="stats-note">表 A 的键是 S1、S2、S3，表 B 的键是 S2、S3、S4。</small>
+</section>
+
+<h4 id="NA-·-先识别，再决定如何处理"><a href="#NA-·-先识别，再决定如何处理" class="headerlink" title="NA · 先识别，再决定如何处理"></a>NA · 先识别，再决定如何处理</h4><p><code>NA</code> 表示未知。<code>is.na(x)</code> 返回逻辑向量，<code>sum(is.na(x))</code> 统计缺失数，<code>colSums(is.na(UG))</code> 逐列检查。<code>x == NA</code> 本身会产生未知比较结果。<code>NULL</code> 常用于表示没有对象，<code>&quot;&quot;</code> 是字符值，0 是已知数值。</p>
+<figure class="highlight r" data-language="r"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">x <span class="operator">&lt;-</span> <span class="built_in">c</span><span class="punctuation">(</span><span class="number">80</span><span class="punctuation">,</span> <span class="literal">NA</span><span class="punctuation">,</span> <span class="number">90</span><span class="punctuation">,</span> <span class="number">60</span><span class="punctuation">)</span></span><br><span class="line"><span class="built_in">is.na</span><span class="punctuation">(</span>x<span class="punctuation">)</span>                 <span class="comment"># FALSE TRUE FALSE FALSE</span></span><br><span class="line"><span class="built_in">sum</span><span class="punctuation">(</span><span class="built_in">is.na</span><span class="punctuation">(</span>x<span class="punctuation">)</span><span class="punctuation">)</span>            <span class="comment"># 1</span></span><br><span class="line">mean<span class="punctuation">(</span>x<span class="punctuation">,</span> na.rm <span class="operator">=</span> <span class="literal">TRUE</span><span class="punctuation">)</span>    <span class="comment"># 76.66667</span></span><br></pre></td></tr></table></figure>
+<table>
+<thead>
+<tr>
+<th>做法</th>
+<th>改变什么</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>na.omit(UG)</code></td>
+<td>删除任一列含缺失值的观测</td>
+</tr>
+<tr>
+<td><code>mean(UG$score, na.rm = TRUE)</code></td>
+<td>计算均值时忽略成绩列缺失，无需删除原表</td>
+</tr>
+<tr>
+<td>按列均值或中位数填补</td>
+<td>保留行数，替换未知值，可能压低变异</td>
+</tr>
+<tr>
+<td>增加缺失指示列</td>
+<td>保留原值，显式记录原本是否缺失</td>
+</tr>
+</tbody></table>
+<p>六行示例中，S2 收入缺失，S4 体重缺失。删除含缺失的两行后剩 4 行。按可用值计算，收入填补值为 23.62，体重填补值为 75.2。删除还是填补应结合缺失原因和分析目标。可先比较缺失行和完整行是否集中在某些组。</p>
+<section class="stats-card" data-statistics="missing" aria-label="缺失值处理实验室">
+<header class="stats-header"><strong>缺失值处理实验室</strong></header>
+<div class="stats-segments" role="group" aria-label="处理缺失值"><button type="button" data-mode="original" aria-pressed="true">原始数据</button><button type="button" data-mode="detect" aria-pressed="false">is.na() 识别</button><button type="button" data-mode="omit" aria-pressed="false">na.omit() 删除</button><button type="button" data-mode="fill" aria-pressed="false">均值填补</button><button type="button" data-mode="flag" aria-pressed="false">增加缺失标记</button></div>
+<div data-s="table"></div>
+<div class="stats-grid"><div class="stats-result" role="status"><small>保留观测数</small><strong data-s="rows">6 / 6</strong></div><div class="stats-result" role="status"><small>剩余原始字段缺失值</small><strong data-s="na">2</strong></div></div>
+<div class="stats-code"><code data-s="code">UG_demo</code></div>
+<small class="stats-note">演示只使用六条记录。填补均值会随样本变化。</small>
+</section>
+
+<h3 id="综合编程练习"><a href="#综合编程练习" class="headerlink" title="综合编程练习"></a>综合编程练习</h3><p>这组题依次练习下标、条件、选列、排序和创建变量。第一题用逗号分开行与列，第三题把「或者」写成 <code>|</code>，第四题让排序下标带着整行移动，第五题按比例逐项计算总评。</p>
+<figure class="highlight r" data-language="r"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line">d <span class="operator">&lt;-</span> data.frame<span class="punctuation">(</span></span><br><span class="line">    id <span class="operator">=</span> paste0<span class="punctuation">(</span><span class="string">&quot;S&quot;</span><span class="punctuation">,</span> <span class="number">1</span><span class="operator">:</span><span class="number">6</span><span class="punctuation">)</span><span class="punctuation">,</span></span><br><span class="line">    sex <span class="operator">=</span> <span class="built_in">c</span><span class="punctuation">(</span><span class="string">&quot;M&quot;</span><span class="punctuation">,</span> <span class="string">&quot;F&quot;</span><span class="punctuation">,</span> <span class="string">&quot;M&quot;</span><span class="punctuation">,</span> <span class="string">&quot;F&quot;</span><span class="punctuation">,</span> <span class="string">&quot;F&quot;</span><span class="punctuation">,</span> <span class="string">&quot;M&quot;</span><span class="punctuation">)</span><span class="punctuation">,</span></span><br><span class="line">    daily <span class="operator">=</span> <span class="built_in">c</span><span class="punctuation">(</span><span class="number">88</span><span class="punctuation">,</span> <span class="number">92</span><span class="punctuation">,</span> <span class="number">76</span><span class="punctuation">,</span> <span class="number">96</span><span class="punctuation">,</span> <span class="number">82</span><span class="punctuation">,</span> <span class="number">90</span><span class="punctuation">)</span><span class="punctuation">,</span></span><br><span class="line">    exam <span class="operator">=</span> <span class="built_in">c</span><span class="punctuation">(</span><span class="number">85</span><span class="punctuation">,</span> <span class="number">91</span><span class="punctuation">,</span> <span class="number">72</span><span class="punctuation">,</span> <span class="number">95</span><span class="punctuation">,</span> <span class="number">68</span><span class="punctuation">,</span> <span class="number">89</span><span class="punctuation">)</span></span><br><span class="line"><span class="punctuation">)</span></span><br></pre></td></tr></table></figure>
+
+<section class="stats-card" data-statistics="practice" aria-label="综合编程挑战">
+<header class="stats-header"><strong>综合编程挑战</strong></header>
+<p class="stats-progress" data-s="counter" role="status">第 1 / 5 题</p><strong data-s="prompt"></strong>
+<label class="stats-control"><span>写下你的 R 代码</span><textarea data-field="answer" rows="4" spellcheck="false" placeholder="# 在这里编写 R 代码"></textarea></label>
+<div class="stats-actions"><button type="button" data-act="back">上一题</button><button type="button" data-act="hint">显示提示</button><button type="button" data-act="answer">查看参考答案</button><button type="button" data-act="next" class="stats-primary">下一题</button></div>
+<p data-s="hint" hidden></p><div data-s="solution" hidden><div class="stats-code"><code data-s="code"></code></div><div data-s="table"></div></div>
+<small class="stats-note">可在面板中记录思路并核对参考答案，执行代码请使用 RStudio。</small>
+</section>
+
+<h3 id="章节自测-1"><a href="#章节自测-1" class="headerlink" title="章节自测"></a>章节自测</h3><section class="stats-card" data-statistics="quiz" aria-label="第 3 章 · 数据处理专项检测">
+<header class="stats-header"><strong>第 3 章 · 数据处理专项检测</strong></header>
+<small class="stats-note">24 道题 · 满分 36 分 · 单选 1 分，多选 2 分</small>
+<div class="stats-grid"><div class="stats-result" role="status"><small>答题进度</small><strong data-s="progress">0 / 24</strong></div><div class="stats-result" role="status"><small>正确题数</small><strong data-s="correct">0</strong></div><div class="stats-result" role="status"><small>当前得分</small><strong data-s="score">0 / 36</strong></div></div>
+<progress data-s="meter" max="24" value="0" aria-label="答题进度"></progress>
+<div data-s="question"></div>
+<div data-s="summary"></div>
+<small class="stats-note">保留原题顺序与计分口径。题目措辞有歧义时，在解析里说明。</small>
+</section>
+
+<h3 id="本章速记"><a href="#本章速记" class="headerlink" title="本章速记"></a>本章速记</h3><table>
+<thead>
+<tr>
+<th>碰到的问题</th>
+<th>优先检查</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>文件读不到，函数找不到</td>
+<td><code>getwd()</code>、相对路径、是否已 <code>library()</code></td>
+</tr>
+<tr>
+<td>取出一列后无法用数据框语法</td>
+<td>区分 <code>d[2]</code>、<code>d[, 2]</code>、<code>d[[2]]</code>，需要时写 <code>drop = FALSE</code></td>
+</tr>
+<tr>
+<td>多条件筛选错行</td>
+<td><code>==</code> 与 <code>&lt;-</code>，<code>&amp;</code> 与 <code>|</code>，逐行处理 <code>NA</code></td>
+</tr>
+<tr>
+<td>转换后出现奇怪值</td>
+<td>原列是不是因子，字符串是否能解析</td>
+</tr>
+<tr>
+<td>60 分进入前一组</td>
+<td><code>cut()</code> 的 <code>right</code> 与 <code>include.lowest</code></td>
+</tr>
+<tr>
+<td>排序后姓名成绩错位</td>
+<td>用 <code>order()</code> 的结果排列整行</td>
+</tr>
+<tr>
+<td>合并后多了几行或成绩错位</td>
+<td>检查键重复，确认用的是键匹配还是位置拼接</td>
+</tr>
+<tr>
+<td>均值没算出来，样本数减少</td>
+<td>分清 <code>na.rm = TRUE</code> 的计算范围和 <code>na.omit()</code> 的删行范围</td>
+</tr>
+</tbody></table>
+<div class="stats-grid stats-static">
+<div class="stats-tile"><strong>先看返回结构</strong><div>行列下标、单列是否降维、逻辑筛选。</div></div>
+<div class="stats-tile"><strong>再看边界与类型</strong><div>cut 的区间开闭、字符串与因子转换。</div></div>
+<div class="stats-tile"><strong>最后看合并与缺失值</strong><div>键、位置、列结构，以及时机与影响。</div></div>
+</div>
+
+<p><a target="_blank" rel="noopener" href="https://chatgpt.com/s/t_6b110551db2c8191a1f5091013c24893">第三章原讲解与图示</a></p>
+
     </div>
 
     
@@ -814,8 +1290,8 @@
 
           <div class="post-nav">
             <div class="post-nav-item">
-                <a href="/2026/11/26/%E5%8C%BA%E5%9D%97%E9%93%BE/%E5%8C%BA%E5%9D%97%E9%93%BE%E4%B8%93%E4%B8%9A%E5%89%8D%E6%B2%BF/" rel="prev" title="区块链专业前沿">
-                  <i class="fa fa-angle-left"></i> 区块链专业前沿
+                <a href="/2026/11/27/%E5%85%B6%E4%BB%96/Linux%E7%BC%96%E7%A8%8B%E5%8F%8A%E5%BA%94%E7%94%A8/" rel="prev" title="Linux编程及应用">
+                  <i class="fa fa-angle-left"></i> Linux编程及应用
                 </a>
             </div>
             <div class="post-nav-item">

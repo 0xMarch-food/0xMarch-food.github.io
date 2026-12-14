@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="200" height="200" font-family="system-ui,sans-serif">
+<title>merge 按键匹配</title>
+<style>:root{color:#262c38}@media(prefers-color-scheme:dark){:root{color:#ebeef6}}</style>
+<rect x="4" y="10" width="14" height="20" fill="#d69e3566" stroke="#d69e35">
+</rect>
+<rect x="18" y="10" width="20" height="20" fill="#3978c633" stroke="#3978c6">
+</rect>
+<rect x="62" y="10" width="14" height="20" fill="#d69e3566" stroke="#d69e35">
+</rect>
+<rect x="76" y="10" width="20" height="20" fill="#16877933" stroke="#168779">
+</rect>
+<path d="M38 20 L62 70" stroke="#d69e35" stroke-width="1.2" fill="none">
+</path>
+<rect x="4" y="35" width="14" height="20" fill="#d69e3566" stroke="#d69e35">
+</rect>
+<rect x="18" y="35" width="20" height="20" fill="#3978c633" stroke="#3978c6">
+</rect>
+<rect x="62" y="35" width="14" height="20" fill="#d69e3566" stroke="#d69e35">
+</rect>
+<rect x="76" y="35" width="20" height="20" fill="#16877933" stroke="#168779">
+</rect>
+<path d="M38 45 L62 45" stroke="#d69e35" stroke-width="1.2" fill="none">
+</path>
+<rect x="4" y="60" width="14" height="20" fill="#d69e3566" stroke="#d69e35">
+</rect>
+<rect x="18" y="60" width="20" height="20" fill="#3978c633" stroke="#3978c6">
+</rect>
+<rect x="62" y="60" width="14" height="20" fill="#d69e3566" stroke="#d69e35">
+</rect>
+<rect x="76" y="60" width="20" height="20" fill="#16877933" stroke="#168779">
+</rect>
+<path d="M38 70 L62 20" stroke="#d69e35" stroke-width="1.2" fill="none">
+</path>
+</svg>

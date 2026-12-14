@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 115" width="300" height="230" font-family="system-ui,sans-serif">
+<title>样本量 50 的直方图示意</title>
+<style>:root{color:#262c38}@media(prefers-color-scheme:dark){:root{color:#ebeef6}}</style>
+<path d="M18 5 V94 H145" fill="none" stroke="currentColor" stroke-opacity=".5">
+</path>
+<rect x="19" y="87.84615384615384" width="13.777777777777779" height="6.153846153846154" fill="#5488c8" fill-opacity=".25" stroke="#5488c8" stroke-width=".8">
+</rect>
+<rect x="32.77777777777778" y="81.6923076923077" width="13.777777777777779" height="12.307692307692308" fill="#5488c8" fill-opacity=".25" stroke="#5488c8" stroke-width=".8">
+</rect>
+<rect x="46.55555555555556" y="69.38461538461539" width="13.777777777777779" height="24.615384615384617" fill="#5488c8" fill-opacity=".25" stroke="#5488c8" stroke-width=".8">
+</rect>
+<rect x="60.333333333333336" y="44.76923076923077" width="13.777777777777779" height="49.23076923076923" fill="#5488c8" fill-opacity=".25" stroke="#5488c8" stroke-width=".8">
+</rect>
+<rect x="74.11111111111111" y="14" width="13.777777777777779" height="80" fill="#5488c8" fill-opacity=".25" stroke="#5488c8" stroke-width=".8">
+</rect>
+<rect x="87.88888888888889" y="38.61538461538461" width="13.777777777777779" height="55.38461538461539" fill="#5488c8" fill-opacity=".25" stroke="#5488c8" stroke-width=".8">
+</rect>
+<rect x="101.66666666666667" y="69.38461538461539" width="13.777777777777779" height="24.615384615384617" fill="#5488c8" fill-opacity=".25" stroke="#5488c8" stroke-width=".8">
+</rect>
+<rect x="115.44444444444444" y="50.92307692307693" width="13.777777777777779" height="43.07692307692307" fill="#5488c8" fill-opacity=".25" stroke="#5488c8" stroke-width=".8">
+</rect>
+<rect x="129.22222222222223" y="81.6923076923077" width="13.777777777777779" height="12.307692307692308" fill="#5488c8" fill-opacity=".25" stroke="#5488c8" stroke-width=".8">
+</rect>
+<text x="80" y="108" text-anchor="middle" font-size="10" fill="currentColor">样本取值</text>
+</svg>

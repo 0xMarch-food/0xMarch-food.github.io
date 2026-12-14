@@ -1,0 +1,1320 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#222" media="(prefers-color-scheme: dark)"><meta name="generator" content="Hexo 7.3.0">
+
+  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/img/site/favicon.ico">
+  <link rel="icon" type="image/png" sizes="16x16" href="/img/site/favicon.ico">
+  <link rel="mask-icon" href="/images/logo.svg" color="#222">
+
+<link rel="stylesheet" href="/css/main.css">
+
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha256-VHqXKFhhMxcpubYf9xiWdCiojEbY9NexQ4jh8AxbvcM=" crossorigin="anonymous">
+
+<script class="next-config" data-name="main" type="application/json">{"hostname":"0xmarch-food.github.io","root":"/","images":"/images","scheme":"Gemini","darkmode":true,"version":"8.24.0","exturl":false,"sidebar":{"position":"left","width_expanded":320,"width_dual_column":240,"display":"post","padding":18,"offset":12},"hljswrap":true,"codeblock":{"theme":{"light":"atom-one-light","dark":"stackoverflow-dark"},"prism":{"light":"prism","dark":"prism-dark"},"copy_button":{"enable":false,"style":null},"fold":{"enable":false,"height":500},"language":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"stickytabs":false,"motion":{"enable":false,"async":false,"duration":200,"transition":{"menu_item":"fadeInDown","post_block":"fadeIn","post_header":"fadeInDown","post_body":"fadeInDown","coll_header":"fadeInLeft","sidebar":"fadeInUp"}},"i18n":{"placeholder":"搜索...","empty":"没有找到任何搜索结果：${query}","hits_time":"找到 ${hits} 个搜索结果（用时 ${time} 毫秒）","hits":"找到 ${hits} 个搜索结果"},"path":"/search.json","localsearch":{"enable":true,"top_n_per_article":1,"unescape":false,"preload":false}}</script><script src="/js/config.js" defer></script>
+
+    <meta name="description" content="Linux 系统介绍和安装概述Linux 是一种开源的类 UNIX 操作系统。  我们平时使用的 Windows、macOS 和 Linux 都属于操作系统。  操作系统是应用程序与计算机硬件之间的桥梁，负责管理 CPU、内存、磁盘、网络等资源，并向应用程序提供统一的接口。Linux 的主要特点是开源、可定制、适用硬件范围广、开发工具丰富。对于区块链开发而言，Linux 同样具有很高的实用价值，例">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Linux编程及应用">
+<meta property="og:url" content="https://0xmarch-food.github.io/2026/11/27/%E5%85%B6%E4%BB%96/Linux%E7%BC%96%E7%A8%8B%E5%8F%8A%E5%BA%94%E7%94%A8/index.html">
+<meta property="og:site_name" content="March">
+<meta property="og:description" content="Linux 系统介绍和安装概述Linux 是一种开源的类 UNIX 操作系统。  我们平时使用的 Windows、macOS 和 Linux 都属于操作系统。  操作系统是应用程序与计算机硬件之间的桥梁，负责管理 CPU、内存、磁盘、网络等资源，并向应用程序提供统一的接口。Linux 的主要特点是开源、可定制、适用硬件范围广、开发工具丰富。对于区块链开发而言，Linux 同样具有很高的实用价值，例">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/download.svg">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/download%202.svg">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/download%203.svg">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/Pasted%20image%2020261127084250.png">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/Pasted%20image%2020261127084557.png">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/download%204.svg">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/download%206.svg">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/download%207.svg">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/download%209.svg">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/Pasted%20image%2020261127090752.png">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/download%2010.svg">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/Pasted%20image%2020261207155504.png">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/download%2015.svg">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/Pasted%20image%2020261207161644.png">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/articles/linux-ch2/ls-attributes.png">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/download%2016.svg">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/Pasted%20image%2020261207163117.png">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/download%2017.svg">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/Pasted%20image%2020261207170112.png">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/Pasted%20image%2020261207170947.png">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/Pasted%20image%2020261207170301.png">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/Pasted%20image%2020261207171608.png">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/articles/linux-ch2/chmod-example.png">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/articles/linux-ch2/glob-examples.png">
+<meta property="og:image" content="https://0xmarch-food.github.io/img/articles/linux-ch2/tar-example.png">
+<meta property="article:published_time" content="2026-11-27T00:27:00.247Z">
+<meta property="article:modified_time" content="2026-12-08T13:17:20.246Z">
+<meta property="article:author" content="March">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://0xmarch-food.github.io/img/download.svg">
+
+
+<link rel="canonical" href="https://0xmarch-food.github.io/2026/11/27/%E5%85%B6%E4%BB%96/Linux%E7%BC%96%E7%A8%8B%E5%8F%8A%E5%BA%94%E7%94%A8/">
+
+
+<script class="next-config" data-name="page" type="application/json">{"sidebar":"","isHome":false,"isPost":true,"lang":"zh-CN","comments":true,"permalink":"https://0xmarch-food.github.io/2026/11/27/%E5%85%B6%E4%BB%96/Linux%E7%BC%96%E7%A8%8B%E5%8F%8A%E5%BA%94%E7%94%A8/","path":"2026/11/27/其他/Linux编程及应用/","title":"Linux编程及应用"}</script>
+
+<script class="next-config" data-name="calendar" type="application/json">""</script>
+<title>Linux编程及应用 | March</title>
+  
+
+
+
+
+
+
+
+
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js" integrity="sha256-XL2inqUJaslATFnHdJOi9GfQ60on8Wx1C2H8DYiN1xY=" crossorigin="anonymous" defer></script>
+<script src="/js/utils.js" defer></script><script src="/js/sidebar.js" defer></script><script src="/js/next-boot.js" defer></script>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/hexo-generator-searchdb/1.5.0/search.js" integrity="sha256-xFC6PJ82SL9b3WkGjFavNiA9gm5z6UBxWPiu4CYjptg=" crossorigin="anonymous" defer></script>
+<script src="/js/third-party/search/local-search.js" defer></script>
+
+
+
+
+
+
+
+  
+
+
+
+
+<link rel="stylesheet" href="/css/article-image-resize.css">
+<script src="/js/article-image-resize.js" defer></script>
+<link rel="stylesheet" href="/css/article-code.css">
+<script src="/js/article-code.js" defer></script>
+
+
+
+
+
+<link rel="stylesheet" href="/css/linux-lesson.css">
+<script src="/js/linux-lesson.js" defer></script>
+
+
+<link rel="stylesheet" href="/css/lesson-panel.css">
+
+<style>
+  .main-inner.post .post-body[itemprop="articleBody"] {
+    font-size: 0.9375rem;
+  }
+
+  .sidebar .post-toc .nav > .nav-item > .nav-child {
+    height: auto;
+    opacity: 1;
+    overflow: visible;
+    visibility: visible;
+    transition: none;
+  }
+</style>
+
+  <noscript>
+    <link rel="stylesheet" href="/css/noscript.css">
+  </noscript>
+</head>
+
+<body itemscope itemtype="http://schema.org/WebPage">
+  <div class="headband"></div>
+
+  <main class="main">
+    <div class="column">
+      <header class="header" itemscope itemtype="http://schema.org/WPHeader"><div class="site-brand-container">
+  <div class="site-nav-toggle">
+    <div class="toggle" aria-label="切换导航栏" role="button">
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+        <span class="toggle-line"></span>
+    </div>
+  </div>
+
+  <div class="site-meta">
+
+    <a href="/" class="brand" rel="start">
+      <i class="logo-line"></i>
+      <p class="site-title">March</p>
+      <i class="logo-line"></i>
+    </a>
+      <p class="site-subtitle" itemprop="description">流水不争先，争的是滔滔不绝。</p>
+  </div>
+
+  <div class="site-nav-right">
+    <div class="toggle popup-trigger" aria-label="搜索" role="button">
+        <i class="fa fa-search fa-fw fa-lg"></i>
+    </div>
+  </div>
+</div>
+
+
+
+<nav class="site-nav">
+  <ul class="main-menu menu"><li class="menu-item menu-item-home"><a href="/" rel="section"><i class="fa fa-home fa-fw"></i>首页</a></li><li class="menu-item menu-item-about"><a href="/about/" rel="section"><i class="fa fa-user fa-fw"></i>关于</a></li><li class="menu-item menu-item-tags"><a href="/tags/" rel="section"><i class="fa fa-tags fa-fw"></i>标签<span class="badge">47</span></a></li><li class="menu-item menu-item-categories"><a href="/categories/" rel="section"><i class="fa fa-th fa-fw"></i>分类<span class="badge">5</span></a></li><li class="menu-item menu-item-archives"><a href="/archives/" rel="section"><i class="fa fa-archive fa-fw"></i>归档<span class="badge">31</span></a></li><li class="menu-item menu-item-友链"><a href="/link/" rel="section"><i class="fa fa-link fa-fw"></i>友链</a></li>
+      <li class="menu-item menu-item-search">
+        <a role="button" class="popup-trigger"><i class="fa fa-search fa-fw"></i>搜索
+        </a>
+      </li>
+  </ul>
+</nav>
+
+
+
+  <div class="search-pop-overlay">
+    <div class="popup search-popup">
+      <div class="search-header">
+        <span class="search-icon">
+          <i class="fa fa-search"></i>
+        </span>
+        <div class="search-input-container">
+          <input autocomplete="off" autocapitalize="off" maxlength="80"
+                placeholder="搜索..." spellcheck="false"
+                type="search" class="search-input">
+        </div>
+        <span class="popup-btn-close" role="button">
+          <i class="fa fa-times-circle"></i>
+        </span>
+      </div>
+      <div class="search-result-container">
+        <div class="search-result-icon">
+          <i class="fa fa-spinner fa-pulse fa-5x"></i>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</header>
+        
+  
+  <aside class="sidebar">
+
+    <div class="sidebar-inner sidebar-nav-active sidebar-toc-active">
+      <ul class="sidebar-nav">
+        <li class="sidebar-nav-toc">
+          文章目录
+        </li>
+        <li class="sidebar-nav-overview">
+          站点概览
+        </li>
+      </ul>
+
+      <div class="sidebar-panel-container">
+        <!--noindex-->
+        <div class="post-toc-wrap sidebar-panel">
+            <div class="post-toc animated"><ol class="nav"><li class="nav-item nav-level-2"><a class="nav-link" href="#Linux-%E7%B3%BB%E7%BB%9F%E4%BB%8B%E7%BB%8D%E5%92%8C%E5%AE%89%E8%A3%85"><span class="nav-number">1.</span> <span class="nav-text">Linux 系统介绍和安装</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%A6%82%E8%BF%B0"><span class="nav-number">1.1.</span> <span class="nav-text">概述</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%9B%9B%E5%A4%A7%E7%BB%84%E6%88%90%E9%83%A8%E5%88%86"><span class="nav-number">1.2.</span> <span class="nav-text">四大组成部分</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#UNIX"><span class="nav-number">1.3.</span> <span class="nav-text">UNIX</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#WSL%E3%80%81%E8%99%9A%E6%8B%9F%E6%9C%BA%E5%92%8C%E5%8F%8C%E7%B3%BB%E7%BB%9F"><span class="nav-number">1.4.</span> <span class="nav-text">WSL、虚拟机和双系统</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E7%B3%BB%E7%BB%9F%E7%9B%AE%E5%BD%95%E7%BB%93%E6%9E%84"><span class="nav-number">1.5.</span> <span class="nav-text">系统目录结构</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#Linux-%E7%B3%BB%E7%BB%9F%E6%96%87%E4%BB%B6%E6%93%8D%E4%BD%9C"><span class="nav-number">2.</span> <span class="nav-text">Linux 系统文件操作</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#%E8%AF%BB%E6%87%82%E4%B8%80%E6%9D%A1-Linux-%E5%91%BD%E4%BB%A4"><span class="nav-number">2.1.</span> <span class="nav-text">读懂一条 Linux 命令</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E8%B7%AF%E5%BE%84%E4%B8%8E%E7%9B%AE%E5%BD%95%E6%93%8D%E4%BD%9C"><span class="nav-number">2.2.</span> <span class="nav-text">路径与目录操作</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%96%87%E4%BB%B6%E7%B1%BB%E5%9E%8B%E4%B8%8E%E6%96%87%E4%BB%B6%E5%B1%9E%E6%80%A7"><span class="nav-number">2.3.</span> <span class="nav-text">文件类型与文件属性</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Linux-%E6%96%87%E4%BB%B6%E5%9F%BA%E6%9C%AC%E6%93%8D%E4%BD%9C"><span class="nav-number">2.4.</span> <span class="nav-text">Linux 文件基本操作</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#cp%EF%BC%9A%E5%A4%8D%E5%88%B6"><span class="nav-number">2.4.1.</span> <span class="nav-text">cp：复制</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#mv%EF%BC%9A%E7%A7%BB%E5%8A%A8%E4%B8%8E%E9%87%8D%E5%91%BD%E5%90%8D"><span class="nav-number">2.4.2.</span> <span class="nav-text">mv：移动与重命名</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#rm%EF%BC%9A%E5%88%A0%E9%99%A4%E6%96%87%E4%BB%B6%E6%88%96%E7%9B%AE%E5%BD%95"><span class="nav-number">2.4.3.</span> <span class="nav-text">rm：删除文件或目录</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#ln%EF%BC%9A%E7%A1%AC%E9%93%BE%E6%8E%A5%E4%B8%8E%E8%BD%AF%E9%93%BE%E6%8E%A5"><span class="nav-number">2.4.4.</span> <span class="nav-text">ln：硬链接与软链接</span></a></li></ol></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E6%96%87%E4%BB%B6%E5%86%85%E5%AE%B9%E6%9F%A5%E7%9C%8B%E5%91%BD%E4%BB%A4"><span class="nav-number">2.5.</span> <span class="nav-text">文件内容查看命令</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%88%9B%E5%BB%BA%E4%B8%8E%E7%BC%96%E8%BE%91%E6%96%87%E4%BB%B6"><span class="nav-number">2.6.</span> <span class="nav-text">创建与编辑文件</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Linux-%E6%96%87%E4%BB%B6%E6%9D%83%E9%99%90%E7%AE%A1%E7%90%86"><span class="nav-number">2.7.</span> <span class="nav-text">Linux 文件权限管理</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E4%B8%83%E3%80%81%E9%80%9A%E9%85%8D%E7%AC%A6%E3%80%81%E6%89%93%E5%8C%85%E5%92%8C%E5%8E%8B%E7%BC%A9"><span class="nav-number">2.8.</span> <span class="nav-text">七、通配符、打包和压缩</span></a><ol class="nav-child"><li class="nav-item nav-level-4"><a class="nav-link" href="#Shell-%E5%9C%A8%E6%89%A7%E8%A1%8C%E5%91%BD%E4%BB%A4%E5%89%8D%E5%85%88%E5%B1%95%E5%BC%80%E9%80%9A%E9%85%8D%E7%AC%A6"><span class="nav-number">2.8.1.</span> <span class="nav-text">Shell 在执行命令前先展开通配符</span></a></li><li class="nav-item nav-level-4"><a class="nav-link" href="#tar-%E5%85%88%E5%BD%92%E6%A1%A3%EF%BC%8C%E5%86%8D%E6%8C%89%E9%9C%80%E8%A6%81%E5%8E%8B%E7%BC%A9"><span class="nav-number">2.8.2.</span> <span class="nav-text">tar 先归档，再按需要压缩</span></a></li></ol></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E5%85%AB%E3%80%81%E8%A1%A5%E5%85%85%EF%BC%9A%E9%87%8D%E5%AE%9A%E5%90%91%E5%92%8C%E7%AE%A1%E9%81%93"><span class="nav-number">2.9.</span> <span class="nav-text">八、补充：重定向和管道</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#%E4%B9%9D%E3%80%81%E6%9C%AC%E7%AB%A0%E8%87%AA%E6%B5%8B"><span class="nav-number">2.10.</span> <span class="nav-text">九、本章自测</span></a></li></ol></li></ol></div>
+        </div>
+        <!--/noindex-->
+
+        <div class="site-overview-wrap sidebar-panel">
+          <div class="site-author animated" itemprop="author" itemscope itemtype="http://schema.org/Person">
+    <img class="site-author-image" itemprop="image" alt="March"
+      src="/img/site/avatar.jpg">
+  <p class="site-author-name" itemprop="name">March</p>
+  <div class="site-description" itemprop="description">March 的学习笔记，记录区块链、前后端开发和 AI 实践。</div>
+</div>
+<div class="site-state-wrap animated">
+  <nav class="site-state">
+      <div class="site-state-item site-state-posts">
+        <a href="/archives/">
+          <span class="site-state-item-count">31</span>
+          <span class="site-state-item-name">日志</span>
+        </a>
+      </div>
+      <div class="site-state-item site-state-categories">
+          <a href="/categories/">
+        <span class="site-state-item-count">5</span>
+        <span class="site-state-item-name">分类</span></a>
+      </div>
+      <div class="site-state-item site-state-tags">
+          <a href="/tags/">
+        <span class="site-state-item-count">47</span>
+        <span class="site-state-item-name">标签</span></a>
+      </div>
+  </nav>
+</div>
+  <div class="links-of-author animated">
+      <span class="links-of-author-item">
+        <a href="https://github.com/0xMarch-food" title="GitHub → https:&#x2F;&#x2F;github.com&#x2F;0xMarch-food" rel="noopener me" target="_blank"><i class="fab fa-github fa-fw"></i>GitHub</a>
+      </span>
+  </div>
+
+        </div>
+      </div>
+    </div>
+
+    
+  </aside>
+
+
+    </div>
+
+    <div class="main-inner post posts-expand">
+
+
+  
+
+
+<div class="post-block">
+  
+  
+
+  <article itemscope itemtype="http://schema.org/Article" class="post-content" lang="zh-CN">
+    <link itemprop="mainEntityOfPage" href="https://0xmarch-food.github.io/2026/11/27/%E5%85%B6%E4%BB%96/Linux%E7%BC%96%E7%A8%8B%E5%8F%8A%E5%BA%94%E7%94%A8/">
+
+    <span hidden itemprop="author" itemscope itemtype="http://schema.org/Person">
+      <meta itemprop="image" content="/img/site/avatar.jpg">
+      <meta itemprop="name" content="March">
+    </span>
+
+    <span hidden itemprop="publisher" itemscope itemtype="http://schema.org/Organization">
+      <meta itemprop="name" content="March">
+      <meta itemprop="description" content="March 的学习笔记，记录区块链、前后端开发和 AI 实践。">
+    </span>
+
+    <span hidden itemprop="post" itemscope itemtype="http://schema.org/CreativeWork">
+      <meta itemprop="name" content="Linux编程及应用 | March">
+      <meta itemprop="description" content="">
+    </span>
+      <header class="post-header">
+        <h1 class="post-title" itemprop="name headline">
+          Linux编程及应用
+        </h1>
+
+        <div class="post-meta-container">
+          <div class="post-meta">
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar"></i>
+      </span>
+      <span class="post-meta-item-text">发表于</span>
+
+      <time title="创建时间：2026-11-27 08:27:00" itemprop="dateCreated datePublished" datetime="2026-11-27T08:27:00+08:00">2026-11-27</time>
+    </span>
+    <span class="post-meta-item">
+      <span class="post-meta-item-icon">
+        <i class="far fa-calendar-check"></i>
+      </span>
+      <span class="post-meta-item-text">更新于</span>
+      <time title="修改时间：2026-12-08 21:17:20" itemprop="dateModified" datetime="2026-12-08T21:17:20+08:00">2026-12-08</time>
+    </span>
+
+  
+</div>
+
+        </div>
+      </header>
+
+    
+    
+    
+    <div class="post-body" itemprop="articleBody"><h2 id="Linux-系统介绍和安装"><a href="#Linux-系统介绍和安装" class="headerlink" title="Linux 系统介绍和安装"></a>Linux 系统介绍和安装</h2><h3 id="概述"><a href="#概述" class="headerlink" title="概述"></a>概述</h3><p>Linux 是一种开源的类 UNIX 操作系统。</p>
+<blockquote>
+<p>我们平时使用的 Windows、macOS 和 Linux 都属于操作系统。</p>
+</blockquote>
+<p>操作系统是应用程序与计算机硬件之间的桥梁，负责管理 CPU、内存、磁盘、网络等资源，并向应用程序提供统一的接口。<br>Linux 的主要特点是<strong>开源、可定制、适用硬件范围广、开发工具丰富</strong>。对于区块链开发而言，Linux 同样具有很高的实用价值，例如<strong>部署区块链节点、运行 Docker 容器、部署后端服务、配置开发环境</strong>等。</p>
+<p><img src="/img/download.svg" alt="应用、操作系统与硬件的关系"></p>
+<blockquote>
+<p>例如，你编写了一个 C 语言程序，需要读取硬盘上的文件。程序不需要直接控制硬盘硬件，而是通过操作系统提供的接口完成读取操作。</p>
+</blockquote>
+<h3 id="四大组成部分"><a href="#四大组成部分" class="headerlink" title="四大组成部分"></a>四大组成部分</h3><table>
+<thead>
+<tr>
+<th>组成部分</th>
+<th>中文名称</th>
+<th>主要作用</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Kernel</td>
+<td>内核</td>
+<td>管理硬件和系统资源</td>
+</tr>
+<tr>
+<td>File System</td>
+<td>文件系统</td>
+<td>组织、存储和管理文件</td>
+</tr>
+<tr>
+<td>Shell</td>
+<td>命令解释器</td>
+<td>解释并执行用户输入的命令</td>
+</tr>
+<tr>
+<td>User Space</td>
+<td>用户空间</td>
+<td>普通应用程序运行的环境</td>
+</tr>
+</tbody></table>
+<p><img src="/img/download%202.svg" alt="Linux 系统的四个组成部分"><br>假设你在 Linux 终端中输入：</p>
+<figure class="highlight bash" data-language="bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">cat</span> hello.txt</span><br></pre></td></tr></table></figure>
+<p>这条命令的作用是查看 <code>hello.txt</code> 文件的内容。</p>
+<ol>
+<li><strong>Shell 接收命令</strong><br> 解析用户输入的 <code>cat hello.txt</code>，启动相应程序。</li>
+<li><strong>用户空间中的 cat 程序运行</strong><br> 向操作系统提出打开、读取文件的请求。</li>
+<li><strong>Kernel 处理请求</strong><br> 检查文件访问权限，调用文件系统相关功能。</li>
+<li><strong>File System 定位文件数据</strong><br> 通过文件系统找到对应数据，必要时从磁盘读取。</li>
+<li><strong>返回执行结果</strong><br> cat 程序将文件内容输出到终端。</li>
+</ol>
+<p><strong>Linux 内核</strong>是操作系统的核心代码，主要负责进程调度、内存管理、文件系统、设备驱动、网络通信等底层功能。但仅有一个内核，并不能构成我们日常使用的完整开发环境。<br><strong>发行版</strong>是将Linux内核、系统工具、软件包、安装程序、管理工具等组合起来形成的一套可安装、可使用的系统。<br><img src="/img/download%203.svg" alt="Linux 内核与发行版"><br><strong>Ubuntu</strong> 适合初学者、开发人员，也广泛用于服务器。<br><strong>Fedora</strong> 注重较新技术和软件，具有完整的桌面开发环境。<br><strong>RHEL</strong> Red Hat Enterprise Linux，主要面向企业和服务器。<br><strong>CentOS</strong> 历史上广泛应用于服务器领域。<br><strong>中标麒麟（NeoKylin）</strong> 国产 Linux 操作系统发行版。</p>
+<blockquote>
+<p><strong>思考：Ubuntu 和 Linux 是什么关系？</strong><br>Linux严格意义上指内核，Ubuntu是基于Linux内核构建的操作系统发行版。因此，安装Ubuntu就是在安装一种完整的Linux系统。</p>
+</blockquote>
+<p><strong>Linux 内核版本号</strong> 以 Linux 4.6.4 为例：<br><img src="/img/Pasted%20image%2020261127084250.png" alt="Linux 内核版本号示例"><br>其中，次版本号为<strong>偶数代表稳定版、奇数代表开发版</strong>，是早期 Linux 内核采用的版本命名规则，现代 Linux 内核已经不再遵循这一规则。</p>
+<h3 id="UNIX"><a href="#UNIX" class="headerlink" title="UNIX"></a>UNIX</h3><p>UNIX 是一种<strong>多用户、多任务、多层次</strong>的操作系统，具有较强的稳定性、可靠性和安全性，传统上广泛应用于金融、科研、教育等领域。</p>
+<table>
+<thead>
+<tr>
+<th>概念</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>多用户</td>
+<td>多个用户可以使用同一台计算机系统，并拥有各自的账号和权限</td>
+</tr>
+<tr>
+<td>多任务</td>
+<td>操作系统能够管理多个同时进行的任务</td>
+</tr>
+</tbody></table>
+<blockquote>
+<p>例如，一台 Linux 服务器可以同时让多个开发人员远程登录，有人编写代码，有人运行数据库，还有人在部署网站。</p>
+</blockquote>
+<p><strong>UNIX 的发展历史</strong><br><img src="/img/Pasted%20image%2020261127084557.png" alt="UNIX 发展历史"><br><strong>为什么用 C 语言重写 UNIX 是一个重要事件？</strong><br>因为汇编语言与具体硬件架构紧密相关，而使用 C 语言编写操作系统，可以减少移植到其他硬件平台时需要修改的代码量。</p>
+<p><strong>UNIX 与 Linux 的关系</strong><br><img src="/img/download%204.svg" alt="UNIX 与 Linux 的关系"><br>传统商业 UNIX 存在版本兼容性不足、部署费用昂贵、源码不易获取等问题。<br>Linux 继承了 UNIX 的许多设计思想和使用习惯，同时通过开源模式降低了学习、研究和开发的门槛。</p>
+<h3 id="WSL、虚拟机和双系统"><a href="#WSL、虚拟机和双系统" class="headerlink" title="WSL、虚拟机和双系统"></a>WSL、虚拟机和双系统</h3><p><strong>WSL（Windows Subsystem for Linux）</strong> 在 Windows 中运行 Linux 环境，无须切换操作系统。适合命令行开发、编程和日常学习。<br><img src="/img/download%206.svg" alt="WSL 运行方式"><br><strong>虚拟机（Virtual Machine）</strong> 在 Windows 中模拟一台独立的计算机，再安装完整的 Linux 操作系统。适合系统课程实验。<br><img src="/img/download%207.svg" alt="虚拟机运行方式"><br><strong>双系统（Dual Boot）</strong> 在真实计算机上安装两个操作系统，开机时选择进入其中一个系统。<br><img src="/img/download%209.svg" alt="双系统运行方式"></p>
+<p><strong>Linux 系统操作界面</strong><br><strong>GUI（图形用户界面）</strong> 通过窗口、图标、鼠标进行操作。<br><strong>CLI（命令行界面）</strong> 通过输入文本命令进行操作。<br>（两种操作界面背后都依赖操作系统提供的功能，只是交互方式不同。）</p>
+<table>
+<thead>
+<tr>
+<th>概念</th>
+<th>中文</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Terminal</td>
+<td>终端</td>
+<td>提供输入命令和显示结果的交互界面</td>
+</tr>
+<tr>
+<td>Shell</td>
+<td>命令解释器</td>
+<td>理解命令、执行命令、组织程序运行</td>
+</tr>
+<tr>
+<td>Kernel</td>
+<td>内核</td>
+<td>管理系统资源，处理底层操作</td>
+</tr>
+</tbody></table>
+<p>如果将整个过程类比为去餐厅吃饭，那么 Terminal 是点餐窗口，Shell 是理解订单并安排工作的服务人员，Kernel 则是负责实际资源调配和底层工作的厨房。</p>
+<h3 id="系统目录结构"><a href="#系统目录结构" class="headerlink" title="系统目录结构"></a>系统目录结构</h3><p>Linux 目录结构的三个特点：</p>
+<ul>
+<li>以 <code>/</code> 为根目录，没有传统盘符概念；</li>
+<li>所有分区通过<strong>挂载</strong>纳入目录树；</li>
+<li><strong>不同目录按照功能用途进行划分</strong>。<br><img src="/img/Pasted%20image%2020261127090752.png" alt="Linux 文件系统目录结构"></li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>名称</th>
+<th>表示方法</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>根目录</td>
+<td><code>/</code></td>
+<td>整个文件系统的起点</td>
+</tr>
+<tr>
+<td>家目录</td>
+<td><code>~</code></td>
+<td>当前用户的个人目录</td>
+</tr>
+<tr>
+<td>root 用户</td>
+<td><code>root</code></td>
+<td>系统超级用户</td>
+</tr>
+<tr>
+<td>root 用户家目录</td>
+<td><code>/root</code></td>
+<td>超级用户存放个人文件的位置</td>
+</tr>
+</tbody></table>
+<p><strong>挂载</strong><br>Windows插入一个U盘后，通常会出现一个新的盘符，例如 E:。<br>而Linux可以将 U 盘上的文件系统关联到已有的目录上，例如 <code>/mnt/usb</code>，之后通过该目录访问 U 盘中的文件。<br><img src="/img/download%2010.svg" alt="将文件系统挂载到统一目录树"><br>挂载的本质是将一个文件系统接入Linux的统一目录树，而不是复制文件，也不是合并硬盘的物理空间。</p>
+<p><strong>Linux 目录结构设计的好处</strong> </p>
+<table>
+<thead>
+<tr>
+<th>优点</th>
+<th>核心理解</th>
+<th>举例</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>逻辑清晰</td>
+<td>同类资源集中存放</td>
+<td>配置文件主要在 <code>/etc</code></td>
+</tr>
+<tr>
+<td>权限隔离</td>
+<td>不同用户拥有独立家目录，可通过权限控制访问</td>
+<td><code>/home/user1</code> 与 <code>/home/user2</code></td>
+</tr>
+<tr>
+<td>可扩展性强</td>
+<td>不同存储设备可以接入统一目录树</td>
+<td>将新硬盘挂载到 <code>/var</code></td>
+</tr>
+</tbody></table>
+<h2 id="Linux-系统文件操作"><a href="#Linux-系统文件操作" class="headerlink" title="Linux 系统文件操作"></a>Linux 系统文件操作</h2><p>这一章从实际操作开始。学习顺序是先用路径找到文件，再看文件的类型、所属用户和权限，最后决定执行复制、移动、删除还是修改权限。后面学习 Shell 脚本和 C 语言文件 I&#x2F;O 时，程序也需要按同一套路径和权限规则访问文件。</p>
+<div class="linux-lesson-grid" aria-label="本章学习路线">
+<div><strong>定位</strong><span>从当前目录或根目录出发，找对文件</span></div>
+<div><strong>识别</strong><span>用 <code>ls -li</code> 解读类型、权限和 inode</span></div>
+<div><strong>操作</strong><span>区分复制、移动、删除和链接</span></div>
+<div><strong>验证</strong><span>检查实际结果、权限和退出状态</span></div>
+</div>
+
+<h3 id="读懂一条-Linux-命令"><a href="#读懂一条-Linux-命令" class="headerlink" title="读懂一条 Linux 命令"></a>读懂一条 Linux 命令</h3><p>Linux 命令的基本格式：</p>
+<figure class="highlight bash" data-language="bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">命令名 [选项] [参数1] [参数2] ...</span><br></pre></td></tr></table></figure>
+
+<p>例如：</p>
+<figure class="highlight bash" data-language="bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">cp</span> -r dir1 dir2</span><br></pre></td></tr></table></figure>
+<p><img src="/img/Pasted%20image%2020261207155504.png"></p>
+<p><strong>命令选项可以组合</strong><br>例如以下三条命令效果相同：</p>
+<figure class="highlight bash" data-language="bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">ls</span> -l -a</span><br><span class="line"><span class="built_in">ls</span> -a -l</span><br><span class="line"><span class="built_in">ls</span> -la</span><br></pre></td></tr></table></figure>
+
+<p>其中 <code>-l</code> 表示显示详细信息，<code>-a</code> 表示显示所有文件，包括隐藏文件。</p>
+<blockquote>
+<p><strong>注意，Linux 区分大小写。</strong> <code>ls -a</code> 和 <code>ls -A</code> 的含义并不完全相同；选项顺序也不是对所有命令都可以随意调整。</p>
+</blockquote>
+<p>常见报错：</p>
+<table>
+<thead>
+<tr>
+<th>报错</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>command not found</code></td>
+<td>找不到命令</td>
+</tr>
+<tr>
+<td><code>invalid option</code></td>
+<td>无效选项</td>
+</tr>
+<tr>
+<td><code>No such file or directory</code></td>
+<td>文件或目录不存在</td>
+</tr>
+<tr>
+<td><code>Permission denied</code></td>
+<td>权限不足</td>
+</tr>
+<tr>
+<td><code>Directory not empty</code></td>
+<td>目录不为空</td>
+</tr>
+<tr>
+<td><code>File exists</code></td>
+<td>文件或目录已经存在</td>
+</tr>
+</tbody></table>
+<p><strong>不会使用某条命令怎么办？</strong><br>Linux 自带命令帮助文档，不需要记忆每一条命令的全部选项。</p>
+<figure class="highlight bash" data-language="bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line">man <span class="built_in">ls</span></span><br><span class="line">info <span class="built_in">pwd</span></span><br><span class="line"><span class="built_in">ls</span> --<span class="built_in">help</span></span><br></pre></td></tr></table></figure>
+<p>其中 <code>man</code> 是 Manual（手册）的缩写，进入手册之后按 <code>q</code> 退出。</p>
+<h3 id="路径与目录操作"><a href="#路径与目录操作" class="headerlink" title="路径与目录操作"></a>路径与目录操作</h3><p> <strong>什么是工作目录？</strong><br>Linux 为每个运行中的进程设置当前工作目录（Current Working Directory，CWD）。<br>可以理解为：<strong>你现在站在文件系统的哪个文件夹里面。</strong></p>
+<p>假设使用 <code>suting</code> 账户登录，文件系统的部分结构如下：<br><img src="/img/download%2015.svg"></p>
+<p><strong>绝对路径与相对路径</strong></p>
+<table>
+<thead>
+<tr>
+<th>对比</th>
+<th>绝对路径</th>
+<th>相对路径</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>起点</td>
+<td>根目录 <code>/</code></td>
+<td>当前工作目录</td>
+</tr>
+<tr>
+<td>是否以 <code>/</code> 开头</td>
+<td>是</td>
+<td>否</td>
+</tr>
+<tr>
+<td>是否随工作目录变化</td>
+<td>不变</td>
+<td>可能变化</td>
+</tr>
+<tr>
+<td>示例</td>
+<td><code>/home/suting/work/hello.c</code></td>
+<td><code>work/hello.c</code></td>
+</tr>
+</tbody></table>
+<p>假设当前工作目录为 <code>/home/suting</code>，下面两条命令访问的是同一个文件。</p>
+<figure class="highlight bash" data-language="bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">cat</span> /home/suting/work/hello.c</span><br><span class="line"><span class="built_in">cat</span> work/hello.c</span><br></pre></td></tr></table></figure>
+
+<p><strong>四个特殊目录符号</strong></p>
+<table>
+<thead>
+<tr>
+<th>符号</th>
+<th>含义</th>
+<th>记忆方式</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>.</code></td>
+<td>当前目录</td>
+<td>原地不动</td>
+</tr>
+<tr>
+<td><code>..</code></td>
+<td>上一级目录</td>
+<td>往上一层</td>
+</tr>
+<tr>
+<td><code>~</code></td>
+<td>当前用户家目录</td>
+<td>回家</td>
+</tr>
+<tr>
+<td><code>-</code></td>
+<td>上一次工作目录（用于 <code>cd -</code>）</td>
+<td>返回刚才的位置</td>
+</tr>
+</tbody></table>
+<p>尤其注意 <code>..</code> 和 <code>-</code> 的区别：前者返回父目录，后者返回上一次所在的目录。</p>
+<p><strong>目录操作的基本命令</strong></p>
+<table>
+<thead>
+<tr>
+<th>命令</th>
+<th>英文全称</th>
+<th>功能</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>pwd</code></td>
+<td>Print Working Directory</td>
+<td>查看当前目录</td>
+</tr>
+<tr>
+<td><code>cd</code></td>
+<td>Change Directory</td>
+<td>切换目录</td>
+</tr>
+<tr>
+<td><code>mkdir</code></td>
+<td>Make Directory</td>
+<td>创建目录</td>
+</tr>
+<tr>
+<td><code>rmdir</code></td>
+<td>Remove Directory</td>
+<td>删除空目录</td>
+</tr>
+<tr>
+<td><code>ls</code></td>
+<td>List</td>
+<td>查看目录内容</td>
+</tr>
+<tr>
+<td><code>rm</code></td>
+<td>Remove</td>
+<td>删除文件或目录</td>
+</tr>
+</tbody></table>
+<section class="linux-lab lesson-panel" data-linux="paths" aria-label="Linux 路径模拟器">
+<header class="lesson-panel-heading"><strong class="lesson-panel-title"><svg class="lesson-icon" aria-hidden="true" focusable="false"><use href="/img/site/lesson-lucide.svg#terminal"></use></svg>Linux 路径模拟器</strong><button type="button" data-action="reset"><svg class="lesson-icon" aria-hidden="true" focusable="false"><use href="/img/site/lesson-lucide.svg#rotate-ccw"></use></svg>重置</button></header>
+<div class="lesson-actions" role="group" aria-label="模拟命令"><button type="button" data-command="pwd">pwd</button><button type="button" data-command="ls">ls</button><button type="button" data-command="cd work">cd work</button><button type="button" data-command="cd /etc">cd /etc</button><button type="button" data-command="cd -">cd -</button><button type="button" data-command="cd ..">cd ..</button><button type="button" data-command="cd ~">cd ~</button></div>
+<div class="linux-lab-split"><pre class="linux-tree"><code>/
+├── etc/
+│   ├── hosts
+│   └── profile
+└── home/
+    └── student/
+        └── work/
+            └── hello.c</code></pre><pre class="linux-terminal" data-out="terminal" aria-live="polite"><code>$ pwd
+/home/student</code></pre></div>
+<div class="lesson-results"><div class="lesson-result"><small>当前目录</small><code data-out="cwd">/home/student</code></div><div class="lesson-result"><small>上一目录</small><code data-out="previous">—</code></div></div>
+</section>
+
+<p><strong>ls 命令详解</strong><br><code>ls</code> 是 Linux 中使用频率非常高的命令，相当于打开 Windows 文件资源管理器查看某个文件夹。</p>
+<table>
+<thead>
+<tr>
+<th>选项</th>
+<th>功能</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>ls</code></td>
+<td>查看普通文件及目录</td>
+</tr>
+<tr>
+<td><code>ls -a</code></td>
+<td>显示所有文件，包括隐藏文件</td>
+</tr>
+<tr>
+<td><code>ls -A</code></td>
+<td>显示隐藏文件，但不包含 <code>.</code> 和 <code>..</code></td>
+</tr>
+<tr>
+<td><code>ls -l</code></td>
+<td>显示详细属性</td>
+</tr>
+<tr>
+<td><code>ls -i</code></td>
+<td>显示 inode 节点编号</td>
+</tr>
+<tr>
+<td><code>ls -F</code></td>
+<td>根据文件类型添加标识符</td>
+</tr>
+<tr>
+<td><code>ls -R</code></td>
+<td>递归显示子目录内容</td>
+</tr>
+</tbody></table>
+<section class="linux-lab" data-linux="list" aria-label="ls 选项输出对比">
+<div class="linux-lab-heading"><strong>不同 ls 选项的效果</strong></div>
+<div class="linux-lab-actions" role="group" aria-label="ls 选项"><button type="button" data-option="" aria-pressed="true">ls</button><button type="button" data-option="-a" aria-pressed="false">-a</button><button type="button" data-option="-A" aria-pressed="false">-A</button><button type="button" data-option="-l" aria-pressed="false">-l</button><button type="button" data-option="-i" aria-pressed="false">-i</button><button type="button" data-option="-F" aria-pressed="false">-F</button><button type="button" data-option="-R" aria-pressed="false">-R</button></div>
+<pre class="linux-terminal" data-out="terminal" aria-live="polite"><code>$ ls
+hello.c  notes  program  shortcut</code></pre>
+<p class="linux-lab-meta" data-out="hint">默认列出非隐藏项。</p>
+</section>
+
+<h3 id="文件类型与文件属性"><a href="#文件类型与文件属性" class="headerlink" title="文件类型与文件属性"></a>文件类型与文件属性</h3><p><strong>Linux 中一切皆文件</strong><br>Linux 有一个非常重要的设计思想：<strong>一切皆文件（Everything is a File）。</strong></p>
+<p>不仅普通文本、图片、程序可以被视为文件，目录、设备、管道等资源也可以通过文件系统接口进行管理。</p>
+<p><img src="/img/Pasted%20image%2020261207161644.png"><br>此外还有 <code>s</code>，表示 Socket（套接字）文件，用于进程间通信等场景。</p>
+<p><strong>如何读懂 ls -li 的输出？</strong><br>假设执行：</p>
+<figure class="highlight bash" data-language="bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">ls</span> -li</span><br></pre></td></tr></table></figure>
+
+<p>得到：</p>
+<figure class="highlight bash" data-language="bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">1071284 -rwxr-xr-x 1 can can 7219 2014-03-28 22:02 program</span><br></pre></td></tr></table></figure>
+
+<p>这不是一串杂乱的信息，每个字段都有明确的含义。</p>
+<section class="linux-lab" data-linux="attributes" aria-label="文件属性逐字段拆解">
+<div class="linux-lab-heading"><strong>文件属性拆解</strong><code>ls -li</code></div>
+<div class="linux-lab-actions linux-field-line" role="group" aria-label="ls -li 的各个字段"><button type="button" data-option="inode" aria-pressed="true">1071284</button><button type="button" data-option="mode" aria-pressed="false">-rwxr-xr-x</button><button type="button" data-option="links" aria-pressed="false">1</button><button type="button" data-option="owner" aria-pressed="false">can</button><button type="button" data-option="group" aria-pressed="false">can</button><button type="button" data-option="size" aria-pressed="false">7219</button><button type="button" data-option="time" aria-pressed="false">2014-03-28 22:02</button><button type="button" data-option="name" aria-pressed="false">program</button></div>
+<div class="linux-lab-result" aria-live="polite"><strong data-out="label">inode 编号</strong><p data-out="hint">该文件在所在文件系统里的内部编号为 1071284。</p></div>
+</section>
+
+<p><img src="/img/articles/linux-ch2/ls-attributes.png" alt="课程原图：ls 长格式输出的文件权限、链接数、所有者、用户组、大小与时间等字段"></p>
+<p>特别注意：普通文件的大小字段以字节计，所以 <code>7219</code> 就是 7219 字节。块设备和字符设备显示的是<strong>主设备号、次设备号</strong>，例如 <code>3, 1</code>。看到 <code>ls -l</code> 的日期时，通常读作最后修改时间。目录行的大小则是目录自身所占的数据大小，不能把它当作内部文件大小总和。</p>
+<p><strong>什么是 inode？</strong></p>
+<p>inode（Index Node，索引节点）是 Linux 文件系统中用于记录文件元数据的重要数据结构。</p>
+<p>可以把它理解成文件在某个文件系统中的内部身份证明。<img src="/img/download%2016.svg"></p>
+<p>文件名存放在父目录的目录项里，目录项关联一个 inode。inode 记录权限、所有者、修改时间以及定位数据所需的信息。可以把路径当作查找这个对象的路线，把 inode 当作它在这个文件系统里的内部编号。两个文件名如果在同一文件系统中指向同一个 inode，就能通过不同的名字访问同一份数据，这正是硬链接。</p>
+<h3 id="Linux-文件基本操作"><a href="#Linux-文件基本操作" class="headerlink" title="Linux 文件基本操作"></a><strong>Linux 文件基本操作</strong></h3><div class="linux-lesson-grid" aria-label="文件操作对照">
+<div><strong><code>cp</code>　复制</strong><span>保留源文件，并在目标位置另建副本。</span></div>
+<div><strong><code>mv</code>　移动或改名</strong><span>旧路径消失，文件能从新路径访问。</span></div>
+<div><strong><code>rm</code>　删除</strong><span>移除指定名字，通常不会送进回收站。</span></div>
+</div>
+
+<section class="linux-lab" data-linux="files" aria-label="文件操作可视化模拟">
+<div class="linux-lab-heading"><strong>文件操作可视化模拟</strong></div>
+<div class="linux-lab-actions" role="group" aria-label="选择文件操作"><button type="button" data-option="cp" aria-pressed="true">cp 复制</button><button type="button" data-option="mv" aria-pressed="false">mv 移动</button><button type="button" data-option="rm" aria-pressed="false">rm 删除</button></div>
+<p class="linux-lab-meta">每次对比都从 <code>dir1/a.txt</code> 存在、<code>dir2/</code> 为空开始。</p>
+<div class="linux-lesson-grid linux-lab-result" aria-live="polite"><div><strong>dir1/</strong><span data-out="left">a.txt</span></div><div><strong>dir2/</strong><span data-out="right">a.txt</span></div></div>
+<pre class="linux-terminal" data-out="terminal"><code>$ cp dir1/a.txt dir2/</code></pre>
+</section>
+
+<h4 id="cp：复制"><a href="#cp：复制" class="headerlink" title="cp：复制"></a><code>cp</code>：复制</h4><table>
+<thead>
+<tr>
+<th>选项</th>
+<th>含义</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>-r</code></td>
+<td>递归复制整个目录</td>
+</tr>
+<tr>
+<td><code>-i</code></td>
+<td>覆盖之前询问</td>
+</tr>
+<tr>
+<td><code>-f</code></td>
+<td>在需要时强制复制</td>
+</tr>
+<tr>
+<td><code>-l</code></td>
+<td>创建硬链接而非普通复制</td>
+</tr>
+<tr>
+<td><code>-s</code></td>
+<td>创建符号链接</td>
+</tr>
+</tbody></table>
+<p>常见操作示例：</p>
+<figure class="highlight bash" data-language="bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">cp</span> a.txt b.txt <span class="comment"># 复制文件 a.txt，生成 b.txt。</span></span><br><span class="line"><span class="built_in">cp</span> a.txt dir1/ <span class="comment"># 将 a.txt 复制到已存在的 dir1 目录中。</span></span><br><span class="line"><span class="built_in">cp</span> -r dir1 dir2 <span class="comment"># 递归复制 dir1 目录。若 dir2 已存在，则通常会在 dir2 下生成 dir1 子目录。</span></span><br><span class="line"><span class="built_in">cp</span> a.txt b.txt dir1/ 同时复制多个文件到 dir1 中。</span><br></pre></td></tr></table></figure>
+<h4 id="mv：移动与重命名"><a href="#mv：移动与重命名" class="headerlink" title="mv：移动与重命名"></a><code>mv</code>：<strong>移动与重命名</strong></h4><p>为什么 Linux 的移动和重命名都是同一个命令？</p>
+<p>因为从文件系统的角度来看，将文件改为同一目录下的另一个名称，可以视为改变它的路径。</p>
+<p><img src="/img/Pasted%20image%2020261207163117.png"></p>
+<table>
+<thead>
+<tr>
+<th>选项</th>
+<th>功能</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>mv -i</code></td>
+<td>覆盖前询问</td>
+</tr>
+<tr>
+<td><code>mv -f</code></td>
+<td>强制覆盖，不询问</td>
+</tr>
+<tr>
+<td><code>mv -u</code></td>
+<td>目标不存在或源文件更新时移动</td>
+</tr>
+</tbody></table>
+<h4 id="rm：删除文件或目录"><a href="#rm：删除文件或目录" class="headerlink" title="rm：删除文件或目录"></a><code>rm</code>：<strong>删除文件或目录</strong></h4><table>
+<thead>
+<tr>
+<th>命令</th>
+<th>区别</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>rmdir dir1</code></td>
+<td>只删除空目录</td>
+</tr>
+<tr>
+<td><code>rm -r dir1</code></td>
+<td>递归删除目录</td>
+</tr>
+<tr>
+<td><code>rm -rf dir1</code></td>
+<td>强制递归删除，不主动确认</td>
+</tr>
+</tbody></table>
+<figure class="highlight bash" data-language="bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">rm</span> a.txt <span class="comment"># 删除单个文件。</span></span><br><span class="line"><span class="built_in">rm</span> -i a.txt <span class="comment"># 删除前询问，适合初学者使用。</span></span><br><span class="line"><span class="built_in">rm</span> -r dir1 <span class="comment"># 递归删除 dir1 及其中的文件和子目录。</span></span><br></pre></td></tr></table></figure>
+
+<blockquote>
+<p><strong>特别注意 rm -rf</strong><br>  Linux 终端中的 rm 通常不会将文件放入回收站。执行递归删除之前，应先通过 pwd 和 ls 确认当前目录及目标文件，实验时不要对系统目录使用该命令。</p>
+</blockquote>
+<h4 id="ln：硬链接与软链接"><a href="#ln：硬链接与软链接" class="headerlink" title="ln：硬链接与软链接"></a><code>ln</code>：硬链接与软链接</h4><p><strong>硬链接相当于文件共享</strong>。多个文件名指向同一个 inode，共享同一份文件数据。<br><img src="/img/download%2017.svg"></p>
+<ul>
+<li><p>修改任意一个文件的内容，其他文件看到的内容也会变化。</p>
+</li>
+<li><p>删除任意一个文件名，不影响其他文件名访问数据。</p>
+</li>
+<li><p>不需要重复存储数据，可以节省磁盘空间。</p>
+</li>
+<li><p>三个文件名地位完全平等，没有主从关系。</p>
+</li>
+</ul>
+<p><strong>软链接类似Windows中的桌面快捷方式</strong>。删除桌面上的微信快捷方式，并不意味着卸载了微信；但是如果卸载了微信，桌面上残留的快捷方式就无法正常打开微信了。</p>
+<p>假设有一个文件 <code>original.txt</code>。</p>
+<p>创建硬链接：</p>
+<figure class="highlight bash" data-language="bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">ln</span> original.txt hard.txt</span><br></pre></td></tr></table></figure>
+
+<p>创建软链接（符号链接）：</p>
+<figure class="highlight bash" data-language="bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">ln</span> -s original.txt soft.txt</span><br></pre></td></tr></table></figure>
+
+<section class="linux-lab" data-linux="links" aria-label="硬链接与符号链接原理演示">
+<div class="linux-lab-heading"><strong>硬链接与符号链接</strong><button type="button" data-action="toggle" aria-pressed="false">移除 original.txt</button></div>
+<div class="linux-lesson-grid linux-lab-result" aria-live="polite"><div><strong>hard.txt → inode 1071284</strong><span data-out="hard">能读到这份文件数据</span></div><div><strong>soft.txt → original.txt</strong><span data-out="soft">目标存在，可以读取</span></div></div>
+<p class="linux-lab-meta" data-out="hint">两个文件名目前都可以用来读取原来的内容。</p>
+</section>
+
+<table>
+<thead>
+<tr>
+<th>对比</th>
+<th>硬链接</th>
+<th>软链接</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>本质</td>
+<td>文件共享、文件别名</td>
+<td>快捷方式</td>
+</tr>
+<tr>
+<td>指向对象</td>
+<td>inode</td>
+<td>文件路径</td>
+</tr>
+<tr>
+<td>主要用途</td>
+<td>共享数据、节省空间</td>
+<td>简化路径、灵活切换目标</td>
+</tr>
+<tr>
+<td>修改文件内容</td>
+<td>共享变化</td>
+<td>共享变化</td>
+</tr>
+<tr>
+<td>删除链接</td>
+<td>不影响其他文件名</td>
+<td>不影响目标文件</td>
+</tr>
+<tr>
+<td>删除原文件名</td>
+<td>硬链接仍然有效</td>
+<td>软链接失效</td>
+</tr>
+<tr>
+<td>能否链接目录</td>
+<td>通常不能</td>
+<td>能</td>
+</tr>
+<tr>
+<td>创建命令</td>
+<td><code>ln A B</code></td>
+<td><code>ln -s A B</code></td>
+</tr>
+</tbody></table>
+<h3 id="文件内容查看命令"><a href="#文件内容查看命令" class="headerlink" title="文件内容查看命令"></a><strong>文件内容查看命令</strong></h3><table>
+<thead>
+<tr>
+<th>命令</th>
+<th>作用</th>
+<th>示例</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>cat</code></td>
+<td>从头到尾显示内容</td>
+<td><code>cat a.txt</code></td>
+</tr>
+<tr>
+<td><code>tac</code></td>
+<td>按行逆序显示</td>
+<td><code>tac a.txt</code></td>
+</tr>
+<tr>
+<td><code>head</code></td>
+<td>显示前若干行</td>
+<td><code>head -n 5 a.txt</code></td>
+</tr>
+<tr>
+<td><code>tail</code></td>
+<td>显示后若干行</td>
+<td><code>tail -n 5 a.txt</code></td>
+</tr>
+<tr>
+<td><code>more</code></td>
+<td>分页查看</td>
+<td><code>more a.txt</code></td>
+</tr>
+<tr>
+<td><code>less</code></td>
+<td>可前后翻页查看</td>
+<td><code>less a.txt</code></td>
+</tr>
+<tr>
+<td><code>od</code></td>
+<td>按指定格式查看原始数据</td>
+<td><code>od -c a.txt</code></td>
+</tr>
+</tbody></table>
+<section class="linux-lab" data-linux="read" aria-label="文本文件读取演示">
+<div class="linux-lab-heading"><strong>同一个 data.txt 的不同读法</strong></div>
+<div class="linux-lab-actions" role="group" aria-label="选择读取命令"><button type="button" data-option="cat" aria-pressed="true">cat</button><button type="button" data-option="tac" aria-pressed="false">tac</button><button type="button" data-option="head" aria-pressed="false">head</button><button type="button" data-option="tail" aria-pressed="false">tail</button><button type="button" data-option="more" aria-pressed="false">more</button><button type="button" data-option="less" aria-pressed="false">less</button><button type="button" data-option="od" aria-pressed="false">od</button></div>
+<pre class="linux-terminal" data-out="terminal" aria-live="polite"><code>$ cat data.txt
+alpha
+beta
+gamma
+delta
+epsilon</code></pre>
+<div class="linux-lab-actions" data-out="pager" hidden><button type="button" data-action="prev">上一页</button><button type="button" data-action="next">下一页</button></div>
+</section>
+
+<h3 id="创建与编辑文件"><a href="#创建与编辑文件" class="headerlink" title="创建与编辑文件"></a>创建与编辑文件</h3><table>
+<thead>
+<tr>
+<th>命令</th>
+<th>主要用途</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>touch</code></td>
+<td>创建空文件或更新时间戳</td>
+</tr>
+<tr>
+<td><code>gedit</code></td>
+<td>使用图形化文本编辑器</td>
+</tr>
+<tr>
+<td><code>dd</code></td>
+<td>按数据块复制或生成指定大小的文件</td>
+</tr>
+</tbody></table>
+<p><strong>touch 命令</strong></p>
+<figure class="highlight bash" data-language="bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">touch</span> f1.txt f2.txt f3.txt</span><br></pre></td></tr></table></figure>
+
+<p>一次性创建三个空文件。如果文件已经存在，通常会更新时间戳，而不会清空内容。</p>
+<p> <strong>gedit 命令</strong></p>
+<figure class="highlight bash" data-language="bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">gedit hello.c</span><br></pre></td></tr></table></figure>
+
+<p>打开图形化文本编辑器编辑 C 语言源程序。如果你的 Ubuntu 没有安装 gedit，也可以使用系统自带的文本编辑器。</p>
+<p><strong>dd 命令</strong></p>
+<figure class="highlight bash" data-language="bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">dd</span> <span class="keyword">if</span>=/dev/zero of=testdd count=10240 bs=1024</span><br></pre></td></tr></table></figure>
+
+<section class="linux-lab" data-linux="dd" aria-label="dd 文件大小计算器">
+<div class="linux-lab-heading"><strong>dd 文件大小计算器</strong></div>
+<div class="linux-lab-inputs"><label>bs · 每块字节数 <input type="number" min="1" max="1000000000" step="1" value="1024" data-field="bs"></label><label>count · 数据块个数 <input type="number" min="0" max="1000000000" step="1" value="10240" data-field="count"></label></div>
+<div class="linux-lab-result" aria-live="polite"><span>文件大小 = bs × count</span><p><output data-out="bytes">10,485,760</output> 字节 <span data-out="mib">（10 MiB）</span></p></div>
+<pre class="linux-terminal"><code data-out="terminal">$ dd if=/dev/zero of=testdd count=10240 bs=1024</code></pre>
+</section>
+
+<p>其中 <code>if</code> 表示输入来源，<code>of</code> 表示输出目标，<code>bs</code> 表示每块大小，<code>count</code> 表示块数量。</p>
+<h3 id="Linux-文件权限管理"><a href="#Linux-文件权限管理" class="headerlink" title="Linux 文件权限管理"></a>Linux 文件权限管理</h3><p>Linux 是多用户操作系统，并不是所有用户都可以随意访问所有文件，因此需要通过权限机制实现用户之间的隔离。</p>
+<p><strong>三类用户、三种权限</strong><br>Linux 将文件的基本访问权限划分给三类用户：</p>
+<table>
+<thead>
+<tr>
+<th>类别</th>
+<th>英文</th>
+<th>符号</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>文件所有者</td>
+<td>User &#x2F; Owner</td>
+<td><code>u</code></td>
+</tr>
+<tr>
+<td>文件所属用户组</td>
+<td>Group</td>
+<td><code>g</code></td>
+</tr>
+<tr>
+<td>其他用户</td>
+<td>Others</td>
+<td><code>o</code></td>
+</tr>
+<tr>
+<td>所有类别</td>
+<td>All</td>
+<td><code>a</code></td>
+</tr>
+</tbody></table>
+<p>每类用户都可以具有三种基本权限：</p>
+<p><img src="/img/Pasted%20image%2020261207170112.png"></p>
+<p><strong>为什么 rwx 分别对应 4、2、1？</strong><br><img src="/img/Pasted%20image%2020261207170947.png"></p>
+<p><strong>如何读懂十个权限字符？</strong><br>例如：</p>
+<p><code>-rwxr-xr--</code></p>
+<p>先分成 <code>-</code>、<code>rwx</code>、<code>r-x</code>、<code>r--</code>。<br>首位 <code>-</code> 表示普通文件，不参加权限计算。<br>后三组各是一个三位二进制数，<code>rwx</code> 对应 <code>111₂ = 4+2+1 = 7</code>，<code>r-x</code> 对应 <code>101₂ = 4+1 = 5</code>，<code>r--</code> 对应 <code>100₂ = 4</code>。<br>因此，这个文件的权限数值就是 <code>754</code>。</p>
+<p><img src="/img/Pasted%20image%2020261207170301.png"></p>
+<table>
+<thead>
+<tr>
+<th>数值</th>
+<th>0</th>
+<th>1</th>
+<th>2</th>
+<th>3</th>
+<th>4</th>
+<th>5</th>
+<th>6</th>
+<th>7</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>权限字符</td>
+<td><code>---</code></td>
+<td><code>--x</code></td>
+<td><code>-w-</code></td>
+<td><code>-wx</code></td>
+<td><code>r--</code></td>
+<td><code>r-x</code></td>
+<td><code>rw-</code></td>
+<td><code>rwx</code></td>
+</tr>
+</tbody></table>
+<section class="linux-lab" data-linux="permissions" aria-label="Linux 权限计算器">
+<div class="linux-lab-heading"><strong>Linux 权限计算器</strong><button type="button" data-action="reset">重置</button></div>
+<table class="linux-permissions"><thead><tr><th scope="col">用户类别</th><th scope="col">r (4)</th><th scope="col">w (2)</th><th scope="col">x (1)</th><th scope="col">数值</th></tr></thead><tbody>
+<tr data-group="u"><th scope="row">所有者</th><td><input type="checkbox" aria-label="所有者读权限" value="4" checked></td><td><input type="checkbox" aria-label="所有者写权限" value="2" checked></td><td><input type="checkbox" aria-label="所有者执行权限" value="1" checked></td><td data-out="digit">7</td></tr>
+<tr data-group="g"><th scope="row">用户组</th><td><input type="checkbox" aria-label="用户组读权限" value="4" checked></td><td><input type="checkbox" aria-label="用户组写权限" value="2"></td><td><input type="checkbox" aria-label="用户组执行权限" value="1" checked></td><td data-out="digit">5</td></tr>
+<tr data-group="o"><th scope="row">其他用户</th><td><input type="checkbox" aria-label="其他用户读权限" value="4" checked></td><td><input type="checkbox" aria-label="其他用户写权限" value="2"></td><td><input type="checkbox" aria-label="其他用户执行权限" value="1"></td><td data-out="digit">4</td></tr>
+</tbody></table>
+<div class="linux-lesson-grid linux-lab-result" aria-live="polite"><div><span>字符权限</span><strong><code data-out="characters">rwxr-xr--</code></strong></div><div><span>八进制权限</span><strong><output data-out="octal">754</output></strong></div></div>
+<div class="linux-lab-actions" role="group" aria-label="常见权限预设"><button type="button" data-mode="644">644</button><button type="button" data-mode="755">755</button><button type="button" data-mode="600">600</button><button type="button" data-mode="700">700</button><button type="button" data-mode="777">777</button></div>
+<pre class="linux-terminal"><code data-out="terminal">$ chmod 754 file.txt</code></pre>
+</section>
+
+<p><strong>chmod 修改权限的两种方式</strong><br> <strong>方式一：数字法</strong></p>
+<p>基本格式：</p>
+<figure class="highlight txt" data-language="txt"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">chmod 八进制权限 文件名</span><br></pre></td></tr></table></figure>
+
+<p>例如：</p>
+<figure class="highlight bash" data-language="bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">chmod</span> 754 hello.c</span><br></pre></td></tr></table></figure>
+
+<p>754 &#x3D; （4 2 1）+（4 _ 1）+ （ 4 _ _ ）</p>
+<table>
+<thead>
+<tr>
+<th>用户</th>
+<th>数值</th>
+<th>权限</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>所有者</td>
+<td>7</td>
+<td>rwx</td>
+</tr>
+<tr>
+<td>用户组</td>
+<td>5</td>
+<td>r-x</td>
+</tr>
+<tr>
+<td>其他用户</td>
+<td>4</td>
+<td>r–</td>
+</tr>
+</tbody></table>
+<p>常见权限配置：</p>
+<table>
+<thead>
+<tr>
+<th>权限值</th>
+<th>权限字符</th>
+<th>常见用途</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>644</td>
+<td><code>rw-r--r--</code></td>
+<td>普通文档、源代码</td>
+</tr>
+<tr>
+<td>755</td>
+<td><code>rwxr-xr-x</code></td>
+<td>可执行程序、公共目录</td>
+</tr>
+<tr>
+<td>600</td>
+<td><code>rw-------</code></td>
+<td>私密文件</td>
+</tr>
+<tr>
+<td>700</td>
+<td><code>rwx------</code></td>
+<td>私人目录</td>
+</tr>
+<tr>
+<td>777</td>
+<td><code>rwxrwxrwx</code></td>
+<td>所有人拥有全部权限</td>
+</tr>
+<tr>
+<td>444</td>
+<td><code>r--r--r--</code></td>
+<td>所有人只读</td>
+</tr>
+</tbody></table>
+<p>不建议为了避免权限报错就直接把文件权限改成777。</p>
+<p> <strong>方式二：符号法</strong><br>基本格式：</p>
+<figure class="highlight plaintext" data-language="plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">chmod 用户类别 运算符 权限 文件名</span><br></pre></td></tr></table></figure>
+
+<p>实际输入时，用户类别、运算符、权限应连在一起。<br><img src="/img/Pasted%20image%2020261207171608.png"></p>
+<p>运算符分为三类：</p>
+<table>
+<thead>
+<tr>
+<th>运算符</th>
+<th>功能</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>+</code></td>
+<td>增加指定权限</td>
+</tr>
+<tr>
+<td><code>-</code></td>
+<td>去掉指定权限</td>
+</tr>
+<tr>
+<td><code>=</code></td>
+<td>将权限精确设置为指定内容</td>
+</tr>
+</tbody></table>
+<p>例如：</p>
+<figure class="highlight bash" data-language="bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">chmod</span> u+x f1</span><br><span class="line"><span class="built_in">chmod</span> g-w f1</span><br><span class="line"><span class="built_in">chmod</span> o=r f1</span><br><span class="line"><span class="built_in">chmod</span> a+rw f1</span><br></pre></td></tr></table></figure>
+
+<p>分别表示给所有者增加执行权限、去掉用户组写权限、将其他用户设为只读、给所有类别增加读写权限。</p>
+<section class="linux-lab" data-linux="symbolic" aria-label="chmod 符号法模拟器">
+<div class="linux-lab-heading"><strong>chmod 符号法模拟器</strong><button type="button" data-action="reset">重置</button></div>
+<div class="linux-lab-inputs"><label>用户类别 <select data-field="who"><option value="u">u · 所有者</option><option value="g">g · 用户组</option><option value="o">o · 其他用户</option><option value="a">a · 所有类别</option></select></label><label>运算符 <select data-field="operator"><option value="+">+ 增加</option><option value="-">− 去掉</option><option value="=">= 精确设置</option></select></label><fieldset class="linux-permission-picks"><legend>权限</legend><label><input type="checkbox" name="symbolic-permission" value="4"> r</label><label><input type="checkbox" name="symbolic-permission" value="2"> w</label><label><input type="checkbox" name="symbolic-permission" value="1" checked> x</label></fieldset></div>
+<div class="linux-lab-actions"><button type="button" data-action="apply">执行模拟</button></div>
+<pre class="linux-terminal"><code data-out="terminal">$ chmod u+x file.txt</code></pre>
+<p class="linux-lab-meta" role="status">当前权限 <code data-out="current">rw-r--r-- (644)</code> <span data-out="change"></span></p>
+</section>
+
+<p><img src="/img/articles/linux-ch2/chmod-example.png" alt="课程原图：用 chmod 777、a+rw、a-w 修改三份练习文件并对照 ls 输出"></p>
+<p>练习题要把 <code>f52</code> 改成 <code>777</code>、给所有类别添加 <code>f521</code> 的读写权限、去掉所有类别对 <code>f522</code> 的写权限。可以执行下面这组命令，再逐列检查九位权限字符：</p>
+<figure class="highlight bash" data-language="bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">touch</span> f52 f521 f522</span><br><span class="line"><span class="built_in">chmod</span> 777 f52</span><br><span class="line"><span class="built_in">chmod</span> a+rw f521</span><br><span class="line"><span class="built_in">chmod</span> a-w f522</span><br><span class="line"><span class="built_in">ls</span> -l f52 f521 f522</span><br></pre></td></tr></table></figure>
+
+<p><code>chmod</code> 改权限位，<code>chown</code> 可以改所有者，<code>chgrp</code> 改所属组。做题时先判断要改的是哪一种属性。</p>
+<h3 id="七、通配符、打包和压缩"><a href="#七、通配符、打包和压缩" class="headerlink" title="七、通配符、打包和压缩"></a>七、通配符、打包和压缩</h3><h4 id="Shell-在执行命令前先展开通配符"><a href="#Shell-在执行命令前先展开通配符" class="headerlink" title="Shell 在执行命令前先展开通配符"></a>Shell 在执行命令前先展开通配符</h4><p><code>*</code> 匹配零个或多个字符，<code>?</code> 匹配恰好一个字符。假设目录有 <code>f1</code>、<code>f2</code>、<code>f10</code>、<code>notes.txt</code> 和 <code>.f3</code>，<code>f?</code> 会命中 <code>f1</code>、<code>f2</code>，因为前缀 <code>f</code> 后只能再接一个字符。<code>f*</code> 还会命中 <code>f10</code>，以及名字仅为 <code>f</code> 的文件（如果存在）。Bash 默认不会让一个模式段开头的 <code>*</code> 或 <code>?</code> 匹配隐藏文件开头的点。</p>
+<section class="linux-lab" data-linux="glob" aria-label="通配符匹配演示">
+<div class="linux-lab-heading"><strong>先看匹配到了哪些文件</strong></div>
+<div class="linux-lab-actions" role="group" aria-label="选择通配模式"><button type="button" data-option="f?" aria-pressed="true">f?</button><button type="button" data-option="f*" aria-pressed="false">f*</button><button type="button" data-option="*.txt" aria-pressed="false">*.txt</button><button type="button" data-option=".f?" aria-pressed="false">.f?</button></div>
+<p class="linux-lab-meta">当前目录有 <code>.f3</code>、<code>f1</code>、<code>f2</code>、<code>f10</code> 和 <code>notes.txt</code>。</p>
+<pre class="linux-terminal" data-out="terminal" aria-live="polite"><code>$ printf '%s\n' f?
+f1
+f2</code></pre>
+</section>
+
+<p><img src="/img/articles/linux-ch2/glob-examples.png" alt="课程原图：用 f? 和 f* 匹配并处理一组文件"></p>
+<p>例如 <code>mv f? personal/</code> 会由 Shell 先将 <code>f?</code> 展开为一串文件名，再把它们交给 <code>mv</code>。<code>&#39;f?&#39;</code> 有引号，传给命令的是字面文本。需要配合删除操作时，可以先用 <code>printf &#39;%s\n&#39; f*</code> 核对匹配范围。</p>
+<h4 id="tar-先归档，再按需要压缩"><a href="#tar-先归档，再按需要压缩" class="headerlink" title="tar 先归档，再按需要压缩"></a>tar 先归档，再按需要压缩</h4><p>打包把多个文件及其目录结构装进一个归档，压缩则减少保存这些数据所需的空间。<code>tar -cf dir5.tar dir5</code> 只归档，<code>tar -czf dir5.tar.gz dir5</code> 用 gzip 压缩归档，<code>-j</code> 改用 bzip2，对应 <code>.tar.bz2</code>。读选项时先看动作，<code>c</code> 创建，<code>t</code> 列目录，<code>x</code> 解包；再看压缩算法和文件名，<code>z</code> 是 gzip，<code>j</code> 是 bzip2，<code>f</code> 后是归档路径，<code>v</code> 可显示处理进度中的文件名。</p>
+<div class="linux-lesson-flow" aria-label="tar 打包与解包流程">
+<div><strong>准备文件</strong><code>dir5/</code><span>从目录所在的父目录运行命令。</span></div>
+<div><strong>创建压缩归档</strong><code>tar -czf dir5.tar.gz dir5</code><span>把目录结构一并写进包内。</span></div>
+<div><strong>检查包内文件</strong><code>tar -tzf dir5.tar.gz</code><span>解包前先确认里面有什么。</span></div>
+<div><strong>解包到目标目录</strong><code>tar -xzf dir5.tar.gz -C restored</code><span>先创建 restored，再提取。</span></div>
+</div>
+
+<figure class="highlight bash" data-language="bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">mkdir</span> -p dir5 restored</span><br><span class="line"><span class="built_in">touch</span> dir5/f&#123;1,2,3,4&#125;</span><br><span class="line">tar -czf dir5.tar.gz dir5</span><br><span class="line">tar -tzf dir5.tar.gz</span><br><span class="line">tar -xzf dir5.tar.gz -C restored</span><br><span class="line"><span class="built_in">ls</span> restored/dir5</span><br></pre></td></tr></table></figure>
+
+<p><img src="/img/articles/linux-ch2/tar-example.png" alt="课程原图：创建 dir5、归档压缩并解包的终端示例"></p>
+<p>这个实验把解包位置设为另一个目录，可以直接比较 <code>dir5</code> 和 <code>restored/dir5</code>，无需先删除源目录。</p>
+<h3 id="八、补充：重定向和管道"><a href="#八、补充：重定向和管道" class="headerlink" title="八、补充：重定向和管道"></a>八、补充：重定向和管道</h3><p>命令通常从<strong>标准输入</strong>读取（文件描述符 <code>0</code>），把结果写到<strong>标准输出</strong>（<code>1</code>），把诊断信息写到<strong>标准错误</strong>（<code>2</code>）。理解这三条通道，就能区分「把结果保存进文件」和「把结果直接交给下一个程序」。</p>
+<table>
+<thead>
+<tr>
+<th>写法</th>
+<th>数据去向</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>sort &lt; names.txt</code></td>
+<td>从文件读取标准输入</td>
+</tr>
+<tr>
+<td><code>ls &gt; list.txt</code></td>
+<td>标准输出写入文件，同名文件先清空</td>
+</tr>
+<tr>
+<td><code>date &gt;&gt; log.txt</code></td>
+<td>标准输出追加到文件末尾</td>
+</tr>
+<tr>
+<td><code>ls missing 2&gt; error.txt</code></td>
+<td>把标准错误写入文件</td>
+</tr>
+<tr>
+<td><code>ls -1 | wc -l</code></td>
+<td>把前一个命令的标准输出接到后一个命令的标准输入</td>
+</tr>
+</tbody></table>
+<div class="linux-lesson-flow" aria-label="管道把文件列表交给行数统计">
+<div><strong><code>ls -1</code></strong><span>把可见目录项按每行一项的形式输出。</span></div>
+<div><strong><code>|</code></strong><span>把左侧的标准输出直接接进右侧的标准输入。</span></div>
+<div><strong><code>wc -l</code></strong><span>数输入中的换行数，输出一行统计结果。</span></div>
+</div>
+
+<p>另外，Shell 会在启动命令前先准备重定向。把 <code>sort names.txt &gt; names.txt</code> 原样运行，会先截断同一个输入文件，所以要把结果重定向到另一个文件。</p>
+<h3 id="九、本章自测"><a href="#九、本章自测" class="headerlink" title="九、本章自测"></a>九、本章自测</h3><details class="linux-question"><summary>1.9｜已知工作目录和家目录，怎样写出两种路径？</summary><div><p>用户是 <code>can</code>，当前目录是 <code>/home/can/work</code>。<code>/home/can/work/lib/csapp.h</code> 从当前目录出发只要走进 <code>lib</code>，所以相对路径是 <code>lib/csapp.h</code>。<code>~/a.out</code> 的 <code>~</code> 以家目录为准，所以绝对路径是 <code>/home/can/a.out</code>。</p></div></details>
+<details class="linux-question"><summary>1.12｜怎样读出 linux 和 program 的文件信息？</summary><div><p>先识别第一位类型字符，再把权限分成三组，最后依次看链接数、所有者、所属组、大小和时间。两条记录的九位权限都是 <code>rwxr-xr-x</code>，即 <code>755</code>。</p><ul><li><code>linux</code> 是目录（<code>d</code>），inode 为 <code>1053108</code>，硬链接计数 38，所属用户 <code>linux</code>、组 <code>users</code>，目录自身为 4096 字节，修改时间为 2012-11-30 14:31。</li><li><code>program</code> 是普通文件（<code>-</code>），inode 为 <code>1071284</code>，硬链接计数 1，所属用户和组均为 <code>can</code>，大小为 7219 字节，修改时间为 2014-03-28 22:02。</li></ul></div></details>
+<details class="linux-question"><summary>1.14｜如何复制整个目录，再删除自己复制出来的那份？</summary><div><p>先切回家目录并创建工作目录，再用 <code>-r</code> 递归复制。检查确认目标是 <code>~/work/</code> 下的副本以后再删除。</p><pre><code>cd ~
+mkdir -p work
+cp -r /home/NachOS-4.1 work/
+ls -ld -- work/NachOS-4.1
+rm -ri -- work/NachOS-4.1</code></pre></div></details>
+<details class="linux-question"><summary>1.22｜遇到三种 Permission denied，分别先查什么？</summary><div><ul><li><code>cd /root</code> 需要目录的 <code>x</code>，因为要进入它。</li><li><code>ls /root</code> 需要目录的 <code>r</code> 才能读取名字。如果还要访问目录项或查属性，也要检查 <code>x</code>。</li><li><code>mkdir /root/work</code> 要在 <code>/root</code> 里增加一个目录项，需要父目录的 <code>w</code> 和 <code>x</code>。</li></ul><p>报错只说明当前操作被拒绝。为了确定实际缺哪些权限，还要结合路径上的目录、用户所属组以及 <code>ls -ld /root</code> 的输出。</p></div></details>
+
+<p>讲解来源：<a target="_blank" rel="noopener" href="https://chatgpt.com/s/t_6b153533c6048191ab29e5063404c5d8">第 2 章 Linux 系统文件操作</a>。插图取自同一讲解所附课程材料的第 12、20、21、22 页。</p>
+
+    </div>
+
+    
+    
+    
+
+    <footer class="post-footer">
+
+        
+
+          <div class="post-nav">
+            <div class="post-nav-item">
+                <a href="/2026/11/26/%E5%8C%BA%E5%9D%97%E9%93%BE/%E5%8C%BA%E5%9D%97%E9%93%BE%E4%B8%93%E4%B8%9A%E5%89%8D%E6%B2%BF/" rel="prev" title="区块链专业前沿">
+                  <i class="fa fa-angle-left"></i> 区块链专业前沿
+                </a>
+            </div>
+            <div class="post-nav-item">
+                <a href="/2026/11/27/%E5%85%B6%E4%BB%96/%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1%E5%88%86%E6%9E%90/" rel="next" title="数理统计分析">
+                  数理统计分析 <i class="fa fa-angle-right"></i>
+                </a>
+            </div>
+          </div>
+    </footer>
+  </article>
+</div>
+
+
+
+
+
+
+</div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+
+  <div class="copyright">
+    &copy; 
+    <span itemprop="copyrightYear">2026</span>
+    <span class="with-love">
+      <i class="fa fa-heart"></i>
+    </span>
+    <span class="author" itemprop="copyrightHolder">March</span>
+  </div>
+  <div class="powered-by">由 <a href="https://hexo.io/" rel="noopener" target="_blank">Hexo</a> & <a href="https://theme-next.js.org/" rel="noopener" target="_blank">NexT.Gemini</a> 强力驱动
+  </div>
+
+    </div>
+  </footer>
+
+  
+  <div class="toggle sidebar-toggle" role="button">
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+    <span class="toggle-line"></span>
+  </div>
+  <div class="sidebar-dimmer"></div>
+  <div class="back-to-top" role="button" aria-label="返回顶部">
+    <i class="fa fa-arrow-up fa-lg"></i>
+    <span>0%</span>
+  </div>
+  <div class="reading-progress-bar"></div>
+
+<noscript>
+  <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
+</noscript>
+
+</body>
+</html>

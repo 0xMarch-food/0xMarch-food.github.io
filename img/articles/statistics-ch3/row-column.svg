@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 105" width="680" height="210" font-family="system-ui,sans-serif">
+<title>R 的行列下标</title>
+<style>:root{color:#262c38}@media(prefers-color-scheme:dark){:root{color:#ebeef6}}</style>
+<text x="31" y="46" font-size="30" font-family="monospace" fill="currentColor">UG[</text>
+<rect x="90" y="12" width="67" height="48" rx="5" fill="#3978c619" stroke="#3978c6">
+</rect>
+<text x="123.5" y="43" font-size="21" font-weight="bold" fill="#3978c6" text-anchor="middle">行</text>
+<text x="165" y="46" font-size="30" fill="currentColor">,</text>
+<rect x="185" y="12" width="67" height="48" rx="5" fill="#16877919" stroke="#168779">
+</rect>
+<text x="218.5" y="43" font-size="21" font-weight="bold" fill="#168779" text-anchor="middle">列</text>
+<text x="258" y="46" font-size="30" font-family="monospace" fill="currentColor">]</text>
+<path d="M123 60 V73 M218 60 V73" stroke="currentColor" stroke-opacity=".5">
+</path>
+<text x="123" y="90" text-anchor="middle" fill="#3978c6" font-size="12">选取观测</text>
+<text x="218" y="90" text-anchor="middle" fill="#168779" font-size="12">选取变量</text>
+</svg>

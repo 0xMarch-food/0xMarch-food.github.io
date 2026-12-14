@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="200" height="200" font-family="system-ui,sans-serif">
+<title>cbind 横向拼接</title>
+<style>:root{color:#262c38}@media(prefers-color-scheme:dark){:root{color:#ebeef6}}</style>
+<rect x="4" y="12" width="44" height="25" fill="#3978c633" stroke="#3978c6">
+</rect>
+<rect x="48" y="12" width="44" height="25" fill="#16877933" stroke="#168779">
+</rect>
+<rect x="4" y="37" width="44" height="25" fill="#3978c633" stroke="#3978c6">
+</rect>
+<rect x="48" y="37" width="44" height="25" fill="#16877933" stroke="#168779">
+</rect>
+<rect x="4" y="62" width="44" height="25" fill="#3978c633" stroke="#3978c6">
+</rect>
+<rect x="48" y="62" width="44" height="25" fill="#16877933" stroke="#168779">
+</rect>
+</svg>

@@ -46,7 +46,19 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   };
 
-  localSearch.highlightSearchWords(document.querySelector('.post-body'));
+  const highlightAndScroll = () => {
+    const body = document.querySelector('.post-body');
+    localSearch.highlightSearchWords(body);
+    if (!body || location.hash || !new URLSearchParams(location.search).get('highlight')?.trim()) return;
+
+    requestAnimationFrame(() => {
+      const match = Array.from(body.querySelectorAll('mark.search-keyword'))
+        .find(mark => mark.getClientRects().length && getComputedStyle(mark).visibility === 'visible');
+      match?.scrollIntoView({block: 'center', inline: 'nearest'});
+    });
+  };
+
+  highlightAndScroll();
   if (CONFIG.localsearch.preload) {
     localSearch.fetchData();
   }
@@ -78,8 +90,8 @@ document.addEventListener('DOMContentLoaded', () => {
   });
   document.querySelector('.popup-btn-close').addEventListener('click', onPopupClose);
   document.addEventListener('pjax:success', () => {
-    localSearch.highlightSearchWords(document.querySelector('.post-body'));
     onPopupClose();
+    highlightAndScroll();
   });
   window.addEventListener('keydown', event => {
     if ((event.ctrlKey || event.metaKey) && event.key === 'k') {
